@@ -11,16 +11,16 @@ const verticals = [
   { key: 'restaurant', name: 'HUB Restaurant',  desc: 'Sit-down restaurants',      icon: 'fa-utensils' },
   { key: 'market',     name: 'HUB Market',       desc: 'Minimarkets and groceries', icon: 'fa-cart-shopping' },
   { key: 'boutique',   name: 'HUB Boutique',     desc: 'Clothing boutiques and retail', icon: 'fa-shirt' },
-  { key: 'pet',        name: 'HUB Pet',         desc: 'Vets and pet shops',        icon: 'fa-paw' },
+  { key: 'pet',        name: 'HUB Pet',         desc: 'Vets and pet shops',        icon: 'fa-paw', desarrollo: true },
   { key: 'clean',      name: 'HUB Clean',       desc: 'Laundries and sneakers',    icon: 'fa-soap' },
   { key: 'salon',      name: 'HUB Salon',       desc: 'Beauty salons, barbershops', icon: 'fa-scissors' },
-  { key: 'clinic',     name: 'HUB Clinic',      desc: 'Medical practices and clinics', icon: 'fa-stethoscope' },
+  { key: 'clinic',     name: 'HUB Clinic',      desc: 'Medical practices and clinics', icon: 'fa-stethoscope', desarrollo: true },
   { key: 'gym',        name: 'HUB Gym',         desc: 'Gyms and CrossFit boxes',   icon: 'fa-dumbbell' },
-  { key: 'inmobiliaria', name: 'HUB Real Estate', desc: 'Real estate agencies',    icon: 'fa-building' },
+  { key: 'inmobiliaria', name: 'HUB Real Estate', desc: 'Real estate agencies',    icon: 'fa-building', desarrollo: true },
   { key: 'hotel',      name: 'HUB Hotel',       desc: 'Boutique hotels',           icon: 'fa-hotel' },
-  { key: 'phone',      name: 'HUB Phone',       desc: 'Phone repair shops',        icon: 'fa-mobile-screen' },
+  { key: 'phone',      name: 'HUB Phone',       desc: 'Phone repair shops',        icon: 'fa-mobile-screen', desarrollo: true },
   { key: 'ship',       name: 'HUB Ship',        desc: 'Parcel delivery and last mile', icon: 'fa-truck-fast' },
-  { key: 'traffic',    name: 'HUB Traffic',     desc: 'In-store foot traffic and heatmaps', icon: 'fa-people-arrows' },
+  { key: 'traffic',    name: 'HUB Traffic',     desc: 'In-store foot traffic and heatmaps', icon: 'fa-people-arrows', desarrollo: true },
   { key: 'time',       name: 'HUB Time',        desc: 'Time and attendance tracking', icon: 'fa-clock' },
 ];
 
@@ -279,6 +279,7 @@ const stats = [
             <img src={`/images/products/${v.key}/badge.svg`} alt={v.name} width="48" height="48" class="w-12 h-12 mb-4 group-hover:scale-110 transition-transform" loading="lazy" />
             <h3 class="text-base font-display font-semibold mb-1">{v.name}</h3>
             <p class="text-xs text-ink-400">{v.desc}</p>
+            {v.desarrollo && <span class="inline-block mt-2 text-[9px] uppercase tracking-wider font-bold text-amber-300 bg-amber-300/10 border border-amber-300/30 rounded-full px-2 py-0.5 whitespace-nowrap">In development</span>}
           </a>
         ))}
       </div>

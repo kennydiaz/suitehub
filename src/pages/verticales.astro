@@ -70,7 +70,8 @@ const verticales = [
     icon:   'fa-paw',
     sector: 'Veterinarias y pet shops',
     short:  'Para clínicas veterinarias, peluquerías caninas y pet shops.',
-    pitch:  'Cada mascota tiene su ficha médica digital. Los recordatorios de vacunas y desparasitación salen solos, la agenda guarda dueño y mascota juntos y los productos veterinarios se venden con receta.',
+    pitch:  'Queremos reunir la ficha médica de cada mascota, la agenda de dueño y mascota y la caja del pet shop en un mismo sistema.',
+    desarrollo: true,
     features: [
       { icon: 'fa-file-medical',   name: 'Ficha médica digital', desc: 'Historial completo, vacunas, alergias y peso' },
       { icon: 'fa-bell',           name: 'Recordatorios automáticos', desc: 'Próxima vacuna, desparasitación y controles' },
@@ -93,7 +94,8 @@ const verticales = [
     icon:   'fa-stethoscope',
     sector: 'Consultorios y clínicas',
     short:  'Para consultorios médicos, odontológicos y clínicas multi-especialidad.',
-    pitch:  'Expediente clínico digital, agenda por médico, recetas electrónicas, historial de cada paciente y facturación a las aseguradoras.',
+    pitch:  'Queremos reunir el expediente de cada paciente, la agenda por médico, las recetas y la facturación en un mismo sistema.',
+    desarrollo: true,
     features: [
       { icon: 'fa-notes-medical',  name: 'Expediente digital',   desc: 'SOAP, antecedentes y signos vitales' },
       { icon: 'fa-calendar-days',  name: 'Agenda de varios médicos', desc: 'Por especialista, sala o equipo' },
@@ -135,7 +137,8 @@ const verticales = [
     icon:   'fa-building',
     sector: 'Bienes raíces',
     short:  'Para corredoras inmobiliarias y desarrolladoras pequeñas.',
-    pitch:  'Cartera de propiedades, leads ordenados por etapa, contratos de alquiler con cobro mensual y comisiones por agente.',
+    pitch:  'Queremos reunir la cartera de propiedades, los interesados por etapa, los contratos de alquiler y las comisiones en un mismo sistema.',
+    desarrollo: true,
     features: [
       { icon: 'fa-house',          name: 'Catálogo de propiedades', desc: 'Fotos, video, precio y estado' },
       { icon: 'fa-funnel-dollar',  name: 'Pipeline de leads',    desc: 'Interesado → visita → oferta → cierre' },
@@ -163,7 +166,8 @@ const verticales = [
     icon:   'fa-mobile-screen',
     sector: 'Reparación de celulares',
     short:  'Para tiendas de reparación de celulares, tablets y laptops.',
-    pitch:  'Recibes el equipo con su diagnóstico, cotizas según el daño, ligas los repuestos a la orden y entregas garantía digital y ticket con código.',
+    pitch:  'Queremos reunir la recepción del equipo, la cotización, los repuestos de cada orden y la garantía en un mismo sistema.',
+    desarrollo: true,
     features: [
       { icon: 'fa-magnifying-glass', name: 'Diagnóstico inicial', desc: 'Modelo, daño visible, contraseña y accesorios' },
       { icon: 'fa-money-bill-trend-up', name: 'Cotización al cliente', desc: 'Si la aprueba, se repara. Si no, se le devuelve el equipo' },
@@ -193,7 +197,8 @@ const verticales = [
     icon:   'fa-people-arrows',
     sector: 'Analítica de afluencia y conducta en tienda',
     short:  'Para tiendas, centros comerciales, locales retail y espacios de alto tráfico.',
-    pitch:  'Cuenta cuántas personas entran, muestra mapas de calor por zona y cuánto tiempo pasa la gente en cada una, cruza las visitas con las ventas de tu POS, compara horas y días, y te avisa en tiempo real si se supera el aforo.',
+    pitch:  'Queremos reunir el conteo de personas, los mapas de calor por zona y el cruce de visitas con las ventas de tu POS en un mismo sistema.',
+    desarrollo: true,
     features: [
       { icon: 'fa-people-line',     name: 'Conteo de afluencia',  desc: 'Entradas y salidas en tiempo real con sensor o cámara' },
       { icon: 'fa-fire',            name: 'Mapas de calor',        desc: 'Zonas con más y menos movimiento por hora, día o semana' },
@@ -260,6 +265,7 @@ const vista = verticales.map((v: any) => {
             )}
             <img src={`/images/products/${v.key}/badge.svg`} alt={v.name} width="40" height="40" class="w-10 h-10 mx-auto mb-2 group-hover:scale-110 transition-transform" loading="lazy" />
             <div class="text-xs font-display font-semibold">{v.name}</div>
+            {v.desarrollo && <span class="inline-block mt-2 text-[9px] uppercase tracking-wider font-bold text-amber-300 bg-amber-300/10 border border-amber-300/30 rounded-full px-2 py-0.5 whitespace-nowrap">En desarrollo</span>}
           </a>
         ))}
       </div>
@@ -303,14 +309,14 @@ const vista = verticales.map((v: any) => {
   <section class="section bg-navy-900/30">
     <div class="wrap">
       <h2 class="text-2xl font-display font-bold mb-2">Más verticales</h2>
-      <p class="text-sm text-ink-400 mb-8">Estos todavía no tienen su página con recorrido. Escríbenos y te mostramos cómo funcionan.</p>
+      <p class="text-sm text-ink-400 mb-8">Estos todavía no tienen su página con recorrido. Escríbenos y te mostramos cómo funcionan. Los marcados «En desarrollo» todavía no se pueden contratar.</p>
       <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
         {vista.filter((v) => !v.landing).map((v) => (
           <div id={v.key} class="card-glass p-6 flex flex-col scroll-mt-28">
             <div class="flex items-center gap-3">
               <img src={`/images/products/${v.key}/badge.svg`} alt="" width="40" height="40" loading="lazy" decoding="async" class="w-10 h-10 flex-shrink-0" />
               <div>
-                <h3 class="text-base font-display font-bold">{v.name}</h3>
+                <h3 class="text-base font-display font-bold flex flex-wrap items-center gap-2">{v.name} {v.desarrollo && <span class="text-[9px] uppercase tracking-wider font-bold text-amber-300 bg-amber-300/10 border border-amber-300/30 rounded-full px-2 py-0.5 whitespace-nowrap">En desarrollo</span>}</h3>
                 <div class="text-xs uppercase tracking-wider text-brand-400 font-semibold">{v.sector}</div>
               </div>
             </div>

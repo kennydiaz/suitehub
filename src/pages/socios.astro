@@ -107,12 +107,6 @@ const disponibles = [
     pie: null, demo: 'https://boutique.suitehub.net',
   },
   {
-    nombre: 'HUB Pet', color: '#0D9488', para: 'Clínicas veterinarias, peluquerías caninas y pet shops',
-    texto: 'Cada mascota con su ficha médica digital. Los recordatorios de vacunas salen solos, la agenda guarda dueño y mascota juntos, y los medicamentos se venden con receta.',
-    chips: ['Ficha médica por mascota', 'Recordatorios automáticos', 'Recetas con stock', 'Galería de fotos'],
-    pie: 'Casos reales: Mansión Perruna, Patitas', demo: null,
-  },
-  {
     nombre: 'HUB Clean', color: '#06B6D4', para: 'Lavanderías de ropa y lavado de tenis, con domicilio',
     texto: 'Una orden lleva libras de ropa, piezas sueltas y pares de tenis a la vez, y cada línea tiene su fecha prometida y su estado. Recolección y entrega con ventanas de cupo.',
     chips: ['Orden mixta por líneas', 'Recepción de tenis', 'Fotos por zona', 'Recolección y entrega'],
@@ -133,16 +127,18 @@ const disponibles = [
 ];
 
 const consulta = [
+  { nombre: 'HUB Pet', color: '#0D9488', para: 'Clínicas veterinarias, peluquerías caninas y pet shops',
+    texto: 'Queremos reunir la ficha médica de cada mascota, la agenda de dueño y mascota y la caja del pet shop en un mismo sistema.', desarrollo: true },
   { nombre: 'HUB Clinic', color: '#2563EB', para: 'Consultorios médicos, odontológicos y clínicas',
-    texto: 'Expediente clínico digital, agenda por médico, recetas digitales y facturación a aseguradoras.' },
+    texto: 'Queremos reunir el expediente de cada paciente, la agenda por médico, las recetas y la facturación en un mismo sistema.', desarrollo: true },
   { nombre: 'HUB Ship', color: '#0F766E', para: 'Empresas de reparto de paquetería y última milla',
     texto: 'Recepción contra manifiesto con faltantes y sobrantes, despacho por zona, cadena de custodia por paquete y entrega con foto.' },
   { nombre: 'HUB Inmobiliaria', color: '#57534E', para: 'Corredoras y desarrolladoras pequeñas',
-    texto: 'Cartera de propiedades, leads por etapa, contratos de alquiler con cobro mensual y comisiones por agente.' },
+    texto: 'Queremos reunir la cartera de propiedades, los interesados por etapa, los contratos de alquiler y las comisiones en un mismo sistema.', desarrollo: true },
   { nombre: 'HUB Phone', color: '#4F46E5', para: 'Tiendas de reparación de celulares y laptops',
-    texto: 'Diagnóstico de entrada, cotización según el daño, repuestos ligados a la orden y garantía digital con QR.' },
+    texto: 'Queremos reunir la recepción del equipo, la cotización, los repuestos de cada orden y la garantía en un mismo sistema.', desarrollo: true },
   { nombre: 'HUB Traffic', color: '#A21CAF', para: 'Tiendas y locales de alto tráfico',
-    texto: 'Conteo de personas, mapas de calor por zona y cruce de visitas con las ventas del POS. El hardware se cotiza aparte.' },
+    texto: 'Queremos reunir el conteo de personas, los mapas de calor por zona y el cruce de visitas con las ventas del POS en un mismo sistema.', desarrollo: true },
 ];
 
 const HEX = 'M 425 147.12 L 393 202.58 Q 386 214.7 372 214.7 L 308 214.7 Q 294 214.7 287 202.58 L 255 147.12 Q 248 135 255 122.88 L 287 67.42 Q 294 55.3 308 55.3 L 372 55.3 Q 386 55.3 393 67.42 L 425 122.88 Q 432 135 425 147.12 Z';
@@ -440,14 +436,14 @@ footer b{color:var(--ink-2); font-weight:600}
     <div class="grupo">
       <div class="grupo-h">
         <h3>Bajo consulta</h3><span class="tag t-cool">Consulta antes de ofrecer</span>
-        <p>Están en el catálogo y tienen precio, pero <b>no hay aplicación que enseñar todavía</b>. Si te llega un prospecto de uno de estos oficios, habla con SuiteHub antes de comprometer nada: se evalúa caso por caso y se acuerda un tiempo de entrega. Prometer una demo de estos cinco es la forma más rápida de quemar un cliente.</p>
+        <p>Están en el catálogo y tienen precio, pero <b>no hay aplicación que enseñar todavía</b>. Si te llega un prospecto de uno de estos oficios, habla con SuiteHub antes de comprometer nada: se evalúa caso por caso y se acuerda un tiempo de entrega. Los marcados «En desarrollo» todavía no se venden. Prometer una demo de cualquiera de estos es la forma más rápida de quemar un cliente.</p>
       </div>
       <div class="vs">
         {consulta.map((v) => (
           <div class="v" style={`--vc:${v.color}`}>
             <div class="v-top">
               <svg viewBox="228 23 224 224" aria-hidden="true"><path fill={v.color} d={HEX}></path></svg>
-              <h4>{v.nombre}</h4>
+              <h4>{v.nombre}</h4>{v.desarrollo && <span class="tag t-cool">En desarrollo</span>}
             </div>
             <div class="para">{v.para}</div>
             <p class="qhace">{v.texto}</p>

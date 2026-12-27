@@ -70,7 +70,8 @@ const verticals = [
     icon:   'fa-paw',
     sector: 'Veterinarians and pet shops',
     short:  'For vet clinics, dog grooming and pet shops.',
-    pitch:  'Every pet gets a digital medical record. Vaccine and deworming reminders go out automatically, appointments keep owner and pet together, and vet products are sold with a prescription.',
+    pitch:  'We want to bring each pet’s medical record, owner and pet booking and the pet shop register into one system.',
+    desarrollo: true,
     features: [
       { icon: 'fa-file-medical',   name: 'Digital medical record', desc: 'Full history, vaccines, allergies and weight' },
       { icon: 'fa-bell',           name: 'Automatic reminders',  desc: 'Upcoming vaccines, deworming and checkups' },
@@ -93,7 +94,8 @@ const verticals = [
     icon:   'fa-stethoscope',
     sector: 'Practices and clinics',
     short:  'For medical and dental practices and multi-specialty clinics.',
-    pitch:  'Digital patient charts, a schedule for each doctor, e-prescriptions, patient history and insurance billing.',
+    pitch:  'We want to bring patient records, a schedule per doctor, prescriptions and invoicing into one system.',
+    desarrollo: true,
     features: [
       { icon: 'fa-notes-medical',  name: 'Digital records',      desc: 'SOAP notes, medical history and vital signs' },
       { icon: 'fa-calendar-days',  name: 'Multi-doctor schedule', desc: 'By specialist, room or equipment' },
@@ -135,7 +137,8 @@ const verticals = [
     icon:   'fa-building',
     sector: 'Real estate',
     short:  'For real estate agencies and small developers.',
-    pitch:  'Property listings, leads sorted by pipeline stage, rental contracts with monthly billing and commissions for each agent.',
+    pitch:  'We want to bring the property portfolio, leads by stage, rental contracts and commissions into one system.',
+    desarrollo: true,
     features: [
       { icon: 'fa-house',          name: 'Property catalog',     desc: 'Photos, video, price and status' },
       { icon: 'fa-funnel-dollar',  name: 'Lead pipeline',        desc: 'Interested → visit → offer → close' },
@@ -163,7 +166,8 @@ const verticals = [
     icon:   'fa-mobile-screen',
     sector: 'Phone repair shops',
     short:  'For phone, tablet and laptop repair shops.',
-    pitch:  'Check in each device with a diagnosis, quote based on the damage, link parts to the order, and hand over a digital warranty and a ticket with a code.',
+    pitch:  'We want to bring device intake, quotes, the parts for each order and the warranty into one system.',
+    desarrollo: true,
     features: [
       { icon: 'fa-magnifying-glass', name: 'Initial diagnosis',  desc: 'Model, visible damage, passcode and accessories' },
       { icon: 'fa-money-bill-trend-up', name: 'Customer quote',  desc: 'If they approve, you fix it. If not, it goes back' },
@@ -193,7 +197,8 @@ const verticals = [
     icon:   'fa-people-arrows',
     sector: 'Footfall analytics and shopper behavior',
     short:  'For retail stores, malls, brick-and-mortar locations and high-traffic venues.',
-    pitch:  'Counts the people who walk in, shows heatmaps by zone and how long people stay in each one, matches visits with sales from your POS, compares hours and days, and alerts you in real time when you hit capacity.',
+    pitch:  'We want to bring people counting, heatmaps by zone and matching visits with your POS sales into one system.',
+    desarrollo: true,
     features: [
       { icon: 'fa-people-line',     name: 'People counting',      desc: 'Real-time ins and outs via sensor or camera' },
       { icon: 'fa-fire',            name: 'Heatmaps',             desc: 'Busy and quiet zones by hour, day or week' },
@@ -260,6 +265,7 @@ const vista = verticals.map((v: any) => {
             )}
             <img src={`/images/products/${v.key}/badge.svg`} alt={v.name} width="40" height="40" class="w-10 h-10 mx-auto mb-2 group-hover:scale-110 transition-transform" loading="lazy" />
             <div class="text-xs font-display font-semibold">{v.name}</div>
+            {v.desarrollo && <span class="inline-block mt-2 text-[9px] uppercase tracking-wider font-bold text-amber-300 bg-amber-300/10 border border-amber-300/30 rounded-full px-2 py-0.5 whitespace-nowrap">In development</span>}
           </a>
         ))}
       </div>
@@ -303,14 +309,14 @@ const vista = verticals.map((v: any) => {
   <section class="section bg-navy-900/30">
     <div class="wrap">
       <h2 class="text-2xl font-display font-bold mb-2">More verticals</h2>
-      <p class="text-sm text-ink-400 mb-8">These do not have a walkthrough page yet. Message us and we will show you how they work.</p>
+      <p class="text-sm text-ink-400 mb-8">These do not have a walkthrough page yet. Message us and we will show you how they work. The ones marked “In development” are not available yet.</p>
       <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
         {vista.filter((v) => !v.landing).map((v) => (
           <div id={v.key} class="card-glass p-6 flex flex-col scroll-mt-28">
             <div class="flex items-center gap-3">
               <img src={`/images/products/${v.key}/badge.svg`} alt="" width="40" height="40" loading="lazy" decoding="async" class="w-10 h-10 flex-shrink-0" />
               <div>
-                <h3 class="text-base font-display font-bold">{v.name}</h3>
+                <h3 class="text-base font-display font-bold flex flex-wrap items-center gap-2">{v.name} {v.desarrollo && <span class="text-[9px] uppercase tracking-wider font-bold text-amber-300 bg-amber-300/10 border border-amber-300/30 rounded-full px-2 py-0.5 whitespace-nowrap">In development</span>}</h3>
                 <div class="text-xs uppercase tracking-wider text-brand-400 font-semibold">{v.sector}</div>
               </div>
             </div>
