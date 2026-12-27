@@ -3359,7 +3359,7 @@
       "publicado": true,
       "acento": "#16A34A",
       "imagenes_base": "https://suitehub.net/images/products/pos/",
-      "version_imagenes": "2026-10-01.3",
+      "version_imagenes": "2026-12-27",
       "sitio": {
         "es": "https://suitehub.net/verticales/pos",
         "en": "https://suitehub.net/en/verticals/pos"
@@ -3374,11 +3374,11 @@
         "eyebrow": "Restaurantes, bares y food trucks",
         "titular": {
           "antes": "El POS de tu restaurante, ",
-          "destacado": "en tu propia red.",
+          "destacado": "del pedido a la factura.",
           "despues": ""
         },
-        "tagline": "El POS de tu restaurante, en tu propia red",
-        "intro": "Mesas, pedidos, cocina, cobro y factura electrónica ante la DGI en el mismo sistema. Corre en tu red local, así que si se cae el internet sigues vendiendo. Y si lo prefieres en la nube, también se puede. Hecho para Panamá 🇵🇦",
+        "tagline": "El POS de tu restaurante, del pedido a la factura",
+        "intro": "Mesas, pedidos, cocina, cobro y factura electrónica ante la DGI en el mismo sistema. Trabaja en la nube: entras desde el navegador de la caja, la tablet o el celular. Hecho para Panamá 🇵🇦",
         "chips": [
           "Mesas y pedidos",
           "Monitor de cocina",
@@ -3525,8 +3525,8 @@
             "grupo": "Cobro y factura electrónica",
             "imagen": "factura-ticket.webp",
             "tipo": "ticket",
-            "ancho": 610,
-            "alto": 1728,
+            "ancho": 840,
+            "alto": 2484,
             "titulo": "Factura electrónica ante la DGI, en ticket de 80 mm",
             "texto": "Al cobrar, la factura se emite y autoriza ante la DGI y sale por la térmica con su CUFE y el código QR que el cliente puede escanear. Consumidor final o cliente con RUC, con búsqueda de la razón social por RUC.",
             "puntos": [
@@ -3736,8 +3736,8 @@
           },
           {
             "icono": "fa-language",
-            "titulo": "Bilingüe y en tu red",
-            "texto": "Español e inglés, y funciona en tu red local aunque se caiga el internet."
+            "titulo": "Bilingüe y en la nube",
+            "texto": "Español e inglés, desde el navegador de cualquier equipo con internet."
           }
         ],
         "funciones_nota": "+ Usuarios y roles con PIN, bitácora de cada acción sensible, manual dentro del sistema y licencia gestionada por SuiteHub.",
@@ -3826,7 +3826,7 @@
         "preguntas": [
           {
             "pregunta": "¿Qué pasa si se cae el internet?",
-            "respuesta": "Sigues vendiendo. HUB POS corre en tu red local, así que la caja, la cocina, el kiosko y los celulares del salón siguen conectados entre sí. Lo único que necesita internet es la factura electrónica: queda pendiente y se envía sola cuando vuelve la conexión, sin riesgo de que salga dos veces."
+            "respuesta": "HUB POS trabaja en la nube, así que necesita conexión. Por eso recomendamos tener una segunda a mano: un router con datos móviles, o el celular compartiendo internet con la caja. Si la conexión falla justo al emitir una factura electrónica, la venta queda guardada con su factura pendiente y el sistema vuelve a intentar enviarla."
           },
           {
             "pregunta": "¿Cómo paso mi menú al sistema?",
@@ -3841,8 +3841,8 @@
             "respuesta": "Al cobrar, la factura se emite y se autoriza ante la DGI en el mismo paso, y el ticket sale con su CUFE y su código QR. Desde el sistema buscas al cliente por su RUC y anulas una factura cuando hace falta. La conexión con el proveedor autorizado la dejamos configurada nosotros."
           },
           {
-            "pregunta": "¿Puedo tenerlo en la nube?",
-            "respuesta": "Sí. Lo habitual es que corra en un equipo de tu local, con tus datos en tu poder; si prefieres la nube, también se puede. Tú eliges."
+            "pregunta": "¿Dónde quedan mis datos?",
+            "respuesta": "En la nube, en una instalación solo para tu negocio. No tienes que montar un servidor en tu local, y puedes entrar desde otro lugar con tu usuario y tu clave. Tus reportes se exportan cuando los necesites."
           },
           {
             "pregunta": "¿Cuánto cuesta?",
@@ -3855,9 +3855,9 @@
         },
         "beneficios": [
           "Sin comisión por venta",
-          "Caja, cocina, kiosko y celulares conectados en tu red",
-          "Sigue vendiendo si se cae el internet",
-          "Tus datos en tu propio equipo o en la nube, tú eliges",
+          "Caja, cocina, kiosko y celulares conectados entre sí",
+          "En la nube, sin servidor en tu local",
+          "Una instalación solo para tu negocio",
           "Actualizaciones y soporte incluidos",
           "Bilingüe español / inglés"
         ],
@@ -3882,11 +3882,11 @@
         "eyebrow": "Restaurants, bars and food trucks",
         "titular": {
           "antes": "The POS for your restaurant, ",
-          "destacado": "on your own network.",
+          "destacado": "from order to invoice.",
           "despues": ""
         },
-        "tagline": "The POS for your restaurant, on your own network",
-        "intro": "Tables, orders, kitchen, checkout and DGI electronic invoicing in one system. It runs on your local network, so you keep selling if the internet goes down. And if you'd rather run it in the cloud, you can. Made in Panama 🇵🇦",
+        "tagline": "The POS for your restaurant, from order to invoice",
+        "intro": "Tables, orders, kitchen, checkout and DGI electronic invoicing in one system. It runs in the cloud: you open it in the browser on the register, a tablet or a phone. Made in Panama 🇵🇦",
         "chips": [
           "Tables and orders",
           "Kitchen display",
@@ -4033,8 +4033,8 @@
             "grupo": "Checkout and e-invoicing",
             "imagen": "factura-ticket.webp",
             "tipo": "ticket",
-            "ancho": 610,
-            "alto": 1728,
+            "ancho": 840,
+            "alto": 2484,
             "titulo": "DGI electronic invoice on an 80 mm receipt",
             "texto": "At checkout the invoice is issued and authorized with the DGI and prints on the thermal printer with its CUFE and a QR code the guest can scan. Walk-in customer or business with a tax ID, with company lookup by tax ID.",
             "puntos": [
@@ -4244,8 +4244,8 @@
           },
           {
             "icono": "fa-language",
-            "titulo": "Bilingual, on your network",
-            "texto": "Spanish and English, and it works on your local network even if the internet goes down."
+            "titulo": "Bilingual, in the cloud",
+            "texto": "Spanish and English, in the browser of any device with internet."
           }
         ],
         "funciones_nota": "+ Users and roles with PIN, an audit log of every sensitive action, an in-app manual and a license managed by SuiteHub.",
@@ -4334,7 +4334,7 @@
         "preguntas": [
           {
             "pregunta": "What happens if the internet goes down?",
-            "respuesta": "You keep selling. HUB POS runs on your local network, so the register, the kitchen, the kiosk and the phones on the floor stay connected to each other. The only thing that needs the internet is e-invoicing: the invoice waits and goes out on its own when the connection comes back, with no risk of it being issued twice."
+            "respuesta": "HUB POS runs in the cloud, so it needs a connection. That is why we recommend keeping a second one at hand: a router with mobile data, or a phone sharing its internet with the register. If the connection fails while an e-invoice is being issued, the sale is saved with its invoice pending and the system tries to send it again."
           },
           {
             "pregunta": "How do I get my menu into the system?",
@@ -4349,8 +4349,8 @@
             "respuesta": "At checkout the invoice is issued and authorized with Panama's DGI in the same step, and the receipt prints with its CUFE and QR code. From the system you look up customers by tax ID and void an invoice when needed. We set up the connection with the authorized provider for you."
           },
           {
-            "pregunta": "Can I run it in the cloud?",
-            "respuesta": "Yes. It usually runs on a computer at your business, with your data in your hands; if you prefer the cloud, that works too. Your choice."
+            "pregunta": "Where is my data kept?",
+            "respuesta": "In the cloud, in an installation used only by your business. You don't need a server on site, and you can sign in from somewhere else with your username and password. You can export your reports whenever you need them."
           },
           {
             "pregunta": "How much does it cost?",
@@ -4363,9 +4363,9 @@
         },
         "beneficios": [
           "No commission per sale",
-          "Register, kitchen, kiosk and phones connected on your network",
-          "Keep selling if the internet goes down",
-          "Your data on your own equipment or in the cloud, your choice",
+          "Register, kitchen, kiosk and phones connected to each other",
+          "In the cloud, with no server on site",
+          "An installation used only by your business",
           "Updates and support included",
           "Bilingual Spanish / English"
         ],
@@ -4521,12 +4521,12 @@
           "despues": ""
         },
         "tagline": "Para restaurantes, cafeterías y bares con salón: mesas, cocina y caja conectadas.",
-        "intro": "Toma pedidos, controla tus mesas y cobra, aunque se caiga el internet. Está pensado para restaurantes, cafeterías, bares y food trucks.",
+        "intro": "Dibuja el mapa de tu salón, toma pedidos, controla tus mesas y cobra. Está pensado para restaurantes, cafeterías, bares y food trucks.",
         "chips": [
           "🪑 Mesas en vivo",
           "👨‍🍳 Comanda a cocina",
           "💵 Cobro en segundos",
-          "📶 Funciona sin internet"
+          "🗺️ Mapa de tu salón"
         ],
         "url_label": "suitehub.net/restaurant",
         "problema": "😩 ¿Comandas en papel, saloneros gritando a cocina y una caja que nunca cuadra?",
@@ -4535,7 +4535,7 @@
           "destacado": "un solo sistema",
           "despues": ""
         },
-        "solucion_sub": "Mesas, comandas, cobro e inventario en la misma app. No hay comisiones por venta y sigue funcionando aunque se vaya la red. Hecho en Panamá 🇵🇦",
+        "solucion_sub": "Mesas, comandas, cobro e inventario en la misma app. No hay comisiones por venta. Hecho en Panamá 🇵🇦",
         "recorrido_titulo": "Así se ve por dentro",
         "recorrido": [
           {
@@ -4623,9 +4623,9 @@
             "texto": "Ticket con CUFE y QR de la DGI, conectado a tu PAC. Listo para Panamá."
           },
           {
-            "icono": "fa-wifi",
-            "titulo": "Funciona sin internet",
-            "texto": "Todo corre en tu red local, así que si se cae la señal sigues vendiendo. Se instala como app (PWA)."
+            "icono": "fa-map",
+            "titulo": "Mapa de tu salón",
+            "texto": "Dibuja cada zona y arrastra las mesas a su lugar, con su forma, tamaño y rotación. El salonero ve en pantalla el mismo salón que tiene enfrente."
           },
           {
             "icono": "fa-tablet-screen-button",
@@ -4633,17 +4633,17 @@
             "texto": "Configura cada tablet o caja: cuál cobra, cuál solo toma pedidos, cuál imprime y dónde."
           }
         ],
-        "funciones_nota": "+ Todas las funciones del núcleo SuiteHub según la edición que elijas.",
+        "funciones_nota": "+ Una sola edición, con todas las funciones incluidas.",
         "hablemos": {
           "titulo": "Te lo montamos a la medida de tu restaurante.",
           "texto": "Cuéntanos cómo trabajas y armamos HUB Restaurant con tu menú, tus mesas y tu forma de cobrar. Y sin amarrarte a un contrato eterno."
         },
         "beneficios": [
           "Sin comisión por cada venta (0%)",
-          "Mesas, cajas y estaciones ilimitadas en tu red",
-          "Funciona sin internet (PWA instalable)",
+          "Mesas, cajas y estaciones ilimitadas",
+          "Se instala como app desde el navegador (PWA)",
           "Facturación electrónica DGI incluida",
-          "Tus datos son tuyos, en tu propio equipo",
+          "Tus datos son tuyos",
           "Soporte local · sin contratos eternos"
         ],
         "cta": {
@@ -4657,7 +4657,7 @@
         "cierre": "Cotización por proyecto según tu negocio y los módulos que necesites.",
         "seo": {
           "title": "HUB Restaurant: sistema de gestión para restaurantes y bares",
-          "description": "Mesas, comanda a cocina, caja con arqueo, inventario por receta y factura electrónica DGI. Cobra aunque se caiga el internet. Para restaurantes de Panamá."
+          "description": "Mapa del salón, comanda a cocina, caja con arqueo, inventario por receta y factura electrónica DGI. Para restaurantes de Panamá."
         },
         "wa_text": "Hola, quiero info de HUB Restaurant 🍽️",
         "wa_demo": "Hola, quiero una demo de HUB Restaurant para mi restaurante"
@@ -4671,12 +4671,12 @@
           "despues": ""
         },
         "tagline": "For restaurants, cafés and bars with a dining room: tables, kitchen and checkout connected.",
-        "intro": "Take orders, manage your tables and get paid, even when the internet goes down. Built for restaurants, cafés, bars and food trucks.",
+        "intro": "Draw your floor plan, take orders, manage your tables and get paid. Built for restaurants, cafés, bars and food trucks.",
         "chips": [
           "🪑 Live tables",
           "👨‍🍳 Orders straight to the kitchen",
           "💵 Checkout in seconds",
-          "📶 Works offline"
+          "🗺️ Your floor plan"
         ],
         "url_label": "suitehub.net/restaurant",
         "problema": "😩 Orders on paper, servers shouting at the kitchen, and a register that never balances?",
@@ -4685,7 +4685,7 @@
           "destacado": "one system",
           "despues": ""
         },
-        "solucion_sub": "Tables, kitchen tickets, payments and inventory in one app. There are no per-sale fees, and it keeps working when the network goes down. Built in Panama 🇵🇦",
+        "solucion_sub": "Tables, kitchen tickets, payments and inventory in one app. There are no per-sale fees. Built in Panama 🇵🇦",
         "recorrido_titulo": "A look inside",
         "recorrido": [
           {
@@ -4771,9 +4771,9 @@
             "texto": "Receipt with CUFE and DGI QR, connected to your PAC. Ready for Panama."
           },
           {
-            "icono": "fa-wifi",
-            "titulo": "Works offline",
-            "texto": "Everything runs on your local network, so you keep selling if the signal drops. It installs as an app (PWA)."
+            "icono": "fa-map",
+            "titulo": "Your floor plan",
+            "texto": "Draw each area and drag the tables into place, with their shape, size and rotation. Servers see on screen the same room they have in front of them."
           },
           {
             "icono": "fa-tablet-screen-button",
@@ -4783,17 +4783,17 @@
         ],
         "funciones_eyebrow": "Everything it includes",
         "funciones_titulo": "HUB Restaurant features",
-        "funciones_nota": "+ All SuiteHub core features, depending on the edition you choose.",
+        "funciones_nota": "+ One edition, with every feature included.",
         "hablemos": {
           "titulo": "We set it up around the way your restaurant works.",
           "texto": "Tell us how you work and we'll set up HUB Restaurant with your menu, your tables and the way you take payment. No long contracts."
         },
         "beneficios": [
           "No fee on every sale (0%)",
-          "Unlimited tables, registers and stations on your network",
-          "Works offline (installable PWA)",
+          "Unlimited tables, registers and stations",
+          "Installs as an app from the browser (PWA)",
           "DGI electronic invoicing included",
-          "Your data is yours, on your own hardware",
+          "Your data is yours",
           "Local support · no long contracts"
         ],
         "cta": {
@@ -4807,7 +4807,7 @@
         "cierre": "Quoted per project based on your business and the modules you need.",
         "seo": {
           "title": "HUB Restaurant: management system for restaurants and bars",
-          "description": "Tables, kitchen tickets, cash reconciliation, recipe inventory and DGI e-invoicing. Keep selling when the internet goes down. For restaurants in Panama."
+          "description": "Floor plan, kitchen tickets, cash reconciliation, recipe inventory and DGI e-invoicing. For restaurants in Panama."
         },
         "wa_text": "Hi, I'd like info about HUB Restaurant 🍽️",
         "wa_demo": "Hi, I'd like a demo of HUB Restaurant for my restaurant"
