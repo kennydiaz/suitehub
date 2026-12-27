@@ -294,12 +294,9 @@
       "precio_pro_mes": 96,
       "precio_pro_anio": 960,
       "features": [
-        "Ficha médica digital",
-        "Recordatorios automáticos",
-        "Agenda dueño + mascota",
-        "Recetas con stock",
-        "Galería por mascota",
-        "Pet shop y servicios"
+        "Ficha por mascota",
+        "Agenda de dueño y mascota",
+        "Caja del pet shop"
       ]
     },
     {

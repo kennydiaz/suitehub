@@ -1117,37 +1117,52 @@
       "hero": null,
       "es": {
         "titulo": "HUB Enterprise",
-        "tagline": "La edición más completa de SuiteHub, con white-label para revender",
-        "intro": "White-label completo para revender con tu marca, reportes con IA, API ilimitada, SLA, un account manager asignado e integraciones a la medida.",
+        "tagline": "La edición de SuiteHub para negocios con varias sucursales",
+        "intro": "Inventario, ventas y caja por sucursal, traslados con aprobación y reportes para comparar tus locales. Y si tu grupo tiene varias empresas, las ves juntas en un solo tablero.",
         "chips": [
-          "🏷️ White-label completo",
-          "🧠 Reportes con IA",
-          "♾️ API ilimitada",
-          "📞 SLA + account manager"
+          "🏢 Multi-sucursal",
+          "🔄 Traslados con aprobación",
+          "📊 Reportes por sucursal",
+          "🏛️ Varias empresas"
         ],
         "problema": "😩 ¿Tu operación creció y tu sistema actual se te quedó chico?",
-        "solucion": "😎 Hub Enterprise: el siguiente nivel de SuiteHub",
-        "solucion_sub": "Revende SuiteHub con tu propia marca y suma reportes con IA, API sin límites, SLA por contrato, account manager e integraciones hechas a la medida.",
+        "solucion": "😎 Hub Enterprise: todas tus sucursales en un solo sistema",
+        "solucion_sub": "Cada sucursal con su inventario y su caja, traslados entre locales, reportes por sucursal, promociones por correo y documentos con tus plantillas. Con SLA por contrato e integraciones hechas a la medida.",
         "funciones": [
           {
-            "icono": "🏷️",
-            "titulo": "White-label completo",
-            "texto": "Revende SuiteHub con tu propia marca."
+            "icono": "🏢",
+            "titulo": "Multi-sucursal",
+            "texto": "Inventario, ventas y caja por sucursal, y cambias de una a otra sin volver a entrar."
           },
           {
-            "icono": "🧠",
-            "titulo": "Reportes con IA",
-            "texto": "Análisis y resúmenes automáticos."
+            "icono": "🔄",
+            "titulo": "Traslados entre sucursales",
+            "texto": "Un local pide, el otro aprueba y el que recibe confirma. Ves lo que va en tránsito."
           },
           {
-            "icono": "♾️",
-            "titulo": "API ilimitada",
-            "texto": "Sin límites de llamadas ni webhooks."
+            "icono": "📊",
+            "titulo": "Reportes por sucursal",
+            "texto": "Compara ventas, inventario y corte de caja entre tus locales."
+          },
+          {
+            "icono": "🏛️",
+            "titulo": "Varias empresas en un grupo",
+            "texto": "Cada empresa con sus datos separados, y un tablero que suma las cifras de todas."
+          },
+          {
+            "icono": "📣",
+            "titulo": "Promociones por correo",
+            "texto": "Campañas a tus clientes, con baja automática para quien no quiera más."
+          },
+          {
+            "icono": "📄",
+            "titulo": "Documentos con plantillas",
+            "texto": "Genera documentos desde tus propias plantillas y guarda los emitidos."
           },
           {
             "icono": "📞",
-            "titulo": "SLA + account manager",
-            "texto": "Soporte contractual y un consultor dedicado."
+            "titulo": "SLA e integraciones a la medida",
+            "texto": "Tiempos de respuesta por contrato y conexión con los sistemas que ya usa tu empresa, cotizada por proyecto."
           }
         ],
         "beneficios": [
@@ -1159,44 +1174,59 @@
         ],
         "cierre": "Cotización por proyecto según tu negocio y los módulos que necesites.",
         "seo": {
-          "title": "HUB Enterprise: la edición más completa de SuiteHub, con white-label",
-          "description": "White-label completo para revender con tu marca, reportes con IA, API ilimitada, SLA, un account manager asignado e integraciones a la medida."
+          "title": "HUB Enterprise: la edición de SuiteHub para varias sucursales",
+          "description": "Inventario, ventas y caja por sucursal, traslados con aprobación, reportes para comparar tus locales y un tablero para grupos con varias empresas."
         },
         "wa_text": "Hola, me interesa Hub Enterprise 🏢"
       },
       "en": {
         "titulo": "HUB Enterprise",
-        "tagline": "The most complete edition of SuiteHub, with white-label for resale",
-        "intro": "Full white-label so you can resell under your own brand, AI reports, unlimited API, SLA, a dedicated account manager and custom integrations.",
+        "tagline": "The SuiteHub edition for businesses with several branches",
+        "intro": "Inventory, sales and register per branch, transfers with approval and reports to compare your locations. And if your group owns several companies, you see them together on one dashboard.",
         "chips": [
-          "🏷️ Full white-label",
-          "🧠 AI reports",
-          "♾️ Unlimited API",
-          "📞 SLA + account manager"
+          "🏢 Multi-branch",
+          "🔄 Transfers with approval",
+          "📊 Reports per branch",
+          "🏛️ Several companies"
         ],
         "problema": "Has your operation outgrown the system you're using?",
-        "solucion": "Hub Enterprise: the next level of SuiteHub",
-        "solucion_sub": "Resell SuiteHub under your own brand and add AI reports, unlimited API access, a contractual SLA, an account manager and custom integrations.",
+        "solucion": "Hub Enterprise: all your branches in one system",
+        "solucion_sub": "Each branch with its own inventory and register, transfers between locations, reports per branch, email promotions and documents from your templates. With a contractual SLA and custom integrations.",
         "funciones": [
           {
-            "icono": "🏷️",
-            "titulo": "Full white-label",
-            "texto": "Resell SuiteHub under your own brand."
+            "icono": "🏢",
+            "titulo": "Multi-branch",
+            "texto": "Inventory, sales and register per branch, and you switch between them without signing in again."
           },
           {
-            "icono": "🧠",
-            "titulo": "AI reports",
-            "texto": "Automatic analysis and summaries."
+            "icono": "🔄",
+            "titulo": "Transfers between branches",
+            "texto": "One location requests, the other approves and the receiver confirms. You see what is in transit."
           },
           {
-            "icono": "♾️",
-            "titulo": "Unlimited API",
-            "texto": "No limits on calls or webhooks."
+            "icono": "📊",
+            "titulo": "Reports per branch",
+            "texto": "Compare sales, inventory and cash closes across your locations."
+          },
+          {
+            "icono": "🏛️",
+            "titulo": "Several companies in one group",
+            "texto": "Each company keeps its data separate, and one dashboard adds up the figures for all of them."
+          },
+          {
+            "icono": "📣",
+            "titulo": "Email promotions",
+            "texto": "Campaigns to your customers, with automatic unsubscribe."
+          },
+          {
+            "icono": "📄",
+            "titulo": "Documents from templates",
+            "texto": "Generate documents from your own templates and keep the ones you issue."
           },
           {
             "icono": "📞",
-            "titulo": "SLA + account manager",
-            "texto": "Contractual support and a dedicated consultant."
+            "titulo": "SLA and custom integrations",
+            "texto": "Response times by contract and connections to the systems your company already uses, quoted per project."
           }
         ],
         "beneficios": [
@@ -1208,8 +1238,8 @@
         ],
         "cierre": "Quoted per project based on your business and the modules you need.",
         "seo": {
-          "title": "HUB Enterprise: the most complete edition of SuiteHub, with white-label",
-          "description": "Full white-label so you can resell under your own brand, AI reports, unlimited API, SLA, a dedicated account manager and custom integrations."
+          "title": "HUB Enterprise: the SuiteHub edition for several branches",
+          "description": "Inventory, sales and register per branch, transfers with approval, reports to compare your locations and one dashboard for groups with several companies."
         },
         "wa_text": "Hi, I'm interested in Hub Enterprise 🏢"
       }
@@ -3076,172 +3106,82 @@
         "es": "https://suitehub.net/verticales/pet",
         "en": "https://suitehub.net/en/verticals/pet"
       },
-      "hero": {
-        "imagen": "web-1280.webp",
-        "ancho": 1280,
-        "alto": 994
-      },
+      "hero": null,
       "es": {
         "titulo": "HUB Pet",
-        "tagline": "El sistema para tu veterinaria o pet shop 🐾🩺",
-        "intro": "Ficha médica digital por mascota, recordatorios automáticos de vacunas y desparasitación, una agenda que asocia cada cita al dueño y su mascota, y recetas que descuentan del inventario. La caja del pet shop y la factura electrónica con CUFE y QR van integradas. Hecho para Panamá 🇵🇦",
+        "tagline": "Para veterinarias y pet shops · en desarrollo 🐾",
+        "intro": "HUB Pet está en desarrollo y todavía no se puede contratar. Si tienes una veterinaria, una peluquería canina o un pet shop, cuéntanos cómo trabajas y te avisamos cuando esté listo.",
         "chips": [
-          "🩺 Ficha médica digital",
-          "🔔 Recordatorios automáticos",
-          "📅 Agenda dueño + mascota",
-          "💊 Recetas con stock"
+          "🐾 En desarrollo"
         ],
         "problema": "😩 ¿Llevas las fichas de cada mascota en papel, se pierden los carnets de vacunas y nadie recuerda cuándo toca el próximo control?",
-        "solucion": "😎 Desde un mismo sistema llevas la ficha de cada mascota, agendas citas y avisas cuándo toca la próxima vacuna",
-        "solucion_sub": "Cada paciente tiene su ficha digital y el sistema se encarga de recordar vacunas y desparasitaciones. Las citas quedan asociadas al dueño y a la mascota, las recetas descuentan del inventario y en la misma caja cobras lo del pet shop y emites factura electrónica con CUFE y QR. Hecho para Panamá 🇵🇦",
-        "recorrido": [
-          {
-            "imagen": "ficha.webp",
-            "tipo": "desktop",
-            "ancho": 1280,
-            "alto": 994,
-            "titulo": "🩺 Ficha médica por mascota: vacunas, peso, alergias y galería",
-            "texto": "",
-            "puntos": []
-          }
-        ],
+        "solucion": "Queremos reunir la ficha de cada mascota, la agenda y la caja en un mismo sistema",
+        "solucion_sub": "Todavía lo estamos definiendo. Mientras tanto, te mostramos qué puedes resolver con los productos de SuiteHub que ya funcionan.",
+        "recorrido": [],
         "funciones": [
           {
             "icono": "🩺",
-            "titulo": "Ficha médica digital",
-            "texto": "Historial por mascota: vacunas, alergias, peso, tratamientos y notas de cada visita."
-          },
-          {
-            "icono": "🔔",
-            "titulo": "Recordatorios automáticos",
-            "texto": "Avisa por WhatsApp cuándo toca la próxima vacuna, desparasitación o control, y así tus clientes regresan."
+            "titulo": "Ficha por mascota",
+            "texto": "Vacunas, alergias, peso y notas de cada visita en un solo lugar."
           },
           {
             "icono": "📅",
-            "titulo": "Agenda dueño + mascota",
-            "texto": "Citas de veterinaria, peluquería canina y hospitalización en el mismo calendario."
+            "titulo": "Agenda de dueño y mascota",
+            "texto": "Consultas, peluquería y controles en el mismo calendario."
           },
           {
-            "icono": "💊",
-            "titulo": "Recetas con stock",
-            "texto": "Receta el medicamento y se descuenta del inventario. También lleva el control de la venta regulada."
-          },
-          {
-            "icono": "📸",
-            "titulo": "Galería por mascota",
-            "texto": "Fotos de antes y después, radiografías y documentos adjuntos a cada ficha."
-          },
-          {
-            "icono": "🛒",
-            "titulo": "Pet shop y servicios",
-            "texto": "Vende alimentos, accesorios y baños en la misma caja, con el vuelto calculado."
-          },
-          {
-            "icono": "🧾",
-            "titulo": "Factura electrónica",
-            "texto": "Emite con CUFE y QR ante la DGI e imprime en ticket de 80mm o en tamaño carta."
-          },
-          {
-            "icono": "🔒",
-            "titulo": "Roles, auditoría y PWA",
-            "texto": "Permisos por módulo, bitácora de cada acción y app instalable (PWA)."
+            "icono": "🛍️",
+            "titulo": "Caja del pet shop",
+            "texto": "Alimentos, accesorios y servicios cobrados en la misma caja."
           }
         ],
-        "beneficios": [
-          "Ficha médica y galería por mascota",
-          "Recordatorios automáticos de vacunas y desparasitación por WhatsApp",
-          "Pet shop, servicios y caja en un solo sistema",
-          "Incluye factura electrónica DGI (CUFE y QR)",
-          "Funciona en celular, tablet y PC · app instalable (PWA)",
-          "Soporte local · cancela cuando quieras"
-        ],
-        "cierre": "Cotización por proyecto según tu negocio y los módulos que necesites.",
+        "beneficios": [],
+        "cierre": "Escríbenos y te avisamos cuando esté listo.",
         "seo": {
-          "title": "HUB Pet: el sistema para tu veterinaria o pet shop 🐾🩺",
-          "description": "Ficha médica digital por mascota, recordatorios automáticos de vacunas y desparasitación, una agenda que asocia cada cita al dueño y su mascota, y recetas que descuentan del inventario. La caja del pet shop y la factura electrónica con CUFE y QR van integradas. Hecho para Panamá 🇵🇦"
+          "title": "HUB Pet: para veterinarias y pet shops, en desarrollo",
+          "description": "HUB Pet está en desarrollo y todavía no se puede contratar. Cuéntanos cómo trabaja tu veterinaria o pet shop y te avisamos cuando esté listo."
         },
-        "wa_text": "Hola, me interesa Hub Pet 🐾"
+        "wa_text": "Hola, quiero que me avisen cuando esté listo Hub Pet 🐾",
+        "funciones_eyebrow": "Lo que tenemos en plan",
+        "funciones_titulo": "Ideas para HUB Pet"
       },
       "en": {
         "titulo": "HUB Pet",
-        "tagline": "The system for your vet clinic or pet shop 🐾🩺",
-        "intro": "A digital medical chart for every pet, automatic vaccine and deworming reminders, scheduling that ties each appointment to the owner and the pet, and prescriptions that draw down inventory. Pet-shop checkout and invoicing with automatic sales tax are part of the same system. Built for the US 🇺🇸",
+        "tagline": "For vet clinics and pet shops · in development 🐾",
+        "intro": "HUB Pet is in development and is not available yet. If you run a vet clinic, a grooming salon or a pet shop, tell us how you work and we will let you know when it is ready.",
         "chips": [
-          "🩺 Digital medical chart",
-          "🔔 Automatic reminders",
-          "📅 Owner + pet scheduling",
-          "💊 Prescriptions with stock"
+          "🐾 In development"
         ],
         "problema": "😩 Pet charts on paper, vaccine records getting lost, and nobody remembers when the next check-up is due?",
-        "solucion": "😎 Keep every pet's medical chart, book appointments and remind owners about the next vaccine from one system",
-        "solucion_sub": "Every patient has a digital chart, and the system takes care of vaccine and deworming reminders. Appointments are tied to the owner and the pet, prescriptions come out of inventory, and the same register handles pet-shop sales and invoices with automatic sales tax. Built for the US 🇺🇸",
-        "recorrido": [
-          {
-            "imagen": "ficha.webp",
-            "tipo": "desktop",
-            "ancho": 1280,
-            "alto": 994,
-            "titulo": "🩺 Medical chart per pet: vaccines, weight, allergies and gallery",
-            "texto": "",
-            "puntos": []
-          }
-        ],
+        "solucion": "We want to bring each pet’s chart, the schedule and the register into one system",
+        "solucion_sub": "We are still defining it. In the meantime, we can show you what the SuiteHub products already available can do for you.",
+        "recorrido": [],
         "funciones": [
           {
             "icono": "🩺",
-            "titulo": "Digital medical chart",
-            "texto": "History per pet: vaccines, allergies, weight, treatments and notes from every visit."
-          },
-          {
-            "icono": "🔔",
-            "titulo": "Automatic reminders",
-            "texto": "Sends a WhatsApp message when the next vaccine, deworming or check-up is due, so clients keep coming back."
+            "titulo": "A chart per pet",
+            "texto": "Vaccines, allergies, weight and notes from every visit in one place."
           },
           {
             "icono": "📅",
-            "titulo": "Owner + pet scheduling",
-            "texto": "Vet, grooming and boarding appointments in a single calendar."
+            "titulo": "Owner and pet scheduling",
+            "texto": "Visits, grooming and check-ups in the same calendar."
           },
           {
-            "icono": "💊",
-            "titulo": "Prescriptions with stock",
-            "texto": "Prescribe a medication and it comes out of inventory. Controlled-product sales are tracked too."
-          },
-          {
-            "icono": "📸",
-            "titulo": "Gallery per pet",
-            "texto": "Before and after photos, X-rays and documents attached to each chart."
-          },
-          {
-            "icono": "🛒",
-            "titulo": "Pet shop & services",
-            "texto": "Sell food, accessories and grooming at the same register, with change calculated for you."
-          },
-          {
-            "icono": "🧾",
-            "titulo": "Invoicing",
-            "texto": "Issue invoices and receipts with automatic sales tax, and print them on 80mm receipt paper or letter size."
-          },
-          {
-            "icono": "🔒",
-            "titulo": "Roles, audit & PWA",
-            "texto": "Per-module permissions, a log of every action and an installable app (PWA)."
+            "icono": "🛍️",
+            "titulo": "Pet shop register",
+            "texto": "Food, accessories and services at the same register."
           }
         ],
-        "beneficios": [
-          "Medical chart and gallery per pet",
-          "Automatic vaccine and deworming reminders by WhatsApp",
-          "Pet shop, services and register in one system",
-          "Invoicing with automatic sales tax included",
-          "Works on phone, tablet and PC · installable app (PWA)",
-          "Local support · cancel anytime"
-        ],
-        "cierre": "Quoted per project based on your business and the modules you need.",
+        "beneficios": [],
+        "cierre": "Message us and we will let you know when it is ready.",
         "seo": {
-          "title": "HUB Pet: the system for your vet clinic or pet shop 🐾🩺",
-          "description": "A digital medical chart for every pet, automatic vaccine and deworming reminders, scheduling that ties each appointment to the owner and the pet, and prescriptions that draw down inventory. Pet-shop checkout and invoicing with automatic sales tax are part of the same system. Built for the US 🇺🇸"
+          "title": "HUB Pet: for vet clinics and pet shops, in development",
+          "description": "HUB Pet is in development and is not available yet. Tell us how your vet clinic or pet shop works and we will let you know when it is ready."
         },
-        "wa_text": "Hi, I'm interested in Hub Pet 🐾"
+        "wa_text": "Hi, please let me know when Hub Pet is ready 🐾",
+        "funciones_eyebrow": "What we have planned",
+        "funciones_titulo": "Ideas for HUB Pet"
       }
     },
     "phone": {
@@ -4400,37 +4340,47 @@
       "hero": null,
       "es": {
         "titulo": "HUB Pro",
-        "tagline": "La edición de SuiteHub para negocios que crecen",
-        "intro": "Maneja varias sucursales, automatiza tareas y conecta SuiteHub con lo que ya usas: API REST (100 000 solicitudes al mes), webhooks, WhatsApp Business y tu propia marca.",
+        "tagline": "La edición de SuiteHub a la medida de tu negocio",
+        "intro": "El sistema con tu nombre, tus colores y tu logo. Programa lo que facturas cada mes, avisa por correo a quien te debe y conecta tu página web por API para recibir contactos y solicitudes.",
         "chips": [
-          "🏢 Multi-sucursal",
+          "🎨 Tu marca",
           "🤖 Automatizaciones",
-          "🔌 API REST + Webhooks",
-          "💬 WhatsApp Business"
+          "🧾 Facturas recurrentes",
+          "🔌 API REST"
         ],
         "problema": "😩 ¿Tu operación creció y tu sistema actual se te quedó chico?",
-        "solucion": "😎 Hub Pro: SuiteHub para una operación más grande",
-        "solucion_sub": "Multi-sucursal, automatizaciones, API REST con 100 000 solicitudes al mes, webhooks, WhatsApp Business y el sistema con tu propia marca.",
+        "solucion": "😎 Hub Pro: el sistema se adapta a tu forma de trabajar",
+        "solucion_sub": "Tu marca en el sistema y en tus documentos, facturas recurrentes, avisos de cobro por correo, comisiones de tu equipo y una API con permisos por integración.",
         "funciones": [
           {
-            "icono": "🏢",
-            "titulo": "Multi-sucursal",
-            "texto": "Stock, ventas y usuarios por sucursal, con transferencias."
+            "icono": "🎨",
+            "titulo": "Tu propia marca",
+            "texto": "Tu nombre, tus colores y tu logo en el sistema, y tus facturas y cotizaciones con plantillas que puedes editar."
           },
           {
             "icono": "🤖",
-            "titulo": "Automatizaciones",
-            "texto": "Tareas programadas, recordatorios y flujos."
+            "titulo": "Automatizaciones por correo",
+            "texto": "Avisos de cobro a clientes con saldo vencido y resúmenes para gerencia. Cada envío se enciende o se apaga desde un solo tablero."
+          },
+          {
+            "icono": "🧾",
+            "titulo": "Facturas recurrentes",
+            "texto": "Programas lo que cobras cada mes y la factura se crea sola, lista para que la revises y la emitas."
           },
           {
             "icono": "🔌",
-            "titulo": "API REST + Webhooks",
-            "texto": "Integra SuiteHub con tus otras herramientas (100 000 solicitudes al mes)."
+            "titulo": "API REST",
+            "texto": "Registra contactos desde tu página web, importa clientes y abre solicitudes de soporte. Cada integración tiene su token y sus permisos."
+          },
+          {
+            "icono": "👥",
+            "titulo": "Personal y comisiones",
+            "texto": "Tu equipo, su asistencia y lo que gana cada quien por sus ventas."
           },
           {
             "icono": "💬",
-            "titulo": "WhatsApp Business",
-            "texto": "Envía notificaciones y confirmaciones a tus clientes."
+            "titulo": "Envío por correo o WhatsApp",
+            "texto": "Manda facturas y cotizaciones por correo, o abre WhatsApp con el mensaje ya escrito."
           }
         ],
         "beneficios": [
@@ -4441,44 +4391,54 @@
         ],
         "cierre": "Cotización por proyecto según tu negocio y los módulos que necesites.",
         "seo": {
-          "title": "HUB Pro: la edición de SuiteHub para negocios que crecen",
-          "description": "HUB Pro es la edición de SuiteHub para negocios con más de una sucursal: automatizaciones, API REST (100 000 solicitudes al mes), webhooks, WhatsApp Business y tu propia marca."
+          "title": "HUB Pro: la edición de SuiteHub a la medida de tu negocio",
+          "description": "HUB Pro es la edición de SuiteHub con tu marca: facturas recurrentes, avisos de cobro por correo, comisiones de tu equipo y API REST con permisos por integración."
         },
         "wa_text": "Hola, me interesa Hub Pro ⭐"
       },
       "en": {
         "titulo": "HUB Pro",
-        "tagline": "The SuiteHub edition for growing businesses",
-        "intro": "Run several branches, automate tasks and connect SuiteHub to the tools you already use: REST API (100,000 requests a month), webhooks, WhatsApp Business and your own branding.",
+        "tagline": "The SuiteHub edition that fits your business",
+        "intro": "The system with your name, your colors and your logo. Schedule what you bill every month, email customers who owe you, and connect your website through the API to receive leads and requests.",
         "chips": [
-          "🏢 Multi-branch",
+          "🎨 Your brand",
           "🤖 Automations",
-          "🔌 REST API + Webhooks",
-          "💬 WhatsApp Business"
+          "🧾 Recurring invoices",
+          "🔌 REST API"
         ],
         "problema": "Has your business outgrown the system you're using?",
-        "solucion": "Hub Pro: SuiteHub for a bigger operation",
-        "solucion_sub": "Multi-branch, automations, a REST API with 100,000 requests a month, webhooks, WhatsApp Business and the system under your own brand.",
+        "solucion": "Hub Pro: the system adapts to the way you work",
+        "solucion_sub": "Your brand on the system and your documents, recurring invoices, payment reminders by email, team commissions and an API with permissions per integration.",
         "funciones": [
           {
-            "icono": "🏢",
-            "titulo": "Multi-branch",
-            "texto": "Stock, sales and users per branch, with transfers."
+            "icono": "🎨",
+            "titulo": "Your own brand",
+            "texto": "Your name, colors and logo on the system, and invoices and quotes with templates you can edit."
           },
           {
             "icono": "🤖",
-            "titulo": "Automations",
-            "texto": "Scheduled tasks, reminders and flows."
+            "titulo": "Email automations",
+            "texto": "Payment reminders for customers with overdue balances, and summaries for management. Turn each one on or off from a single dashboard."
+          },
+          {
+            "icono": "🧾",
+            "titulo": "Recurring invoices",
+            "texto": "Schedule what you bill every month and the invoice is created on its own, ready for you to review and issue."
           },
           {
             "icono": "🔌",
-            "titulo": "REST API + Webhooks",
-            "texto": "Integrate SuiteHub with your other tools (100,000 requests a month)."
+            "titulo": "REST API",
+            "texto": "Register leads from your website, import customers and open support requests. Each integration has its own token and permissions."
+          },
+          {
+            "icono": "👥",
+            "titulo": "Staff and commissions",
+            "texto": "Your team, their attendance and what each person earns on their sales."
           },
           {
             "icono": "💬",
-            "titulo": "WhatsApp Business",
-            "texto": "Send notifications and confirmations to your customers."
+            "titulo": "Send by email or WhatsApp",
+            "texto": "Email your invoices and quotes, or open WhatsApp with the message already written."
           }
         ],
         "beneficios": [
@@ -4489,8 +4449,8 @@
         ],
         "cierre": "Quoted per project based on your business and the modules you need.",
         "seo": {
-          "title": "HUB Pro: the SuiteHub edition for growing businesses",
-          "description": "HUB Pro is the SuiteHub edition for businesses with more than one branch: automations, a REST API (100,000 requests a month), webhooks, WhatsApp Business and your own branding."
+          "title": "HUB Pro: the SuiteHub edition that fits your business",
+          "description": "HUB Pro is the SuiteHub edition with your own brand: recurring invoices, payment reminders by email, team commissions and a REST API with permissions per integration."
         },
         "wa_text": "Hi, I'm interested in Hub Pro ⭐"
       }
