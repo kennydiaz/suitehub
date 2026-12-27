@@ -391,5 +391,77 @@
       "en": "The arepa, burger and hot dog counter runs on a single touchscreen at the end of the bar. From that grid of large buttons the staff takes the order and charges for it without leaving the service point, with DGI electronic invoicing built in."
     },
     "vertical": "pos"
+  },
+  {
+    "slug": "ventas-jimmy",
+    "nombre": "Ventas Jimmy",
+    "sector": {
+      "es": "Minimarket y variedades",
+      "en": "Minimarket and general store"
+    },
+    "foto": "/images/casos/ventas-jimmy.webp",
+    "alt": {
+      "es": "Cajera de Ventas Jimmy frente a la caja con HUB Market, y arriba la pantalla del cliente con los artículos y el total",
+      "en": "A Ventas Jimmy cashier at a register running HUB Market, with the customer display above showing the items and the total"
+    },
+    "texto": {
+      "es": "Mientras la cajera pasa los productos, el cliente ve en su propia pantalla cada artículo y el total. Si algo no cuadra, se aclara ahí mismo, antes de pagar.",
+      "en": "While the cashier rings up the items, customers see each one and the total on their own screen. If something looks off, it gets sorted out right there, before paying."
+    },
+    "vertical": "market"
+  },
+  {
+    "slug": "la-cantina-de-villa",
+    "nombre": "La Cantina de Villa",
+    "sector": {
+      "es": "Restaurante mexicano",
+      "en": "Mexican restaurant"
+    },
+    "foto": "/images/casos/la-cantina-de-villa.webp",
+    "alt": {
+      "es": "Terminal con HUB POS en la caja de La Cantina de Villa, con el menú por categorías y el buffet del salón al fondo",
+      "en": "A HUB POS terminal at the La Cantina de Villa register, with the menu by category and the dining room buffet behind it"
+    },
+    "texto": {
+      "es": "El menú está por categorías y colores: tacos, cafés con licor, buffet dominical. La cuenta de la mesa se arma al lado, con el salón a la vista desde la caja.",
+      "en": "The menu is laid out by category and color: tacos, coffee with liquor, Sunday buffet. The table's check builds up alongside, with the dining room in view from the register."
+    },
+    "vertical": "pos"
+  },
+  {
+    "slug": "cheese-world",
+    "nombre": "Cheese World",
+    "sector": {
+      "es": "Venta de quesos, cerca de Capira",
+      "en": "Cheese shop near Capira"
+    },
+    "foto": "/images/casos/cheese-world.webp",
+    "alt": {
+      "es": "Dos personas detrás del mostrador de Cheese World miran la terminal con la pantalla de inicio de HUB POS",
+      "en": "Two people behind the Cheese World counter look at the terminal showing the HUB POS home screen"
+    },
+    "texto": {
+      "es": "Una parada de quesos en la carretera, cerca de Capira. Caja, menú, inventario y reportes salen en la misma pantalla de inicio, y el equipo entra a lo que necesita desde el mostrador.",
+      "en": "A roadside cheese stop near Capira. Register, menu, inventory and reports are all on the same home screen, and the team opens what they need from the counter."
+    },
+    "vertical": "pos"
+  },
+  {
+    "slug": "el-caribe",
+    "nombre": "El Caribe",
+    "sector": {
+      "es": "Restaurante",
+      "en": "Restaurant"
+    },
+    "foto": "/images/casos/el-caribe.webp",
+    "alt": {
+      "es": "Monitor con la pantalla de inicio de HUB POS en inglés sobre el mostrador de El Caribe, junto a las mesas del salón",
+      "en": "A monitor with the HUB POS home screen in English on the El Caribe counter, next to the dining room tables"
+    },
+    "texto": {
+      "es": "Aquí el sistema se usa en inglés. Desde la caja, junto al salón, se llega a las mesas, el menú, los clientes y los reportes.",
+      "en": "Here the system runs in English. From the register, right by the dining room, they get to tables, the menu, customers and reports."
+    },
+    "vertical": "pos"
   }
 ]
