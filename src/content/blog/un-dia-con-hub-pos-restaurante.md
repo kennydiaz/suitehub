@@ -58,7 +58,7 @@ El que está en su casa puede pedir por el menú digital. Le compartes el enlace
 
 ## Y si se cae el internet
 
-Pasa. Y casi siempre un viernes a las ocho de la noche. HUB POS corre en la red local del restaurante, así que la caja, la cocina y los celulares siguen conectados entre ellos aunque se vaya el internet. Se sigue vendiendo. Si prefieres tenerlo en la nube, también se puede.
+Pasa. Y casi siempre un viernes a las ocho de la noche. HUB POS trabaja en la nube, así que necesita conexión. Por eso recomendamos tener una segunda a mano: un router con datos móviles, o el celular compartiendo internet con la caja. Se cambia de red y se sigue vendiendo.
 
 ## 11 p.m. El cierre
 

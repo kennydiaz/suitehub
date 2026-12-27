@@ -41,7 +41,7 @@ const ediciones = [
       sucursales: 1, usuarios: 8, registros: 5000, almacenamiento: '10 GB',
     },
     modulos: [
-      { icon: 'fa-receipt',           name: 'Facturación electrónica DGI', desc: '32 reglas DGI verificadas, 0 rechazos en producción' },
+      { icon: 'fa-receipt',           name: 'Facturación electrónica DGI', desc: '32 reglas DGI verificadas, con CUFE y QR oficial' },
       { icon: 'fa-hand-holding-dollar', name: 'CxC con recibos multi-factura', desc: 'Un pago aplicado a varias facturas a la vez' },
       { icon: 'fa-file-invoice',      name: 'Cotizaciones con conversión', desc: 'La cotización aceptada pasa a factura en 1 clic' },
       { icon: 'fa-arrow-right-arrow-left', name: 'Movimientos de inventario', desc: 'Entradas, salidas y ajustes, todo auditado' },
@@ -58,17 +58,17 @@ const ediciones = [
     priceYearly: 640,
     color: 'brand',
     icon:       'fa-crown',
-    ideal:      'Pymes de 10 a 20 empleados que quieren el sistema a su medida, con su marca en cada factura, automatizaciones y conexión con su contabilidad o tienda en línea.',
-    description:'Aquí el sistema empieza a llevar tu marca. Tu logo, tus colores y tu dominio aparecen en facturas, correos y portal. Puedes programar automatizaciones, como recordatorios de cobro o seguimientos, conectar tu contabilidad o tu e-commerce por API REST y hablar con tus clientes por WhatsApp Business sin salir del sistema.',
+    ideal:      'Pymes de 10 a 20 empleados que quieren el sistema a su medida, con su marca en cada factura, automatizaciones y una API para conectar otros sistemas.',
+    description:'Aquí el sistema empieza a llevar tu marca. Tu logo, tus colores y tu dominio aparecen en facturas, correos y portal. Programas recordatorios de cobro y facturas recurrentes, y conectas otros sistemas por API REST.',
     limits: {
       sucursales: 1, usuarios: 20, registros: 50000, almacenamiento: '50 GB',
     },
     modulos: [
       { icon: 'fa-palette',      name: 'Branding propio',         desc: 'Tu logo, colores y dominio en facturas, correos y portal' },
-      { icon: 'fa-robot',        name: 'Automatizaciones',        desc: 'Recordatorios de cobro, seguimientos, alertas de stock' },
-      { icon: 'fa-code',         name: 'API REST',                desc: '100,000 llamadas/mes con OpenAPI 3.0' },
-      { icon: 'fa-comments',     name: 'WhatsApp Business',       desc: 'Plantillas aprobadas por Meta y envío automático' },
-      { icon: 'fa-bolt',         name: 'Webhooks',                desc: 'Avisa a tus otros sistemas apenas pasa algo' },
+      { icon: 'fa-robot',        name: 'Automatizaciones',        desc: 'Recordatorios de cobro y cierre del día por correo' },
+      { icon: 'fa-code',         name: 'API REST',                desc: 'Conecta otros sistemas con un token por integración' },
+      { icon: 'fa-receipt',      name: 'Facturas recurrentes',    desc: 'Lo que cobras cada mes queda programado' },
+      { icon: 'fa-users',        name: 'Personal y comisiones',   desc: 'Tu equipo y lo que gana cada quien por sus ventas' },
       { icon: 'fa-chart-pie',    name: 'Reportes Nivel 3 (PDF)',  desc: 'Plantillas dinámicas con campos variables editables' },
     ],
     extras: ['Soporte prioritario', 'Onboarding asistido (4h)', 'Capacitación inicial'],
@@ -82,19 +82,19 @@ const ediciones = [
     color:      'amber',
     icon:       'fa-trophy',
     ideal:      'Negocios con varias sedes, como una cadena de talleres, un restaurante con 3 locales o un grupo médico con varios consultorios. La sucursal principal está incluida y cada sucursal adicional suma $64/mes.',
-    description:'Es la edición para operar con varias sucursales. Ves inventario, ventas y reportes por sede o consolidados, haces transferencias entre locales y tienes incluido cualquier vertical. También trae white-label completo para vender SuiteHub con tu marca, API ilimitada, SLA, onboarding dedicado e integraciones a la medida.',
+    description:'Es la edición para operar con varias sucursales. Ves inventario, ventas y reportes por sede o consolidados, haces transferencias entre locales y tienes incluido cualquier vertical. También trae promociones por correo, documentos con plantillas, SLA, onboarding dedicado e integraciones a la medida.',
     limits: {
       sucursales: '1 + $64/mes c/adicional', usuarios: 50, registros: 'Ilimitados', almacenamiento: '200 GB',
     },
     modulos: [
       { icon: 'fa-building',        name: 'Multi-sucursal',          desc: 'Inventario, ventas y reportes por sucursal o consolidados' },
-      { icon: 'fa-palette',         name: 'White-label completo',    desc: 'Vende SuiteHub con tu propia marca y dominio' },
-      { icon: 'fa-code-branch',     name: 'API ilimitada',           desc: 'Sin tope de llamadas, webhooks bidireccionales' },
+      { icon: 'fa-robot',           name: 'Promociones por correo',  desc: 'Campañas a tus clientes, con baja automática para quien no quiera más' },
+      { icon: 'fa-file-pdf',        name: 'Documentos',              desc: 'Documentos generados desde tus propias plantillas' },
       { icon: 'fa-arrows-up-down-left-right', name: 'Transferencias inter-sucursal', desc: 'Salida y entrada en un solo movimiento auditado' },
       { icon: 'fa-graduation-cap',  name: 'Onboarding dedicado',     desc: 'Un consultor de SuiteHub asignado y plan de migración' },
       { icon: 'fa-plug',            name: 'Integraciones custom',    desc: 'Conexión con los sistemas que ya usa tu empresa' },
     ],
-    extras: ['SLA contractual', 'Account manager dedicado', 'Backup geográfico (Tier 3)'],
+    extras: ['SLA contractual', 'Backup geográfico (Tier 3)'],
   },
 ];
 
@@ -115,7 +115,7 @@ const colorMap = {
   amber:  { bg: 'from-amber-500/10', border: 'border-amber-500/30', text: 'text-amber-400', dot: 'bg-amber-400' },
 };
 ---
-<BaseLayout title="Ediciones · SuiteHub" description="SuiteHub viene en cuatro ediciones: Hub Lite ($24), Hub Core ($48), Hub Pro ($64) y Hub Enterprise ($196). Cuando creces, cambias de edición sin migrar.">
+<BaseLayout title="Ediciones · SuiteHub" description="SuiteHub viene en cuatro ediciones: Hub Lite ($24), Hub Core ($48), Hub Pro ($96) y Hub Enterprise ($196). Cuando creces, cambias de edición sin migrar.">
 
   <!-- Hero -->
   <section class="relative overflow-hidden">

@@ -26,9 +26,9 @@ Un turno normal mezcla pedidos para llevar, mesas que abren y cierran, modificac
 - **Inventario que se descuenta solo.** Con recetas: cuando vendes un plato, se rebaja del stock lo que lleva. Es la única forma de saber cuánto te cuesta en realidad cada plato y cuándo toca reponer.
 - **Facturación electrónica DGI integrada.** Que el ticket salga ya como comprobante válido, sin pasar la venta a otro programa.
 
-## Por qué "offline-first" no es un lujo en Panamá
+## ¿Y si se cae el internet?
 
-Todos sabemos cómo es el internet aquí: se cae justo en la hora pico. Un sistema *offline-first* sigue tomando pedidos y cobrando aunque se vaya la red, y cuando vuelve, sincroniza todo solo. Si no, te toca decirle al cliente "no hay sistema, no podemos cobrar", y eso se paga en ventas perdidas y clientes molestos. Pregunta siempre: **¿qué pasa si se cae el internet a las 8 p.m. un viernes?**
+Todos sabemos cómo es el internet aquí: se cae justo en la hora pico. Antes de firmar con cualquier sistema, pregunta: **¿qué pasa si se cae el internet a las 8 p.m. un viernes?** Si el sistema trabaja en la nube, ten lista una segunda conexión, como un router con datos móviles o el celular compartiendo internet, y pruébala antes de necesitarla. Es una inversión pequeña al lado de tener que decirle al cliente "no hay sistema, no podemos cobrar".
 
 ## Facturación electrónica: que venga incluida, no pegada con cinta
 
@@ -38,7 +38,7 @@ En Panamá la factura electrónica de la DGI ya es parte del día a día (lo exp
 
 En SuiteHub hicimos **HUB Restaurant** con esta lista en mente. Junta el POS, las mesas, la caja y los ajustes del negocio:
 
-- POS táctil con modificadores, propina y cobro, que **funciona sin internet**.
+- POS táctil con modificadores, propina y cobro con vuelto.
 - Plano de mesas en vivo con rondas, dividir cuenta y comanda a cocina.
 - Caja con arqueo y reporte Z, e inventario por receta que descuenta stock al vender.
 - Facturación electrónica DGI integrada (conectada a tu PAC).
