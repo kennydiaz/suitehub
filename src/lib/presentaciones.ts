@@ -111,6 +111,9 @@ const Producto = z.object({
 });
 
 export type Idioma = 'es' | 'en';
+
+/** Productos que todavía no existen: su página no ofrece una demo. Al lanzar uno, sácalo de aquí. */
+export const EN_DESARROLLO = ['pet', 'clinic', 'inmobiliaria', 'phone', 'traffic'];
 export type Producto = z.infer<typeof Producto>;
 export type Bloque = z.infer<typeof Bloque>;
 export type Partes = z.infer<typeof Partes>;

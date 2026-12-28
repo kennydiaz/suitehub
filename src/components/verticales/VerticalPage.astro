@@ -17,7 +17,7 @@
  * con `noindex` y fuera de los listados y del sitemap: existe para poder mandarla.
  */
 import BaseLayout from '../../layouts/BaseLayout.astro';
-import { bloque, imagen, partes, ruta } from '../../lib/presentaciones';
+import { EN_DESARROLLO, bloque, imagen, partes, ruta } from '../../lib/presentaciones';
 import type { Idioma, Producto } from '../../lib/presentaciones';
 import instalaciones from '../../data/instalaciones.json';
 
@@ -30,6 +30,7 @@ interface Props {
 const { p, lang, borrador = false } = Astro.props;
 const b = bloque(p, lang);
 const hero = p.hero;
+const conDemo = !EN_DESARROLLO.includes(p.slug);
 
 const UI = {
   es: {
@@ -159,9 +160,11 @@ const faq = b.preguntas.length > 0 ? {
             <a href={waInfo} target="_blank" rel="noopener" class="btn bg-emerald-500 text-white hover:bg-emerald-400 shadow-glow-sm">
               <svg class="ico text-lg" aria-hidden="true"><use href="#i-whatsapp"></use></svg> {UI.pregunta} {b.titulo}
             </a>
-            <a href={waDemo} target="_blank" rel="noopener" class="btn-secondary">
-              <i class="fa-solid fa-play"></i> {UI.demo}
-            </a>
+            {conDemo && (
+              <a href={waDemo} target="_blank" rel="noopener" class="btn-secondary">
+                <i class="fa-solid fa-play"></i> {UI.demo}
+              </a>
+            )}
           </div>
 
           {b.chips.length > 0 && (
