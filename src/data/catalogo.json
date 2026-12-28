@@ -361,10 +361,9 @@
       "precio_pro_mes": 96,
       "precio_pro_anio": 960,
       "features": [
-        "Expediente digital",
-        "Agenda multi-médico",
-        "Recetas digitales",
-        "Seguros médicos"
+        "Expediente por paciente",
+        "Agenda por médico",
+        "Recetas y facturación"
       ]
     },
     {
@@ -464,10 +463,9 @@
       "precio_pro_mes": 96,
       "precio_pro_anio": 960,
       "features": [
-        "Catálogo de propiedades",
-        "Pipeline de leads",
-        "Contratos de alquiler",
-        "Comisiones agentes"
+        "Cartera de propiedades",
+        "Interesados por etapa",
+        "Alquileres y comisiones"
       ]
     },
     {
@@ -532,10 +530,9 @@
       "precio_pro_mes": 96,
       "precio_pro_anio": 960,
       "features": [
-        "Diagnóstico inicial",
-        "Cotización al cliente",
-        "Repuestos vinculados",
-        "Garantía digital"
+        "Recepción del equipo",
+        "Cotización y repuestos",
+        "Garantía de la reparación"
       ]
     },
     {
@@ -670,12 +667,9 @@
       "precio_pro_mes": 96,
       "precio_pro_anio": 960,
       "features": [
-        "Conteo de afluencia",
-        "Mapas de calor",
-        "Dwell time",
-        "Conversión visita→venta",
-        "Comparativas",
-        "Alertas de aforo"
+        "Conteo de personas",
+        "Movimiento por zona",
+        "Visitas y ventas"
       ]
     },
     {

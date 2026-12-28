@@ -775,99 +775,79 @@
       "hero": null,
       "es": {
         "titulo": "HUB Clinic",
-        "tagline": "Para consultorios médicos, odontológicos y clínicas multi-especialidad.",
-        "intro": "Expediente clínico digital, agenda por médico, recetas electrónicas, historial de pacientes y facturación a aseguradoras.",
+        "tagline": "Para consultorios y clínicas · en desarrollo 🩺",
+        "intro": "HUB Clinic está en desarrollo y todavía no se puede contratar. Si tienes un consultorio médico u odontológico, o una clínica, cuéntanos cómo trabajas y te avisamos cuando esté listo.",
         "chips": [
-          "🩺 Expediente digital",
-          "📅 Agenda multi-médico",
-          "💊 Recetas digitales",
-          "✅ Seguros médicos"
+          "🩺 En desarrollo"
         ],
         "problema": "😩 ¿Las citas en una libreta o por WhatsApp y los expedientes en carpetas de papel?",
-        "solucion": "😎 Gestiona tu consultorio o clínica desde el celular o la PC",
-        "solucion_sub": "Lleva el expediente y el historial de cada paciente, la agenda de cada médico, las recetas y la facturación a aseguradoras en el mismo sistema.",
+        "solucion": "Queremos reunir el expediente de cada paciente, la agenda y las recetas en un mismo sistema",
+        "solucion_sub": "Todavía lo estamos definiendo. Mientras tanto, te mostramos qué puedes resolver con los productos de SuiteHub que ya funcionan.",
+        "recorrido": [],
         "funciones": [
           {
-            "icono": "🩺",
-            "titulo": "Expediente digital",
-            "texto": "Notas SOAP, antecedentes y signos vitales"
+            "icono": "📋",
+            "titulo": "Expediente por paciente",
+            "texto": "Antecedentes, signos vitales y notas de cada consulta en un solo lugar."
           },
           {
             "icono": "📅",
-            "titulo": "Agenda multi-médico",
-            "texto": "Por especialista, sala o equipo"
+            "titulo": "Agenda por médico",
+            "texto": "Las citas de cada especialista en el mismo calendario."
           },
           {
             "icono": "💊",
-            "titulo": "Recetas digitales",
-            "texto": "En PDF firmado o impresas, con control para recetas reguladas"
-          },
-          {
-            "icono": "✅",
-            "titulo": "Seguros médicos",
-            "texto": "Facturación a aseguradoras con sus códigos"
+            "titulo": "Recetas y facturación",
+            "texto": "La receta y la factura de la consulta, desde el expediente."
           }
         ],
-        "beneficios": [
-          "Incluye factura electrónica DGI",
-          "Soporte técnico incluido",
-          "Todas las actualizaciones",
-          "Sin costo de instalación · cancela cuando quieras"
-        ],
-        "cierre": "Cotización por proyecto según tu negocio y los módulos que necesites.",
+        "beneficios": [],
+        "cierre": "Escríbenos y te avisamos cuando esté listo.",
         "seo": {
-          "title": "HUB Clinic: sistema para consultorios médicos, odontológicos y clínicas multi-especialidad",
-          "description": "Expediente clínico digital, agenda por médico, recetas electrónicas, historial de pacientes y facturación a aseguradoras."
+          "title": "HUB Clinic: para consultorios y clínicas, en desarrollo",
+          "description": "HUB Clinic está en desarrollo y todavía no se puede contratar. Cuéntanos cómo trabaja tu consultorio o clínica y te avisamos cuando esté listo."
         },
-        "wa_text": "Hola, me interesa Hub Clinic 🩺"
+        "wa_text": "Hola, quiero que me avisen cuando esté listo Hub Clinic 🩺",
+        "funciones_eyebrow": "Lo que tenemos en plan",
+        "funciones_titulo": "Ideas para HUB Clinic"
       },
       "en": {
         "titulo": "HUB Clinic",
-        "tagline": "For medical and dental practices and multi-specialty clinics.",
-        "intro": "Digital clinical records, schedules by doctor, electronic prescriptions, patient history and billing to insurers.",
+        "tagline": "For medical practices and clinics · in development 🩺",
+        "intro": "HUB Clinic is in development and is not available yet. If you run a medical or dental practice, or a clinic, tell us how you work and we will let you know when it is ready.",
         "chips": [
-          "✅ Digital records",
-          "✅ Multi-doctor schedule",
-          "✅ Digital prescriptions",
-          "✅ Health insurance"
+          "🩺 In development"
         ],
-        "problema": "Appointments in a notebook or on WhatsApp, and patient records in paper folders?",
-        "solucion": "Run your practice or clinic from your phone or PC",
-        "solucion_sub": "Keep each patient's record and history, each doctor's schedule, prescriptions and insurance billing in the same system.",
+        "problema": "😩 Appointments in a notebook or on WhatsApp, and patient records in paper folders?",
+        "solucion": "We want to bring each patient’s record, the schedule and prescriptions into one system",
+        "solucion_sub": "We are still defining it. In the meantime, we can show you what the SuiteHub products already available can do for you.",
+        "recorrido": [],
         "funciones": [
           {
-            "icono": "✅",
-            "titulo": "Digital records",
-            "texto": "SOAP notes, medical history and vital signs"
+            "icono": "📋",
+            "titulo": "A record per patient",
+            "texto": "History, vital signs and notes from every visit in one place."
           },
           {
-            "icono": "✅",
-            "titulo": "Multi-doctor schedule",
-            "texto": "By specialist, room or equipment"
+            "icono": "📅",
+            "titulo": "A schedule per doctor",
+            "texto": "Every specialist’s appointments in the same calendar."
           },
           {
-            "icono": "✅",
-            "titulo": "Digital prescriptions",
-            "texto": "Signed PDF or printed, with controls for regulated prescriptions"
-          },
-          {
-            "icono": "✅",
-            "titulo": "Health insurance",
-            "texto": "Billing to insurers using their codes"
+            "icono": "💊",
+            "titulo": "Prescriptions and invoicing",
+            "texto": "The prescription and the invoice for the visit, from the patient’s record."
           }
         ],
-        "beneficios": [
-          "Invoicing included",
-          "Technical support included",
-          "All updates included",
-          "No setup fee · cancel anytime"
-        ],
-        "cierre": "Quoted per project based on your business and the modules you need.",
+        "beneficios": [],
+        "cierre": "Message us and we will let you know when it is ready.",
         "seo": {
-          "title": "HUB Clinic: software for medical and dental practices and multi-specialty clinics",
-          "description": "Digital clinical records, schedules by doctor, electronic prescriptions, patient history and billing to insurers."
+          "title": "HUB Clinic: for medical practices and clinics, in development",
+          "description": "HUB Clinic is in development and is not available yet. Tell us how your practice or clinic works and we will let you know when it is ready."
         },
-        "wa_text": "Hi, I'm interested in Hub Clinic 🩺"
+        "wa_text": "Hi, please let me know when Hub Clinic is ready 🩺",
+        "funciones_eyebrow": "What we have planned",
+        "funciones_titulo": "Ideas for HUB Clinic"
       }
     },
     "core": {
@@ -2050,99 +2030,79 @@
       "hero": null,
       "es": {
         "titulo": "HUB Inmobiliaria",
-        "tagline": "Para corredoras inmobiliarias y desarrolladoras pequeñas.",
-        "intro": "Tu cartera de propiedades, los leads según su etapa en el pipeline, los contratos de alquiler con cobro recurrente y las comisiones de tus agentes.",
+        "tagline": "Para corredoras y desarrolladoras pequeñas · en desarrollo 🏠",
+        "intro": "HUB Inmobiliaria está en desarrollo y todavía no se puede contratar. Si tienes una corredora de bienes raíces o una desarrolladora pequeña, cuéntanos cómo trabajas y te avisamos cuando esté listo.",
         "chips": [
-          "🗂️ Catálogo de propiedades",
-          "✅ Pipeline de leads",
-          "📄 Contratos de alquiler",
-          "💸 Comisiones agentes"
+          "🏠 En desarrollo"
         ],
-        "problema": "😩 ¿Controlas tu negocio con cuadernos, WhatsApp y hojas de cálculo?",
-        "solucion": "😎 Gestiona tu inmobiliaria desde el celular o la PC",
-        "solucion_sub": "Organiza tus propiedades, sigue cada lead hasta el cierre, cobra los alquileres cada mes y calcula lo que le toca a cada agente.",
+        "problema": "😩 ¿Las propiedades en una hoja de cálculo, los interesados en WhatsApp y las comisiones a mano?",
+        "solucion": "Queremos reunir las propiedades, los interesados y los alquileres en un mismo sistema",
+        "solucion_sub": "Todavía lo estamos definiendo. Mientras tanto, te mostramos qué puedes resolver con los productos de SuiteHub que ya funcionan.",
+        "recorrido": [],
         "funciones": [
           {
             "icono": "🗂️",
-            "titulo": "Catálogo de propiedades",
-            "texto": "Fotos, video, precio y estado"
+            "titulo": "Cartera de propiedades",
+            "texto": "Fotos, precio y estado de cada propiedad en un solo lugar."
           },
           {
-            "icono": "✅",
-            "titulo": "Pipeline de leads",
-            "texto": "Interesado → visita → oferta → cierre"
+            "icono": "🤝",
+            "titulo": "Interesados por etapa",
+            "texto": "Del primer contacto a la visita, la oferta y el cierre."
           },
           {
             "icono": "📄",
-            "titulo": "Contratos de alquiler",
-            "texto": "Cobro mensual automático y garantías"
-          },
-          {
-            "icono": "💸",
-            "titulo": "Comisiones agentes",
-            "texto": "Por venta cerrada o por alquiler gestionado"
+            "titulo": "Alquileres y comisiones",
+            "texto": "Los contratos de alquiler y lo que le toca a cada agente."
           }
         ],
-        "beneficios": [
-          "Incluye factura electrónica DGI",
-          "Soporte técnico incluido",
-          "Todas las actualizaciones",
-          "Sin costo de instalación · cancela cuando quieras"
-        ],
-        "cierre": "Cotización por proyecto según tu negocio y los módulos que necesites.",
+        "beneficios": [],
+        "cierre": "Escríbenos y te avisamos cuando esté listo.",
         "seo": {
-          "title": "HUB Inmobiliaria: para corredoras inmobiliarias y desarrolladoras pequeñas",
-          "description": "Tu cartera de propiedades, los leads según su etapa en el pipeline, los contratos de alquiler con cobro recurrente y las comisiones de tus agentes."
+          "title": "HUB Inmobiliaria: para corredoras y desarrolladoras pequeñas, en desarrollo",
+          "description": "HUB Inmobiliaria está en desarrollo y todavía no se puede contratar. Cuéntanos cómo trabaja tu inmobiliaria y te avisamos cuando esté listo."
         },
-        "wa_text": "Hola, me interesa Hub Inmobiliaria 🏠"
+        "wa_text": "Hola, quiero que me avisen cuando esté listo Hub Inmobiliaria 🏠",
+        "funciones_eyebrow": "Lo que tenemos en plan",
+        "funciones_titulo": "Ideas para HUB Inmobiliaria"
       },
       "en": {
         "titulo": "HUB Inmobiliaria",
-        "tagline": "For real estate agencies and small developers.",
-        "intro": "Your property listings, leads by pipeline stage, rental contracts with recurring billing and commissions for your agents.",
+        "tagline": "For real estate agencies and small developers · in development 🏠",
+        "intro": "HUB Inmobiliaria is in development and is not available yet. If you run a real estate agency or a small development company, tell us how you work and we will let you know when it is ready.",
         "chips": [
-          "🗂️ Property catalog",
-          "✅ Lead pipeline",
-          "✅ Rental contracts",
-          "✅ Agent commissions"
+          "🏠 In development"
         ],
-        "problema": "Running your business on notebooks, WhatsApp and spreadsheets?",
-        "solucion": "Run your real estate business from your phone or PC",
-        "solucion_sub": "Organize your listings, follow each lead through to closing, bill rent every month and figure out what each agent has earned.",
+        "problema": "😩 Listings in a spreadsheet, leads on WhatsApp and commissions worked out by hand?",
+        "solucion": "We want to bring listings, leads and rentals into one system",
+        "solucion_sub": "We are still defining it. In the meantime, we can show you what the SuiteHub products already available can do for you.",
+        "recorrido": [],
         "funciones": [
           {
             "icono": "🗂️",
-            "titulo": "Property catalog",
-            "texto": "Photos, video, price and status"
+            "titulo": "Property portfolio",
+            "texto": "Photos, price and status of every property in one place."
           },
           {
-            "icono": "✅",
-            "titulo": "Lead pipeline",
-            "texto": "Interested → visit → offer → close"
+            "icono": "🤝",
+            "titulo": "Leads by stage",
+            "texto": "From first contact to visit, offer and closing."
           },
           {
-            "icono": "✅",
-            "titulo": "Rental contracts",
-            "texto": "Automatic monthly billing and security deposits"
-          },
-          {
-            "icono": "✅",
-            "titulo": "Agent commissions",
-            "texto": "For each closed sale or managed rental"
+            "icono": "📄",
+            "titulo": "Rentals and commissions",
+            "texto": "Rental contracts and what each agent has earned."
           }
         ],
-        "beneficios": [
-          "Invoicing included",
-          "Technical support included",
-          "All updates included",
-          "No setup fee · cancel anytime"
-        ],
-        "cierre": "Quoted per project based on your business and the modules you need.",
+        "beneficios": [],
+        "cierre": "Message us and we will let you know when it is ready.",
         "seo": {
-          "title": "HUB Inmobiliaria: for real estate agencies and small developers",
-          "description": "Your property listings, leads by pipeline stage, rental contracts with recurring billing and commissions for your agents."
+          "title": "HUB Inmobiliaria: for real estate agencies and small developers, in development",
+          "description": "HUB Inmobiliaria is in development and is not available yet. Tell us how your real estate business works and we will let you know when it is ready."
         },
-        "wa_text": "Hi, I'm interested in Hub Inmobiliaria 🏠"
+        "wa_text": "Hi, please let me know when Hub Inmobiliaria is ready 🏠",
+        "funciones_eyebrow": "What we have planned",
+        "funciones_titulo": "Ideas for HUB Inmobiliaria"
       }
     },
     "lite": {
@@ -3198,99 +3158,79 @@
       "hero": null,
       "es": {
         "titulo": "HUB Phone",
-        "tagline": "Para tiendas de reparación de celulares, tablets y laptops.",
-        "intro": "Recibes el equipo con su diagnóstico, cotizas según el daño y vinculas los repuestos a la orden. El cliente se lleva un ticket con código y su garantía en formato digital.",
+        "tagline": "Para tiendas de reparación de celulares · en desarrollo 📱",
+        "intro": "HUB Phone está en desarrollo y todavía no se puede contratar. Si reparas celulares, tablets o laptops, cuéntanos cómo trabajas y te avisamos cuando esté listo.",
         "chips": [
-          "✅ Diagnóstico inicial",
-          "🧑‍🤝‍🧑 Cotización al cliente",
-          "✅ Repuestos vinculados",
-          "🛡️ Garantía digital"
+          "📱 En desarrollo"
         ],
-        "problema": "😩 ¿Controlas tu negocio con cuadernos, WhatsApp y hojas de cálculo?",
-        "solucion": "😎 Gestiona tu taller de reparación desde el celular o la PC",
-        "solucion_sub": "Cada reparación queda registrada desde que entra el equipo: diagnóstico, cotización, repuestos usados, ticket con código y garantía digital.",
+        "problema": "😩 ¿Las reparaciones en un cuaderno, los repuestos sin control y el cliente preguntando por WhatsApp si ya está su equipo?",
+        "solucion": "Queremos reunir la recepción del equipo, la cotización y los repuestos en un mismo sistema",
+        "solucion_sub": "Todavía lo estamos definiendo. Mientras tanto, te mostramos qué puedes resolver con los productos de SuiteHub que ya funcionan.",
+        "recorrido": [],
         "funciones": [
           {
-            "icono": "✅",
-            "titulo": "Diagnóstico inicial",
-            "texto": "Modelo, daño visible, contraseña y accesorios"
+            "icono": "🔎",
+            "titulo": "Recepción del equipo",
+            "texto": "Modelo, daño visible y accesorios anotados al recibirlo."
           },
           {
-            "icono": "🧑‍🤝‍🧑",
-            "titulo": "Cotización al cliente",
-            "texto": "Si el cliente aprueba, se repara. Si no, se le devuelve el equipo"
-          },
-          {
-            "icono": "✅",
-            "titulo": "Repuestos vinculados",
-            "texto": "El stock baja cuando instalas la pieza"
+            "icono": "🔧",
+            "titulo": "Cotización y repuestos",
+            "texto": "El precio según el daño y las piezas que lleva cada orden."
           },
           {
             "icono": "🛡️",
-            "titulo": "Garantía digital",
-            "texto": "PDF con QR por si luego hay un reclamo"
+            "titulo": "Garantía de la reparación",
+            "texto": "Qué se reparó y hasta cuándo está cubierto."
           }
         ],
-        "beneficios": [
-          "Incluye factura electrónica DGI",
-          "Soporte técnico incluido",
-          "Todas las actualizaciones",
-          "Sin costo de instalación · cancela cuando quieras"
-        ],
-        "cierre": "Cotización por proyecto según tu negocio y los módulos que necesites.",
+        "beneficios": [],
+        "cierre": "Escríbenos y te avisamos cuando esté listo.",
         "seo": {
-          "title": "HUB Phone: para tiendas de reparación de celulares, tablets y laptops",
-          "description": "Recibes el equipo con su diagnóstico, cotizas según el daño y vinculas los repuestos a la orden. El cliente se lleva un ticket con código y su garantía en formato digital."
+          "title": "HUB Phone: para tiendas de reparación de celulares, en desarrollo",
+          "description": "HUB Phone está en desarrollo y todavía no se puede contratar. Cuéntanos cómo trabaja tu tienda de reparación y te avisamos cuando esté listo."
         },
-        "wa_text": "Hola, me interesa Hub Phone 📱"
+        "wa_text": "Hola, quiero que me avisen cuando esté listo Hub Phone 📱",
+        "funciones_eyebrow": "Lo que tenemos en plan",
+        "funciones_titulo": "Ideas para HUB Phone"
       },
       "en": {
         "titulo": "HUB Phone",
-        "tagline": "For phone, tablet and laptop repair shops.",
-        "intro": "Check in each device with its diagnosis, quote based on the damage and link parts to the order. The customer gets a ticket with a code and a digital warranty.",
+        "tagline": "For phone repair shops · in development 📱",
+        "intro": "HUB Phone is in development and is not available yet. If you repair phones, tablets or laptops, tell us how you work and we will let you know when it is ready.",
         "chips": [
-          "✅ Initial diagnosis",
-          "✅ Customer quote",
-          "✅ Linked parts",
-          "✅ Digital warranty"
+          "📱 In development"
         ],
-        "problema": "Running your business on notebooks, WhatsApp and spreadsheets?",
-        "solucion": "Run your repair shop from your phone or PC",
-        "solucion_sub": "Every repair is on record from the moment the device comes in: diagnosis, quote, parts used, ticket code and digital warranty.",
+        "problema": "😩 Repairs in a notebook, parts nobody tracks, and customers asking on WhatsApp whether their device is ready?",
+        "solucion": "We want to bring device intake, quotes and parts into one system",
+        "solucion_sub": "We are still defining it. In the meantime, we can show you what the SuiteHub products already available can do for you.",
+        "recorrido": [],
         "funciones": [
           {
-            "icono": "✅",
-            "titulo": "Initial diagnosis",
-            "texto": "Model, visible damage, passcode and accessories"
+            "icono": "🔎",
+            "titulo": "Device intake",
+            "texto": "Model, visible damage and accessories noted at drop-off."
           },
           {
-            "icono": "✅",
-            "titulo": "Customer quote",
-            "texto": "If the customer approves, you fix it. If not, the device goes back"
+            "icono": "🔧",
+            "titulo": "Quotes and parts",
+            "texto": "The price based on the damage and the parts each order needs."
           },
           {
-            "icono": "✅",
-            "titulo": "Linked parts",
-            "texto": "Stock goes down when you install the part"
-          },
-          {
-            "icono": "✅",
-            "titulo": "Digital warranty",
-            "texto": "PDF with a QR code in case of a later claim"
+            "icono": "🛡️",
+            "titulo": "Repair warranty",
+            "texto": "What was repaired and how long it is covered."
           }
         ],
-        "beneficios": [
-          "Invoicing included",
-          "Technical support included",
-          "All updates included",
-          "No setup fee · cancel anytime"
-        ],
-        "cierre": "Quoted per project based on your business and the modules you need.",
+        "beneficios": [],
+        "cierre": "Message us and we will let you know when it is ready.",
         "seo": {
-          "title": "HUB Phone: for phone, tablet and laptop repair shops",
-          "description": "Check in each device with its diagnosis, quote based on the damage and link parts to the order. The customer gets a ticket with a code and a digital warranty."
+          "title": "HUB Phone: for phone repair shops, in development",
+          "description": "HUB Phone is in development and is not available yet. Tell us how your repair shop works and we will let you know when it is ready."
         },
-        "wa_text": "Hi, I'm interested in Hub Phone 📱"
+        "wa_text": "Hi, please let me know when Hub Phone is ready 📱",
+        "funciones_eyebrow": "What we have planned",
+        "funciones_titulo": "Ideas for HUB Phone"
       }
     },
     "pos": {
@@ -7166,119 +7106,79 @@
       "hero": null,
       "es": {
         "titulo": "HUB Traffic",
-        "tagline": "Para tiendas, centros comerciales, locales retail y espacios de alto tráfico.",
-        "intro": "Cuenta automáticamente a la gente que entra, te muestra qué zonas se llenan y cuánto tiempo se queda cada persona, y cruza las visitas con las ventas de tu POS. También compara horas y días, y te avisa en tiempo real si se pasa el aforo.",
+        "tagline": "Para tiendas y locales de alto tráfico · en desarrollo 🚦",
+        "intro": "HUB Traffic está en desarrollo y todavía no se puede contratar. Si tienes una tienda, un centro comercial o un local de alto tráfico, cuéntanos cómo trabajas y te avisamos cuando esté listo.",
         "chips": [
-          "✅ Conteo de afluencia",
-          "✅ Mapas de calor",
-          "✅ Dwell time",
-          "💰 Conversión visita→venta"
+          "🚦 En desarrollo"
         ],
         "problema": "😩 ¿Sabes cuánta gente entra a tu tienda y cuántos terminan comprando?",
-        "solucion": "😎 Mira desde el celular o la PC cómo se mueve la gente en tu tienda",
-        "solucion_sub": "Conteo automático de personas, mapas de calor por zona, tiempo de permanencia, conversión de visitas a ventas cruzada con tu POS, comparativas por hora y día, y alertas de aforo en tiempo real.",
+        "solucion": "Queremos reunir el conteo de personas, el movimiento por zona y las ventas en un mismo sistema",
+        "solucion_sub": "Todavía lo estamos definiendo. Mientras tanto, te mostramos qué puedes resolver con los productos de SuiteHub que ya funcionan.",
+        "recorrido": [],
         "funciones": [
           {
-            "icono": "✅",
-            "titulo": "Conteo de afluencia",
-            "texto": "Entradas y salidas en tiempo real con sensor o cámara"
+            "icono": "🚶",
+            "titulo": "Conteo de personas",
+            "texto": "Cuánta gente entra, por hora y por día."
           },
           {
-            "icono": "✅",
-            "titulo": "Mapas de calor",
-            "texto": "Zonas calientes y frías por hora, día o semana"
-          },
-          {
-            "icono": "✅",
-            "titulo": "Dwell time",
-            "texto": "Tiempo promedio que la gente pasa en cada zona"
+            "icono": "🗺️",
+            "titulo": "Movimiento por zona",
+            "texto": "Qué partes de la tienda se llenan y cuáles no."
           },
           {
             "icono": "💰",
-            "titulo": "Conversión visita→venta",
-            "texto": "Se cruza con HUB POS para medir cuántas visitas terminan en venta"
-          },
-          {
-            "icono": "✅",
-            "titulo": "Comparativas",
-            "texto": "Hora pico, día más fuerte y cómo se comparan con el promedio"
-          },
-          {
-            "icono": "✅",
-            "titulo": "Alertas de aforo",
-            "texto": "Aviso cuando se supera el límite de personas"
+            "titulo": "Visitas y ventas",
+            "texto": "Cuántas de las visitas terminan en compra."
           }
         ],
-        "beneficios": [
-          "Incluye factura electrónica DGI",
-          "Soporte técnico incluido",
-          "Todas las actualizaciones",
-          "Sin costo de instalación · cancela cuando quieras"
-        ],
-        "cierre": "Cotización por proyecto según tu negocio y los módulos que necesites.",
+        "beneficios": [],
+        "cierre": "Escríbenos y te avisamos cuando esté listo.",
         "seo": {
-          "title": "HUB Traffic: para tiendas, centros comerciales, locales retail y espacios de alto tráfico",
-          "description": "Conteo automático de personas, mapas de calor por zona, tiempo de permanencia, conversión de visitas a ventas con tu POS, comparativas por hora y día, y alertas de aforo en tiempo real."
+          "title": "HUB Traffic: para tiendas y locales de alto tráfico, en desarrollo",
+          "description": "HUB Traffic está en desarrollo y todavía no se puede contratar. Cuéntanos cómo es tu tienda o local y te avisamos cuando esté listo."
         },
-        "wa_text": "Hola, me interesa Hub Traffic 🚦"
+        "wa_text": "Hola, quiero que me avisen cuando esté listo Hub Traffic 🚦",
+        "funciones_eyebrow": "Lo que tenemos en plan",
+        "funciones_titulo": "Ideas para HUB Traffic"
       },
       "en": {
         "titulo": "HUB Traffic",
-        "tagline": "For retail stores, malls, brick-and-mortar locations and high-traffic venues.",
-        "intro": "Count everyone who walks in, see which zones fill up and how long people stay, and match visits against sales in your POS. You can also compare hours and days, and get a real-time alert when you go over capacity.",
+        "tagline": "For stores and high-traffic venues · in development 🚦",
+        "intro": "HUB Traffic is in development and is not available yet. If you run a store, a mall or a high-traffic venue, tell us how you work and we will let you know when it is ready.",
         "chips": [
-          "✅ People counting",
-          "✅ Heatmaps",
-          "✅ Dwell time",
-          "✅ Visit→sale conversion"
+          "🚦 In development"
         ],
-        "problema": "Do you know how many people walk into your store, and how many of them buy?",
-        "solucion": "See how people move through your store, right from your phone or PC",
-        "solucion_sub": "Automatic people counting, zone heatmaps, dwell time, visit-to-sale conversion matched with your POS, hourly and daily comparisons, and real-time capacity alerts.",
+        "problema": "😩 Do you know how many people walk into your store, and how many of them buy?",
+        "solucion": "We want to bring people counting, movement by zone and sales into one system",
+        "solucion_sub": "We are still defining it. In the meantime, we can show you what the SuiteHub products already available can do for you.",
+        "recorrido": [],
         "funciones": [
           {
-            "icono": "✅",
+            "icono": "🚶",
             "titulo": "People counting",
-            "texto": "Real-time entries and exits from a sensor or camera"
+            "texto": "How many people walk in, by hour and by day."
           },
           {
-            "icono": "✅",
-            "titulo": "Heatmaps",
-            "texto": "Hot and cold zones by hour, day or week"
+            "icono": "🗺️",
+            "titulo": "Movement by zone",
+            "texto": "Which parts of the store fill up and which do not."
           },
           {
-            "icono": "✅",
-            "titulo": "Dwell time",
-            "texto": "Average time people spend in each zone"
-          },
-          {
-            "icono": "✅",
-            "titulo": "Visit→sale conversion",
-            "texto": "Matched with HUB POS to see how many visits turn into sales"
-          },
-          {
-            "icono": "✅",
-            "titulo": "Comparisons",
-            "texto": "Peak hour, busiest day and how they compare with the average"
-          },
-          {
-            "icono": "✅",
-            "titulo": "Capacity alerts",
-            "texto": "Get an alert when a space goes over capacity"
+            "icono": "💰",
+            "titulo": "Visits and sales",
+            "texto": "How many visits end in a purchase."
           }
         ],
-        "beneficios": [
-          "Invoicing included",
-          "Technical support included",
-          "All updates included",
-          "No setup fee · cancel anytime"
-        ],
-        "cierre": "Quoted per project based on your business and the modules you need.",
+        "beneficios": [],
+        "cierre": "Message us and we will let you know when it is ready.",
         "seo": {
-          "title": "HUB Traffic: for retail stores, malls and high-traffic venues",
-          "description": "Automatic people counting, zone heatmaps, dwell time, visit-to-sale conversion matched with your POS, hourly and daily comparisons, and real-time capacity alerts."
+          "title": "HUB Traffic: for stores and high-traffic venues, in development",
+          "description": "HUB Traffic is in development and is not available yet. Tell us about your store or venue and we will let you know when it is ready."
         },
-        "wa_text": "Hi, I'm interested in Hub Traffic 🚦"
+        "wa_text": "Hi, please let me know when Hub Traffic is ready 🚦",
+        "funciones_eyebrow": "What we have planned",
+        "funciones_titulo": "Ideas for HUB Traffic"
       }
     }
   }
