@@ -124,6 +124,12 @@ const disponibles = [
     chips: ['Check in y kiosko', 'Clases con cupo', 'A quién llamar hoy', 'Cierre a ciegas'],
     pie: null, demo: 'https://hubgym.suitehub.net',
   },
+  {
+    nombre: 'HUB Ship', color: '#0F766E', para: 'Empresas de reparto de paquetería y última milla',
+    texto: 'La carga se recibe contra el manifiesto y los faltantes salen el mismo día. Se despacha por zona y el repartidor registra la entrega en su teléfono, con foto y nombre de quien recibió, aunque no tenga señal.',
+    chips: ['Manifiestos', 'Despacho por zona', 'App del repartidor', 'Prueba de entrega'],
+    pie: null, demo: 'https://hubship.suitehub.net',
+  },
 ];
 
 const consulta = [
@@ -131,8 +137,6 @@ const consulta = [
     texto: 'Queremos reunir la ficha médica de cada mascota, la agenda de dueño y mascota y la caja del pet shop en un mismo sistema.', desarrollo: true },
   { nombre: 'HUB Clinic', color: '#2563EB', para: 'Consultorios médicos, odontológicos y clínicas',
     texto: 'Queremos reunir el expediente de cada paciente, la agenda por médico, las recetas y la facturación en un mismo sistema.', desarrollo: true },
-  { nombre: 'HUB Ship', color: '#0F766E', para: 'Empresas de reparto de paquetería y última milla',
-    texto: 'Recepción contra manifiesto con faltantes y sobrantes, despacho por zona, cadena de custodia por paquete y entrega con foto.' },
   { nombre: 'HUB Inmobiliaria', color: '#57534E', para: 'Corredoras y desarrolladoras pequeñas',
     texto: 'Queremos reunir la cartera de propiedades, los interesados por etapa, los contratos de alquiler y las comisiones en un mismo sistema.', desarrollo: true },
   { nombre: 'HUB Phone', color: '#4F46E5', para: 'Tiendas de reparación de celulares y laptops',
@@ -436,7 +440,7 @@ footer b{color:var(--ink-2); font-weight:600}
     <div class="grupo">
       <div class="grupo-h">
         <h3>Bajo consulta</h3><span class="tag t-cool">Consulta antes de ofrecer</span>
-        <p>Están en el catálogo y tienen precio, pero <b>no hay aplicación que enseñar todavía</b>. Si te llega un prospecto de uno de estos oficios, habla con SuiteHub antes de comprometer nada: se evalúa caso por caso y se acuerda un tiempo de entrega. Los marcados «En desarrollo» todavía no se venden. Prometer una demo de cualquiera de estos es la forma más rápida de quemar un cliente.</p>
+        <p>Están en el catálogo y tienen precio, pero <b>no hay aplicación que enseñar todavía</b>. Si te llega un prospecto de uno de estos oficios, habla con SuiteHub antes de comprometer nada: se evalúa caso por caso y se acuerda un tiempo de entrega. Todos están en desarrollo y todavía no se venden. Prometer una demo de cualquiera de estos es la forma más rápida de quemar un cliente.</p>
       </div>
       <div class="vs">
         {consulta.map((v) => (
