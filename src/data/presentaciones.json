@@ -9134,13 +9134,13 @@
       "publicado": true,
       "acento": "#1E40AF",
       "imagenes_base": "https://suitehub.net/images/products/time/",
-      "version_imagenes": "",
+      "version_imagenes": "2026-12-30",
       "sitio": {
         "es": "https://suitehub.net/verticales/time",
         "en": "https://suitehub.net/en/verticals/time"
       },
       "hero": {
-        "imagen": "semana.webp",
+        "imagen": "panel.webp",
         "ancho": 2852,
         "alto": 1436
       },
@@ -9153,23 +9153,33 @@
           "despues": "."
         },
         "tagline": "Control de asistencia para equipos que no están sentados en una oficina",
-        "intro": "Cada persona marca desde su propio teléfono con un enlace personal: selfie del momento, ubicación contra la geocerca de su sede y la hora del servidor. La oficina ve la semana completa, corrige lo que haga falta dejando rastro y aprueba. Hecho para Panamá 🇵🇦",
+        "intro": "Tu gente marca desde su propio teléfono con selfie, ubicación y la hora del servidor. Tú ves la semana completa, corriges con motivo y apruebas.",
         "chips": [
-          "Marca desde el teléfono",
-          "Selfie y geocerca",
-          "Semana y aprobación",
-          "Reportes y API"
+          "📱 Marca desde el teléfono",
+          "📍 Selfie y geocerca",
+          "✅ Semana y aprobación",
+          "📊 Reportes para el pago"
         ],
         "url_label": "hubtime.suitehub.net",
-        "problema": "😩 ¿Hojas de firma, capturas del reloj del teléfono y horas que nadie puede comprobar al cerrar la quincena?",
-        "solucion": {
-          "antes": "Cada hora queda registrada ",
-          "destacado": "donde y cuando pasó",
-          "despues": ""
-        },
-        "solucion_sub": "El empleado marca en su teléfono y el sistema guarda la selfie del momento, la distancia a la sede y la hora del servidor. Lo que no cuadra sale señalado en vez de convertirse en horas pagadas.",
-        "recorrido_titulo": "Así se ve por dentro",
+        "problema": "😩 ¿Hojas de firma y horas que nadie puede comprobar al cerrar la quincena?",
+        "solucion": "😎 Cada hora queda registrada donde y cuando pasó",
+        "solucion_sub": "Cada marca guarda la foto, la distancia a la sede y la hora. Lo que no cuadra sale señalado, en vez de convertirse en horas pagadas.",
+        "recorrido_titulo": "De la marca al pago, pantalla por pantalla",
         "recorrido": [
+          {
+            "grupo": "Tu día",
+            "imagen": "panel.webp",
+            "tipo": "desktop",
+            "ancho": 2852,
+            "alto": 1436,
+            "titulo": "Quién está trabajando ahora mismo",
+            "texto": "Abres el sistema y ves cuánta gente está marcada, las horas que lleva la semana y quién llegó tarde hoy.",
+            "puntos": [
+              "Las horas de la semana comparadas con la pasada",
+              "La gente en obra, hora a hora",
+              "Las jornadas sin salida se avisan, no se rellenan"
+            ]
+          },
           {
             "grupo": "El empleado marca",
             "imagen": "marcar.webp",
@@ -9177,96 +9187,166 @@
             "ancho": 488,
             "alto": 718,
             "titulo": "Marca en segundos, desde su propio enlace",
-            "texto": "Cada persona recibe un enlace personal. Lo abre, elige dónde está, se toma la selfie y marca. No hay aplicación que instalar ni contraseña que recordar.",
+            "texto": "Cada persona abre su enlace personal, se toma la selfie y marca. No hay que instalar una aplicación ni recordar una contraseña.",
             "puntos": [
-              "Un enlace por persona, sin cuentas ni contraseñas",
-              "La selfie se toma en el momento: no se sube de la galería",
-              "La sede se reconoce sola cuando está dentro de la geocerca"
+              "Pide la foto y la ubicación en cada marca",
+              "Le dice si está en la sede o a cuántos metros",
+              "La hora la pone el servidor, no el teléfono"
             ]
           },
           {
-            "grupo": "La oficina mira",
-            "imagen": "panel.webp",
-            "tipo": "desktop",
-            "ancho": 2852,
-            "alto": 1436,
-            "titulo": "Quién está trabajando ahora mismo",
-            "texto": "Al abrir el sistema ves cuánta gente está marcada, las horas que lleva la semana frente a la anterior, quién llegó tarde hoy y qué jornadas quedaron rotas.",
+            "grupo": "El empleado marca",
+            "imagen": "mishoras.webp",
+            "tipo": "movil",
+            "ancho": 488,
+            "alto": 718,
+            "titulo": "Cada quien ve sus propias horas",
+            "texto": "Desde el mismo enlace, el empleado revisa su semana: lo que se le contó, sus horas extra y el almuerzo descontado.",
             "puntos": [
-              "Horas de la semana comparadas con la pasada",
-              "Gente en obra, hora a hora",
-              "Las jornadas rotas se avisan, no se rellenan"
+              "Ve sus marcas de cada día",
+              "Si olvidó marcar la salida, se entera ahí",
+              "Menos reclamos el día de pago"
             ]
           },
           {
-            "grupo": "La oficina mira",
+            "grupo": "La semana",
             "imagen": "semana.webp",
             "tipo": "desktop",
             "ancho": 2852,
             "alto": 1436,
             "titulo": "La semana completa en una sola pantalla",
-            "texto": "Una fila por persona y una columna por día, con las horas de cada jornada, las extra y las tardanzas. Los turnos que cruzan la medianoche se cuentan donde corresponde.",
+            "texto": "Una fila por persona y una columna por día, con sus horas, las extra y las tardanzas. Quien sigue trabajando aparece como tal.",
             "puntos": [
               "Totales por persona y por día",
-              "Una jornada sin salida se marca, no se inventa",
-              "Al aprobar la semana, queda bloqueada"
+              "Los turnos que cruzan la medianoche cuentan en el día en que empezaron",
+              "Filtras por sede"
             ]
           },
           {
-            "grupo": "Cómo se configura",
-            "imagen": "sedes.webp",
+            "grupo": "La semana",
+            "imagen": "dia.webp",
             "tipo": "desktop",
             "ancho": 2852,
             "alto": 1436,
-            "titulo": "Una geocerca por cada lugar de trabajo",
-            "texto": "Cada sede tiene su punto, su radio y su zona horaria. Puedes avisar cuando alguien marca fuera del radio, o directamente no dejarlo marcar.",
+            "titulo": "De cada marca sabes de dónde salió",
+            "texto": "Entras a un día y ves cada marca con su foto, su distancia a la sede y quién la registró. Si falta una, la agregas con el motivo.",
             "puntos": [
-              "Radio en metros por sede",
-              "Avisar o bloquear, según el lugar",
-              "Zona horaria propia para cada sede"
+              "Se distingue lo que marcó el empleado de lo que agregó la oficina",
+              "Cada marca muestra si fue dentro de la geocerca",
+              "El motivo de la corrección es obligatorio"
             ]
           },
           {
-            "grupo": "Cómo se configura",
+            "grupo": "La semana",
+            "imagen": "aprobada.webp",
+            "tipo": "desktop",
+            "ancho": 2852,
+            "alto": 1436,
+            "titulo": "Apruebas la semana y queda bloqueada",
+            "texto": "Cuando todo está revisado, la apruebas. Desde ese momento nadie agrega, corrige ni elimina una marca de esa semana.",
+            "puntos": [
+              "Queda el nombre de quien aprobó y la hora",
+              "Puedes aprobar todas las sedes o una sola",
+              "Se puede reabrir, y queda registrado"
+            ]
+          },
+          {
+            "grupo": "La semana",
+            "imagen": "documento.webp",
+            "tipo": "desktop",
+            "ancho": 2852,
+            "alto": 1436,
+            "titulo": "El parte semanal, listo para firmar",
+            "texto": "Un PDF con el detalle de cada persona: sus tramos, sus horas, el almuerzo y las extra. Lo imprimes o lo guardas.",
+            "puntos": [
+              "Dice si la semana está aprobada o es un borrador",
+              "Avisa si hay jornadas que no se contaron",
+              "Trae el espacio para las firmas"
+            ]
+          },
+          {
+            "grupo": "Tu gente y tus sedes",
             "imagen": "empleados.webp",
             "tipo": "desktop",
             "ancho": 2852,
             "alto": 1436,
-            "titulo": "Las credenciales se entregan y se controlan",
-            "texto": "Das de alta a la persona, le asignas su sede y le entregas su credencial de marcación. Si alguien sale de la empresa, se retira sin perder sus marcas.",
+            "titulo": "Das de alta a tu gente y le entregas su enlace",
+            "texto": "Registras a la persona, le asignas su sede y le mandas su enlace por WhatsApp o en un código QR.",
             "puntos": [
-              "Se ve quién tiene su credencial y desde cuándo",
-              "Se puede volver a emitir en cualquier momento",
-              "Retirar a alguien conserva su historial"
+              "Ves a quién le falta recibir el suyo",
+              "Si alguien pierde el teléfono, lo cambias y el anterior deja de servir",
+              "Retirar a alguien conserva sus marcas"
             ]
           },
           {
-            "grupo": "Control",
+            "grupo": "Tu gente y tus sedes",
+            "imagen": "sede.webp",
+            "tipo": "desktop",
+            "ancho": 2852,
+            "alto": 1436,
+            "titulo": "Dibujas la geocerca en el mapa",
+            "texto": "Marcas el punto de cada obra o sucursal y le pones su radio en metros. El círculo es la zona donde se puede marcar.",
+            "puntos": [
+              "Fuera del radio, avisa o bloquea: tú decides",
+              "Cada sede puede tener su propia zona horaria",
+              "Las marcas dudosas quedan para revisar"
+            ]
+          },
+          {
+            "grupo": "Tu gente y tus sedes",
+            "imagen": "turnos.webp",
+            "tipo": "desktop",
+            "ancho": 2852,
+            "alto": 1436,
+            "titulo": "Turnos de día y de noche",
+            "texto": "Defines la hora de entrada, la de salida y el almuerzo, y asignas a cada persona su turno. De ahí salen las tardanzas.",
+            "puntos": [
+              "El almuerzo se descuenta solo",
+              "Si marcó para salir a comer, no se descuenta dos veces",
+              "Tú decides los minutos de tolerancia"
+            ]
+          },
+          {
+            "grupo": "El control",
             "imagen": "reportes.webp",
             "tipo": "desktop",
             "ancho": 2852,
             "alto": 1436,
-            "titulo": "Reportes que cuadran con lo que se paga",
-            "texto": "Horas ordinarias y extra por persona, tardanzas, marcas para revisar y jornadas sin contar. Los mismos números de la pantalla de la semana, exportables.",
+            "titulo": "Las horas de la quincena, por persona",
+            "texto": "Escoges las fechas y ves las horas ordinarias y extra de cada quien. Son los mismos números de la semana, y los exportas a CSV.",
             "puntos": [
-              "Filtros por fecha, sede y persona",
-              "Exportación a CSV",
-              "API y avisos automáticos para conectarlo con lo demás"
+              "Atajos del 1 al 15 y del 16 a fin de mes",
+              "Tardanzas, marcas para revisar y jornadas sin contar",
+              "Filtros por sede y por persona"
+            ]
+          },
+          {
+            "grupo": "El control",
+            "imagen": "auditoria.webp",
+            "tipo": "desktop",
+            "ancho": 2852,
+            "alto": 1436,
+            "titulo": "Ninguna corrección se hace en silencio",
+            "texto": "La bitácora guarda quién cambió una marca, cuándo, qué decía antes y por qué. No se puede editar.",
+            "puntos": [
+              "Lo eliminado se conserva y se puede restaurar",
+              "Buscas por semana y por empleado",
+              "Te respalda si hay un reclamo"
             ]
           }
         ],
         "funciones_eyebrow": "Todo lo que incluye",
-        "funciones_titulo": "Funciones de HUB Time",
+        "funciones_titulo": "Lo que tienes desde el primer día",
         "funciones": [
           {
             "icono": "fa-camera",
             "titulo": "Marcación con selfie",
-            "texto": "La foto se toma en el momento de marcar; no se puede subir una de la galería."
+            "texto": "El sistema pide una foto y la ubicación en cada marca."
           },
           {
             "icono": "fa-location-crosshairs",
             "titulo": "Geocerca por sede",
-            "texto": "La ubicación se compara con el radio del lugar de trabajo, que avisa o bloquea."
+            "texto": "Compara la ubicación con el radio del lugar de trabajo, y avisa o bloquea."
           },
           {
             "icono": "fa-clock",
@@ -9275,13 +9355,13 @@
           },
           {
             "icono": "fa-table-list",
-            "titulo": "Semana, turnos y políticas",
-            "texto": "Un solo motor cuenta las horas, el almuerzo, las extra y los turnos que cruzan la medianoche."
+            "titulo": "Semana y turnos",
+            "texto": "Horas, almuerzo, extra y turnos que cruzan la medianoche, contados igual en todas las pantallas."
           },
           {
             "icono": "fa-pen-to-square",
             "titulo": "Correcciones con bitácora",
-            "texto": "Toda corrección guarda quién la hizo, cuándo y qué decía antes."
+            "texto": "Cada corrección guarda quién la hizo, cuándo, por qué y qué decía antes."
           },
           {
             "icono": "fa-lock",
@@ -9291,25 +9371,25 @@
           {
             "icono": "fa-chart-column",
             "titulo": "Reportes y CSV",
-            "texto": "Horas, extras, tardanzas y jornadas sin contar, listos para exportar."
+            "texto": "Horas, extra, tardanzas y jornadas sin contar, listos para exportar."
           },
           {
             "icono": "fa-plug",
             "titulo": "API y avisos",
-            "texto": "Acceso por API y avisos firmados para conectar la asistencia con tus otros sistemas."
+            "texto": "Para pasar las horas a tus otros sistemas."
           }
         ],
-        "funciones_nota": "+ Varias empresas en la misma instalación, roles de oficina, manual dentro del sistema y bilingüe español / inglés.",
+        "funciones_nota": "+ Roles para la oficina, manual dentro del sistema y pantallas en español e inglés.",
         "hablemos": {
           "titulo": "¿Tu gente trabaja fuera de la oficina?",
-          "texto": "Te mostramos HUB Time con tus sedes y tu horario. Cargamos a tu equipo, dibujamos las geocercas y dejamos las credenciales entregadas."
+          "texto": "Te mostramos HUB Time con tus sedes y tu horario. Cargamos a tu equipo, dibujamos las geocercas y dejamos los enlaces entregados."
         },
         "beneficios": [
-          "Sin relojes ni lectores que comprar e instalar",
+          "Sin relojes ni lectores que comprar",
           "Funciona con los teléfonos que tu gente ya tiene",
           "Cada corrección deja rastro de quién y cuándo",
           "Varias sedes, cada una con su zona horaria",
-          "Bilingüe español / inglés"
+          "En español e inglés"
         ],
         "cta": {
           "titular": {
@@ -9325,7 +9405,7 @@
           "description": "Marcación con selfie y geocerca por sede, semana con correcciones auditadas, aprobación y reportes. Para empresas con gente fuera de la oficina."
         },
         "wa_text": "Hola, me interesa HUB Time ⏱️",
-        "wa_demo": "Hola, quiero una demo de HUB Time para mi empresa"
+        "wa_demo": "Hola, quiero ver una demo de HUB Time ⏱️"
       },
       "en": {
         "titulo": "HUB Time",
@@ -9336,23 +9416,33 @@
           "despues": "."
         },
         "tagline": "Attendance tracking for teams that don't sit in an office",
-        "intro": "Everyone clocks in from their own phone through a personal link: a selfie taken on the spot, their location checked against the site geofence, and the time taken from the server. The office sees the whole week, fixes what needs fixing leaving a trail, and approves it. Made in Panama 🇵🇦",
+        "intro": "Your people clock in from their own phone with a selfie, their location and the server time. You see the whole week, correct with a reason and approve.",
         "chips": [
-          "Clock in from the phone",
-          "Selfie and geofence",
-          "Week and approval",
-          "Reports and API"
+          "📱 Clock in from the phone",
+          "📍 Selfie and geofence",
+          "✅ Week and approval",
+          "📊 Reports for payday"
         ],
         "url_label": "hubtime.suitehub.net",
-        "problema": "😩 Sign-in sheets, screenshots of a phone clock and hours nobody can verify at the end of the pay period?",
-        "solucion": {
-          "antes": "Every hour is recorded ",
-          "destacado": "where and when it happened",
-          "despues": ""
-        },
-        "solucion_sub": "The employee clocks in on their phone and the system stores the selfie taken at that moment, the distance to the site and the server time. Whatever doesn't add up is flagged instead of quietly becoming paid hours.",
-        "recorrido_titulo": "What it looks like inside",
+        "problema": "😩 Sign-in sheets and hours nobody can verify at the end of the pay period?",
+        "solucion": "😎 Every hour is recorded where and when it happened",
+        "solucion_sub": "Every punch keeps the photo, the distance to the site and the time. Whatever does not add up is flagged, instead of turning into paid hours.",
+        "recorrido_titulo": "From the punch to payday, screen by screen",
         "recorrido": [
+          {
+            "grupo": "Your day",
+            "imagen": "panel.webp",
+            "tipo": "desktop",
+            "ancho": 2852,
+            "alto": 1436,
+            "titulo": "Who is working right now",
+            "texto": "Open the system and see how many people are clocked in, the hours for the week and who was late today.",
+            "puntos": [
+              "This week's hours compared with last week's",
+              "People on site, hour by hour",
+              "Shifts with no clock-out are flagged, never filled in"
+            ]
+          },
           {
             "grupo": "Clocking in",
             "imagen": "marcar.webp",
@@ -9360,67 +9450,123 @@
             "ancho": 488,
             "alto": 718,
             "titulo": "Clocking in takes seconds, from a personal link",
-            "texto": "Each person gets their own link. They open it, pick where they are, take a selfie and clock in. No app to install and no password to remember.",
+            "texto": "Each person opens their own link, takes the selfie and clocks in. No app to install and no password to remember.",
             "puntos": [
-              "One link per person, no accounts or passwords",
-              "The selfie is taken live, not picked from the gallery",
-              "The site is recognized on its own inside the geofence"
+              "It asks for the photo and the location every time",
+              "It tells them if they are on site, or how far away",
+              "The server sets the time, not the phone"
             ]
           },
           {
-            "grupo": "What the office sees",
-            "imagen": "panel.webp",
-            "tipo": "desktop",
-            "ancho": 2852,
-            "alto": 1436,
-            "titulo": "Who is working right now",
-            "texto": "When you open the system you see how many people are clocked in, this week's hours against last week's, who was late today and which shifts were left broken.",
+            "grupo": "Clocking in",
+            "imagen": "mishoras.webp",
+            "tipo": "movil",
+            "ancho": 488,
+            "alto": 718,
+            "titulo": "Everyone sees their own hours",
+            "texto": "From the same link, employees check their week: the hours counted, their overtime and the lunch deducted.",
             "puntos": [
-              "This week's hours compared with last week's",
-              "People on site, hour by hour",
-              "Broken shifts are flagged, never filled in"
+              "They see their punches for each day",
+              "If they forgot to clock out, they find out there",
+              "Fewer complaints on payday"
             ]
           },
           {
-            "grupo": "What the office sees",
+            "grupo": "The week",
             "imagen": "semana.webp",
             "tipo": "desktop",
             "ancho": 2852,
             "alto": 1436,
             "titulo": "The whole week on a single screen",
-            "texto": "One row per person and one column per day, with the hours of each shift, overtime and late arrivals. Shifts that cross midnight are counted where they belong.",
+            "texto": "One row per person and one column per day, with their hours, overtime and late arrivals. People still working show up as such.",
             "puntos": [
               "Totals per person and per day",
-              "A shift with no clock-out is flagged, not invented",
-              "Approving the week locks it"
+              "Shifts that cross midnight count on the day they started",
+              "Filter by site"
             ]
           },
           {
-            "grupo": "Setting it up",
-            "imagen": "sedes.webp",
+            "grupo": "The week",
+            "imagen": "dia.webp",
             "tipo": "desktop",
             "ancho": 2852,
             "alto": 1436,
-            "titulo": "A geofence for every work site",
-            "texto": "Each site has its point, its radius and its time zone. You can warn when someone clocks in outside the radius, or stop them from clocking in at all.",
+            "titulo": "You know where every punch came from",
+            "texto": "Open a day and see each punch with its photo, its distance to the site and who recorded it. If one is missing, you add it with the reason.",
             "puntos": [
-              "Radius in meters per site",
-              "Warn or block, site by site",
-              "Each site with its own time zone"
+              "Employee punches and office entries are told apart",
+              "Every punch shows if it was inside the geofence",
+              "A reason is required for every correction"
             ]
           },
           {
-            "grupo": "Setting it up",
+            "grupo": "The week",
+            "imagen": "aprobada.webp",
+            "tipo": "desktop",
+            "ancho": 2852,
+            "alto": 1436,
+            "titulo": "Approve the week and it locks",
+            "texto": "Once everything is reviewed, you approve it. From then on nobody adds, corrects or removes a punch from that week.",
+            "puntos": [
+              "It keeps the name of who approved it and when",
+              "Approve all sites or just one",
+              "It can be reopened, and that is recorded"
+            ]
+          },
+          {
+            "grupo": "The week",
+            "imagen": "documento.webp",
+            "tipo": "desktop",
+            "ancho": 2852,
+            "alto": 1436,
+            "titulo": "The weekly report, ready to sign",
+            "texto": "A PDF with the detail for each person: their shifts, hours, lunch and overtime. Print it or keep it on file.",
+            "puntos": [
+              "It says if the week is approved or still a draft",
+              "It warns about shifts that were not counted",
+              "It includes the signature lines"
+            ]
+          },
+          {
+            "grupo": "Your people and sites",
             "imagen": "empleados.webp",
             "tipo": "desktop",
             "ancho": 2852,
             "alto": 1436,
-            "titulo": "Credentials you hand out and keep track of",
-            "texto": "You add the person, assign their site and hand them their clock-in credential. If someone leaves the company, you retire them without losing their record.",
+            "titulo": "Add your people and hand them their link",
+            "texto": "Register the person, assign their site and send their link by WhatsApp or as a QR code.",
             "puntos": [
-              "You can see who has their credential and since when",
-              "It can be reissued at any time",
-              "Retiring someone keeps their history"
+              "See who has not received theirs yet",
+              "If someone loses their phone, you replace it and the old one stops working",
+              "Retiring someone keeps their punches"
+            ]
+          },
+          {
+            "grupo": "Your people and sites",
+            "imagen": "sede.webp",
+            "tipo": "desktop",
+            "ancho": 2852,
+            "alto": 1436,
+            "titulo": "Draw the geofence on the map",
+            "texto": "Set the point for each work site or branch and give it a radius in meters. The circle is the area for clocking in.",
+            "puntos": [
+              "Outside the radius it warns or blocks: you decide",
+              "Each site can have its own time zone",
+              "Doubtful punches are set aside for review"
+            ]
+          },
+          {
+            "grupo": "Your people and sites",
+            "imagen": "turnos.webp",
+            "tipo": "desktop",
+            "ancho": 2852,
+            "alto": 1436,
+            "titulo": "Day and night shifts",
+            "texto": "Set the start time, the end time and the lunch break, then assign each person their shift. Late arrivals come from there.",
+            "puntos": [
+              "Lunch is deducted automatically",
+              "If they clocked out to eat, it is not deducted twice",
+              "You decide the grace minutes"
             ]
           },
           {
@@ -9429,27 +9575,41 @@
             "tipo": "desktop",
             "ancho": 2852,
             "alto": 1436,
-            "titulo": "Reports that match what you pay",
-            "texto": "Regular and overtime hours per person, late arrivals, punches to review and shifts that are not counted. The same numbers as the week screen, ready to export.",
+            "titulo": "The hours for the pay period, by person",
+            "texto": "Pick the dates and see everyone's regular and overtime hours. They are the same numbers as the week, and you export them to CSV.",
             "puntos": [
-              "Filters by date, site and person",
-              "CSV export",
-              "API and signed webhooks to connect it with the rest"
+              "Shortcuts for the 1st to the 15th and the 16th to month end",
+              "Late arrivals, punches to review and uncounted shifts",
+              "Filters by site and by person"
+            ]
+          },
+          {
+            "grupo": "Staying in control",
+            "imagen": "auditoria.webp",
+            "tipo": "desktop",
+            "ancho": 2852,
+            "alto": 1436,
+            "titulo": "No correction happens in silence",
+            "texto": "The log keeps who changed a punch, when, what it said before and why. It cannot be edited.",
+            "puntos": [
+              "Removed punches are kept and can be restored",
+              "Search by week and by employee",
+              "It backs you up if there is a complaint"
             ]
           }
         ],
         "funciones_eyebrow": "Everything included",
-        "funciones_titulo": "HUB Time features",
+        "funciones_titulo": "What you have from day one",
         "funciones": [
           {
             "icono": "fa-camera",
-            "titulo": "Selfie on every punch",
-            "texto": "The photo is taken as they clock in; a gallery picture will not do."
+            "titulo": "Clock in with a selfie",
+            "texto": "The system asks for a photo and the location on every punch."
           },
           {
             "icono": "fa-location-crosshairs",
             "titulo": "Geofence per site",
-            "texto": "Location is checked against the radius of the work site, which warns or blocks."
+            "texto": "It checks the location against the radius of the work site, and warns or blocks."
           },
           {
             "icono": "fa-clock",
@@ -9458,18 +9618,18 @@
           },
           {
             "icono": "fa-table-list",
-            "titulo": "Week, shifts and policies",
-            "texto": "One engine counts hours, lunch, overtime and shifts that cross midnight."
+            "titulo": "Week and shifts",
+            "texto": "Hours, lunch, overtime and shifts that cross midnight, counted the same way on every screen."
           },
           {
             "icono": "fa-pen-to-square",
-            "titulo": "Audited corrections",
-            "texto": "Every fix records who made it, when, and what it said before."
+            "titulo": "Corrections with a log",
+            "texto": "Every correction keeps who made it, when, why and what it said before."
           },
           {
             "icono": "fa-lock",
             "titulo": "Approval and lock",
-            "texto": "Approving the week locks it, and the weekly sheet to sign comes from there."
+            "texto": "Approving the week locks it, and the report to sign comes from there."
           },
           {
             "icono": "fa-chart-column",
@@ -9479,20 +9639,20 @@
           {
             "icono": "fa-plug",
             "titulo": "API and webhooks",
-            "texto": "API access and signed webhooks to connect attendance with your other systems."
+            "texto": "To pass the hours on to your other systems."
           }
         ],
-        "funciones_nota": "+ Several companies in one installation, office roles, an in-app manual and bilingual Spanish / English.",
+        "funciones_nota": "+ Office roles, a manual inside the system and screens in Spanish and English.",
         "hablemos": {
           "titulo": "Does your team work away from the office?",
-          "texto": "We show you HUB Time with your sites and your schedule. We load your team, draw the geofences and leave the credentials handed out."
+          "texto": "We show you HUB Time with your sites and your schedule. We load your team, draw the geofences and hand out the links."
         },
         "beneficios": [
-          "No clocks or readers to buy and wire",
-          "Works with the phones your team already has",
+          "No clocks or readers to buy",
+          "Works with the phones your people already have",
           "Every correction leaves a trail of who and when",
           "Several sites, each with its own time zone",
-          "Bilingual Spanish / English"
+          "In Spanish and English"
         ],
         "cta": {
           "titular": {
@@ -9508,7 +9668,7 @@
           "description": "Clock in with a selfie and a geofence per site, a week view with audited corrections, approval and reports. For teams that work away from the office."
         },
         "wa_text": "Hi, I'm interested in HUB Time ⏱️",
-        "wa_demo": "Hi, I'd like a demo of HUB Time for my company"
+        "wa_demo": "Hi, I'd like a demo of HUB Time ⏱️"
       }
     },
     "traffic": {
