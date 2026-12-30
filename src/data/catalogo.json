@@ -4,7 +4,7 @@
     "moneda": "USD",
     "ciclo_anual_factor": 10,
     "descuento_anual_pct": 16,
-    "modelo_precio_vertical": "Cada vertical tiene dos precios: la línea Core (\"HUB X\") y la línea Pro (\"HUB X Pro\"). Por defecto valen lo que esas ediciones; un vertical puede tener precio propio. Multi-sucursal = Hub Enterprise, que incluye cualquier vertical.",
+    "modelo_precio_vertical": "Cada vertical tiene un solo precio, \"HUB X\", con todas sus funciones. Por defecto vale lo que Hub Core; un vertical puede tener precio propio. Multi-sucursal = Hub Enterprise, que incluye cualquier vertical.",
     "regla": "Descuentos por cliente, manuales.",
     "pac": "El PAC de facturación electrónica lo contrata y paga el cliente directo. SuiteHub integra sin cobro.",
     "fuente_canonica": "panel.suitehub.net/src/Catalog.php",
@@ -100,24 +100,18 @@
       "caso_real": "QS Express — La Chorrera",
       "nota": null,
       "propio_core_mes": null,
-      "propio_pro_mes": null,
       "planes": {
         "core": {
           "precio_mes": 48,
           "precio_anio": 480,
-          "propio": false
-        },
-        "pro": {
-          "precio_mes": 96,
-          "precio_anio": 960,
           "propio": false
         }
       },
       "edicion_minima": "core",
       "precio_mes": 48,
       "precio_anio": 480,
-      "precio_pro_mes": 96,
-      "precio_pro_anio": 960,
+      "precio_pro_mes": null,
+      "precio_pro_anio": null,
       "features": [
         "Recepción por placa",
         "Órdenes de trabajo",
@@ -135,24 +129,18 @@
       "caso_real": null,
       "nota": null,
       "propio_core_mes": null,
-      "propio_pro_mes": null,
       "planes": {
         "core": {
           "precio_mes": 48,
           "precio_anio": 480,
-          "propio": false
-        },
-        "pro": {
-          "precio_mes": 96,
-          "precio_anio": 960,
           "propio": false
         }
       },
       "edicion_minima": "core",
       "precio_mes": 48,
       "precio_anio": 480,
-      "precio_pro_mes": 96,
-      "precio_pro_anio": 960,
+      "precio_pro_mes": null,
+      "precio_pro_anio": null,
       "features": [
         "Recepción por placa",
         "Gestión de pistas",
@@ -170,24 +158,18 @@
       "caso_real": null,
       "nota": null,
       "propio_core_mes": null,
-      "propio_pro_mes": null,
       "planes": {
         "core": {
           "precio_mes": 48,
           "precio_anio": 480,
-          "propio": false
-        },
-        "pro": {
-          "precio_mes": 96,
-          "precio_anio": 960,
           "propio": false
         }
       },
       "edicion_minima": "core",
       "precio_mes": 48,
       "precio_anio": 480,
-      "precio_pro_mes": 96,
-      "precio_pro_anio": 960,
+      "precio_pro_mes": null,
+      "precio_pro_anio": null,
       "features": [
         "Gestión de mesas",
         "Toma de pedido táctil",
@@ -205,24 +187,18 @@
       "caso_real": null,
       "nota": null,
       "propio_core_mes": null,
-      "propio_pro_mes": null,
       "planes": {
         "core": {
           "precio_mes": 48,
           "precio_anio": 480,
-          "propio": false
-        },
-        "pro": {
-          "precio_mes": 96,
-          "precio_anio": 960,
           "propio": false
         }
       },
       "edicion_minima": "core",
       "precio_mes": 48,
       "precio_anio": 480,
-      "precio_pro_mes": 96,
-      "precio_pro_anio": 960,
+      "precio_pro_mes": null,
+      "precio_pro_anio": null,
       "features": [
         "Gestión de mesas",
         "Toma de pedido táctil",
@@ -240,24 +216,18 @@
       "caso_real": null,
       "nota": null,
       "propio_core_mes": null,
-      "propio_pro_mes": null,
       "planes": {
         "core": {
           "precio_mes": 48,
           "precio_anio": 480,
-          "propio": false
-        },
-        "pro": {
-          "precio_mes": 96,
-          "precio_anio": 960,
           "propio": false
         }
       },
       "edicion_minima": "core",
       "precio_mes": 48,
       "precio_anio": 480,
-      "precio_pro_mes": 96,
-      "precio_pro_anio": 960,
+      "precio_pro_mes": null,
+      "precio_pro_anio": null,
       "features": [
         "Punto de venta táctil",
         "Venta por peso",
@@ -275,24 +245,18 @@
       "caso_real": null,
       "nota": null,
       "propio_core_mes": null,
-      "propio_pro_mes": null,
       "planes": {
         "core": {
           "precio_mes": 48,
           "precio_anio": 480,
-          "propio": false
-        },
-        "pro": {
-          "precio_mes": 96,
-          "precio_anio": 960,
           "propio": false
         }
       },
       "edicion_minima": "core",
       "precio_mes": 48,
       "precio_anio": 480,
-      "precio_pro_mes": 96,
-      "precio_pro_anio": 960,
+      "precio_pro_mes": null,
+      "precio_pro_anio": null,
       "features": [
         "Ficha por mascota",
         "Agenda de dueño y mascota",
@@ -307,24 +271,18 @@
       "caso_real": null,
       "nota": null,
       "propio_core_mes": null,
-      "propio_pro_mes": null,
       "planes": {
         "core": {
           "precio_mes": 48,
           "precio_anio": 480,
-          "propio": false
-        },
-        "pro": {
-          "precio_mes": 96,
-          "precio_anio": 960,
           "propio": false
         }
       },
       "edicion_minima": "core",
       "precio_mes": 48,
       "precio_anio": 480,
-      "precio_pro_mes": 96,
-      "precio_pro_anio": 960,
+      "precio_pro_mes": null,
+      "precio_pro_anio": null,
       "features": [
         "Reserva online 24/7",
         "Agenda por estilista",
@@ -342,24 +300,18 @@
       "caso_real": null,
       "nota": null,
       "propio_core_mes": null,
-      "propio_pro_mes": null,
       "planes": {
         "core": {
           "precio_mes": 48,
           "precio_anio": 480,
-          "propio": false
-        },
-        "pro": {
-          "precio_mes": 96,
-          "precio_anio": 960,
           "propio": false
         }
       },
       "edicion_minima": "core",
       "precio_mes": 48,
       "precio_anio": 480,
-      "precio_pro_mes": 96,
-      "precio_pro_anio": 960,
+      "precio_pro_mes": null,
+      "precio_pro_anio": null,
       "features": [
         "Expediente por paciente",
         "Agenda por médico",
@@ -374,24 +326,18 @@
       "caso_real": null,
       "nota": null,
       "propio_core_mes": null,
-      "propio_pro_mes": null,
       "planes": {
         "core": {
           "precio_mes": 48,
           "precio_anio": 480,
-          "propio": false
-        },
-        "pro": {
-          "precio_mes": 96,
-          "precio_anio": 960,
           "propio": false
         }
       },
       "edicion_minima": "core",
       "precio_mes": 48,
       "precio_anio": 480,
-      "precio_pro_mes": 96,
-      "precio_pro_anio": 960,
+      "precio_pro_mes": null,
+      "precio_pro_anio": null,
       "features": [
         "Check in que decide",
         "Kiosko en la entrada",
@@ -409,24 +355,18 @@
       "caso_real": "Clean Factory — Panamá",
       "nota": null,
       "propio_core_mes": null,
-      "propio_pro_mes": null,
       "planes": {
         "core": {
           "precio_mes": 48,
           "precio_anio": 480,
-          "propio": false
-        },
-        "pro": {
-          "precio_mes": 96,
-          "precio_anio": 960,
           "propio": false
         }
       },
       "edicion_minima": "core",
       "precio_mes": 48,
       "precio_anio": 480,
-      "precio_pro_mes": 96,
-      "precio_pro_anio": 960,
+      "precio_pro_mes": null,
+      "precio_pro_anio": null,
       "features": [
         "Orden mixta",
         "Recepción de tenis",
@@ -444,24 +384,18 @@
       "caso_real": null,
       "nota": null,
       "propio_core_mes": null,
-      "propio_pro_mes": null,
       "planes": {
         "core": {
           "precio_mes": 48,
           "precio_anio": 480,
-          "propio": false
-        },
-        "pro": {
-          "precio_mes": 96,
-          "precio_anio": 960,
           "propio": false
         }
       },
       "edicion_minima": "core",
       "precio_mes": 48,
       "precio_anio": 480,
-      "precio_pro_mes": 96,
-      "precio_pro_anio": 960,
+      "precio_pro_mes": null,
+      "precio_pro_anio": null,
       "features": [
         "Cartera de propiedades",
         "Interesados por etapa",
@@ -476,24 +410,18 @@
       "caso_real": null,
       "nota": null,
       "propio_core_mes": null,
-      "propio_pro_mes": null,
       "planes": {
         "core": {
           "precio_mes": 48,
           "precio_anio": 480,
-          "propio": false
-        },
-        "pro": {
-          "precio_mes": 96,
-          "precio_anio": 960,
           "propio": false
         }
       },
       "edicion_minima": "core",
       "precio_mes": 48,
       "precio_anio": 480,
-      "precio_pro_mes": 96,
-      "precio_pro_anio": 960,
+      "precio_pro_mes": null,
+      "precio_pro_anio": null,
       "features": [
         "Rack de reservaciones",
         "Habitaciones en vivo",
@@ -511,24 +439,18 @@
       "caso_real": null,
       "nota": null,
       "propio_core_mes": null,
-      "propio_pro_mes": null,
       "planes": {
         "core": {
           "precio_mes": 48,
           "precio_anio": 480,
-          "propio": false
-        },
-        "pro": {
-          "precio_mes": 96,
-          "precio_anio": 960,
           "propio": false
         }
       },
       "edicion_minima": "core",
       "precio_mes": 48,
       "precio_anio": 480,
-      "precio_pro_mes": 96,
-      "precio_pro_anio": 960,
+      "precio_pro_mes": null,
+      "precio_pro_anio": null,
       "features": [
         "Recepción del equipo",
         "Cotización y repuestos",
@@ -543,24 +465,18 @@
       "caso_real": null,
       "nota": null,
       "propio_core_mes": null,
-      "propio_pro_mes": null,
       "planes": {
         "core": {
           "precio_mes": 48,
           "precio_anio": 480,
-          "propio": false
-        },
-        "pro": {
-          "precio_mes": 96,
-          "precio_anio": 960,
           "propio": false
         }
       },
       "edicion_minima": "core",
       "precio_mes": 48,
       "precio_anio": 480,
-      "precio_pro_mes": 96,
-      "precio_pro_anio": 960,
+      "precio_pro_mes": null,
+      "precio_pro_anio": null,
       "features": [
         "Manifiestos",
         "App del repartidor",
@@ -578,24 +494,18 @@
       "caso_real": null,
       "nota": "Incluye el portal de pedidos en línea para los clientes del mayorista.",
       "propio_core_mes": null,
-      "propio_pro_mes": null,
       "planes": {
         "core": {
           "precio_mes": 48,
           "precio_anio": 480,
-          "propio": false
-        },
-        "pro": {
-          "precio_mes": 96,
-          "precio_anio": 960,
           "propio": false
         }
       },
       "edicion_minima": "core",
       "precio_mes": 48,
       "precio_anio": 480,
-      "precio_pro_mes": 96,
-      "precio_pro_anio": 960,
+      "precio_pro_mes": null,
+      "precio_pro_anio": null,
       "features": [
         "Portal de pedidos",
         "Precio por cliente",
@@ -613,24 +523,18 @@
       "caso_real": null,
       "nota": "Cocinas fantasma, food trucks, fondas, panaderías. Quien ya tiene HUB POS o HUB Restaurant usa el módulo de pedidos de ese producto.",
       "propio_core_mes": null,
-      "propio_pro_mes": null,
       "planes": {
         "core": {
           "precio_mes": 48,
           "precio_anio": 480,
-          "propio": false
-        },
-        "pro": {
-          "precio_mes": 96,
-          "precio_anio": 960,
           "propio": false
         }
       },
       "edicion_minima": "core",
       "precio_mes": 48,
       "precio_anio": 480,
-      "precio_pro_mes": 96,
-      "precio_pro_anio": 960,
+      "precio_pro_mes": null,
+      "precio_pro_anio": null,
       "features": [
         "Carta por QR o enlace",
         "Carrito y pago",
@@ -648,24 +552,18 @@
       "caso_real": null,
       "nota": "El hardware (sensores/cámaras) se cotiza aparte por local.",
       "propio_core_mes": null,
-      "propio_pro_mes": null,
       "planes": {
         "core": {
           "precio_mes": 48,
           "precio_anio": 480,
-          "propio": false
-        },
-        "pro": {
-          "precio_mes": 96,
-          "precio_anio": 960,
           "propio": false
         }
       },
       "edicion_minima": "core",
       "precio_mes": 48,
       "precio_anio": 480,
-      "precio_pro_mes": 96,
-      "precio_pro_anio": 960,
+      "precio_pro_mes": null,
+      "precio_pro_anio": null,
       "features": [
         "Conteo de personas",
         "Movimiento por zona",
