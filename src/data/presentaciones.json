@@ -2930,7 +2930,7 @@
       "publicado": true,
       "acento": "#DC2626",
       "imagenes_base": "https://suitehub.net/images/products/gym/",
-      "version_imagenes": "",
+      "version_imagenes": "2026-12-30",
       "sitio": {
         "es": "https://suitehub.net/verticales/gym",
         "en": "https://suitehub.net/en/verticals/gym"
@@ -2942,242 +2942,242 @@
       },
       "es": {
         "titulo": "HUB Gym",
-        "eyebrow": "Vertical de SuiteHub",
+        "eyebrow": "Gimnasios, boxes y estudios",
         "titular": "El socio que deja de venir no avisa",
         "tagline": "Para gimnasios, boxes de crossfit, estudios y centros deportivos.",
-        "intro": "Membresías, control de entrada, clases con cupo y caja, en un solo sistema hecho para Panamá. Y una lista, todos los días, de los socios que están pagando y ya dejaron de venir.",
+        "intro": "Membresías, control de entrada, clases con cupo y caja en un solo sistema. Y cada día, la lista de los socios que están pagando y ya dejaron de venir.",
         "chips": [
-          "✅ Check in en segundos",
-          "✅ Kiosko en la entrada",
-          "✅ Clases con cupo",
-          "✅ A quién llamar hoy"
+          "🚪 Control de entrada",
+          "📲 Kiosko en la puerta",
+          "📅 Clases con cupo",
+          "📞 A quién llamar hoy"
         ],
         "url_label": "suitehub.net/verticales/gym",
         "problema": "😩 ¿Te enteras de que un socio se fue el día que no renueva?",
-        "solucion": "😎 Sabes quién está adentro, quién dejó de venir y quién no puede entrar",
-        "solucion_sub": "La puerta decide sola con la regla del gimnasio, las clases se llenan con lista de espera, la caja se cuadra a ciegas y cada mañana tienes la lista de a quién llamar antes de que se dé de baja.",
+        "solucion": "😎 Sabes quién dejó de venir a tiempo para llamarlo",
+        "solucion_sub": "La puerta aplica tus reglas, las clases manejan su lista de espera y tienes a la mano a quién llamar antes de que se dé de baja.",
         "recorrido_titulo": "Un día en el gimnasio, pantalla por pantalla",
         "recorrido": [
           {
-            "grupo": "El día, de un vistazo",
             "imagen": "dashboard.webp",
             "tipo": "desktop",
+            "grupo": "Tu día",
             "ancho": 2852,
             "alto": 1436,
-            "titulo": "Al abrir, la sala de hoy",
-            "texto": "Cuánta gente está adentro ahora mismo, cuántos entraron hoy, a quiénes se les vence la membresía esta semana y quiénes llevan días sin aparecer. Todo en la primera pantalla, sin buscar nada.",
+            "titulo": "Tu gimnasio hoy, en una pantalla",
+            "texto": "Ves cuánta gente está adentro, cuántos entraron hoy, a quién se le vence la membresía esta semana y cuánto has cobrado.",
             "puntos": [
-              "Adentro ahora mismo, no «socios activos»",
-              "Asistencia de las últimas dos semanas, día por día",
-              "La lista de a quién llamar, al lado del número"
+              "La asistencia de las últimas dos semanas",
+              "Las clases que faltan, con su cupo",
+              "Los socios que dejaron de venir, al lado"
             ]
           },
           {
-            "grupo": "La puerta",
             "imagen": "checkin.webp",
             "tipo": "desktop",
+            "grupo": "La puerta",
             "ancho": 2852,
             "alto": 1436,
-            "titulo": "Quién puede entrar, y por qué no",
-            "texto": "Recepción escribe el nombre o escanea el código y el sistema contesta una sola cosa: si pasa o no, y el motivo en palabras que se pueden leer en voz alta en la puerta.",
+            "titulo": "Sabes quién puede entrar, y por qué",
+            "texto": "Recepción busca al socio y el sistema responde si pasa o no, con el motivo. Revisa la membresía, el horario del plan y las entradas que le quedan.",
             "puntos": [
-              "Comprueba membresía, pagos, horario del plan y certificado médico",
-              "La membresía vencida ayer entra igual si el gimnasio da días de gracia",
-              "Los rechazos del día quedan contados, con su motivo"
+              "Avisa si hay un pago vencido o si venció el certificado médico",
+              "Tú decides cuántos días de gracia das",
+              "Los rechazos quedan guardados con su motivo"
             ]
           },
           {
-            "grupo": "La puerta",
             "imagen": "kiosko.webp",
             "tipo": "desktop",
+            "grupo": "La puerta",
             "ancho": 2852,
             "alto": 1436,
-            "titulo": "El socio entra solo",
-            "texto": "La misma decisión, en una tablet en la entrada. El socio pone su código y la pantalla le contesta con su nombre, su plan y hasta cuándo lo tiene pagado.",
+            "titulo": "El socio marca su entrada solo",
+            "texto": "Pon una tablet en la puerta. El socio escanea su código o lo escribe, y la pantalla le responde al momento.",
             "puntos": [
-              "Una sola regla para el mostrador y el kiosko: no son dos copias",
-              "La pantalla vuelve sola para el siguiente",
-              "Queda registrado por qué medio entró"
+              "Las mismas reglas que en recepción",
+              "Le recuerda cuándo vence su plan",
+              "Vuelve sola para el siguiente"
             ]
           },
           {
-            "grupo": "La puerta",
             "imagen": "dentro.webp",
             "tipo": "desktop",
+            "grupo": "La puerta",
             "ancho": 2852,
             "alto": 1436,
-            "titulo": "Quién está adentro",
-            "texto": "La lista de los que entraron y todavía no han salido. Sirve para el aforo, para una evacuación y para saber si el de la clase de las seis ya llegó.",
+            "titulo": "Quién está adentro ahora",
+            "texto": "La lista de quienes entraron y no han salido, con la hora y el tiempo que llevan.",
             "puntos": [
-              "Se actualiza con cada entrada y cada salida",
-              "Con la hora en que entró cada uno",
-              "Marcar la salida es un clic desde la misma lista"
+              "Se arma sola con cada entrada y cada salida",
+              "Marcas la salida con un clic",
+              "Te sirve para cuidar el aforo"
             ]
           },
           {
-            "grupo": "Cada socio",
             "imagen": "socio.webp",
             "tipo": "desktop",
+            "grupo": "Tus socios",
             "ancho": 2852,
             "alto": 1436,
-            "titulo": "Todo lo del socio en una página",
-            "texto": "Su membresía y hasta cuándo va, los créditos que le quedan del periodo, sus últimas entradas y si debe algo. Con los botones de llamar y escribirle al lado.",
+            "titulo": "Todo sobre cada socio, en su ficha",
+            "texto": "Su plan y hasta cuándo va, sus últimas entradas y qué ha pagado. Lo llamas o le escribes por WhatsApp desde ahí.",
             "puntos": [
-              "Historial de entradas, con el medio por el que entró",
-              "Estado de cuenta: qué pagó y qué quedó vencido",
-              "Notas de lo que el staff debe saber, con quién la escribió"
+              "Congelas la membresía y el vencimiento se corre",
+              "Contacto de emergencia a la vista",
+              "Notas del equipo, con quién las escribió"
             ]
           },
           {
-            "grupo": "Cada socio",
             "imagen": "riesgo.webp",
             "tipo": "desktop",
+            "grupo": "Tus socios",
             "ancho": 2852,
             "alto": 1436,
             "titulo": "A quién llamar hoy",
-            "texto": "Los socios que están pagando y no están viniendo, ordenados por urgencia y con el motivo escrito. Un socio activo que lleva dos semanas sin aparecer casi siempre ya decidió irse: esta lista es para llamar, no para mirar.",
+            "texto": "Los socios que están pagando y ya no vienen, con el motivo al lado. Los llamas antes de que decidan irse.",
             "puntos": [
-              "El motivo de cada uno: nunca entró, veinte días sin venir, pago vencido",
-              "Las visitas de los últimos treinta días, para no llamar a quien sí está viniendo",
-              "Llamar y escribir por WhatsApp, desde la misma fila"
+              "Quién nunca entró y quién lleva semanas sin venir",
+              "Sus visitas de los últimos 30 días",
+              "Llamada y WhatsApp en la misma fila"
             ]
           },
           {
-            "grupo": "Planes y clases",
-            "imagen": "planes.webp",
+            "imagen": "vencen.webp",
             "tipo": "desktop",
+            "grupo": "Tus socios",
             "ancho": 2852,
             "alto": 1436,
-            "titulo": "Los planes del gimnasio, como son de verdad",
-            "texto": "El de mañana más barato, el de tres veces por semana, el pase de día y el anual. Cada uno con su horario, su tope de accesos y los días que se puede congelar.",
+            "titulo": "Renuevas antes de que se venza",
+            "texto": "Ves quién vence en los próximos días y quién venció esta semana sin renovar. Le escribes o le renuevas desde la lista.",
             "puntos": [
-              "Ventana horaria por plan: es lo que hace vendible el plan de mañana",
-              "Tope de accesos por periodo, o libre",
-              "Días de congelación permitidos, por plan"
+              "Ordenados por fecha de vencimiento",
+              "Con el plan y el monto a cobrar",
+              "La renovación crea el cobro al momento"
             ]
           },
           {
-            "grupo": "Planes y clases",
             "imagen": "clases.webp",
             "tipo": "desktop",
+            "grupo": "Las clases",
             "ancho": 2852,
             "alto": 1436,
-            "titulo": "La agenda del día",
-            "texto": "Las clases de hoy con su cupo a la vista: cuántos lugares van, cuántos quedan y cuál ya está llena.",
+            "titulo": "Las clases del día y sus cupos",
+            "texto": "Ves cada clase con su hora, su salón, quién la da y cuántos puestos quedan.",
             "puntos": [
-              "El cupo se ve antes de abrir la clase",
-              "Quién la da y en qué salón",
-              "Se navega día por día, sin salir de la pantalla"
+              "Las llenas se distinguen a simple vista",
+              "Pasas de un día a otro con una flecha",
+              "Los horarios se repiten cada semana"
             ]
           },
           {
-            "grupo": "Planes y clases",
             "imagen": "sesion.webp",
             "tipo": "desktop",
+            "grupo": "Las clases",
             "ancho": 2852,
             "alto": 1436,
-            "titulo": "Cupo lleno no es «no»",
-            "texto": "Cuando la clase se llena, el siguiente entra en lista de espera con su número. Si alguien cancela, sube solo: nadie tiene que acordarse de avisarle.",
+            "titulo": "Si la clase se llena, hay lista de espera",
+            "texto": "El siguiente queda en espera con su número. Si alguien cancela, el primero de la lista entra solo.",
             "puntos": [
-              "Lista de espera con el orden en que llegaron",
-              "Entran solos en cuanto alguien cancela",
-              "Se marca quién asistió y quién no"
+              "Marcas quién vino y quién faltó",
+              "Puedes asignar un puesto, como la bici 7",
+              "El reporte te dice cuántos faltan a cada clase"
             ]
           },
           {
+            "imagen": "cobros.webp",
+            "tipo": "desktop",
             "grupo": "El dinero",
+            "ancho": 2852,
+            "alto": 1436,
+            "titulo": "Sabes quién te debe",
+            "texto": "Cada membresía crea su cobro. Ves lo pendiente con sus días de atraso y lo cobras desde ahí.",
+            "puntos": [
+              "Efectivo, Yappy, tarjeta o transferencia",
+              "Acepta abonos y lleva el saldo",
+              "Filtros de vencidos y pagados"
+            ]
+          },
+          {
             "imagen": "caja.webp",
             "tipo": "desktop",
+            "grupo": "El dinero",
             "ancho": 2852,
             "alto": 1436,
-            "titulo": "El turno se cuadra a ciegas",
-            "texto": "Al cerrar, el sistema no dice cuánto debería haber: se cuenta la gaveta primero y la diferencia sale después. Es la única forma de que el arqueo signifique algo.",
+            "titulo": "El cierre de caja es a ciegas",
+            "texto": "Quien cierra cuenta el efectivo y escribe el total sin saber cuánto debería haber. La diferencia sale después.",
             "puntos": [
-              "Cobros del turno separados por efectivo, tarjeta y Yappy",
-              "Quien cierra escribe lo que contó, no lo que esperaba",
-              "Si falta o sobra, hay que explicar por qué"
+              "Cobros del turno por método de pago",
+              "Si falta o sobra, queda la nota",
+              "Guarda los últimos cierres y quién abrió"
             ]
           },
           {
-            "grupo": "El dinero",
             "imagen": "reportes.webp",
             "tipo": "desktop",
+            "grupo": "El dinero",
             "ancho": 2852,
             "alto": 1436,
-            "titulo": "El periodo, en números",
-            "texto": "Lo cobrado de verdad en el rango que elijas, cuántos socios vinieron, cuántas visitas hizo cada uno y qué planes se vendieron.",
+            "titulo": "Los números de tu mes",
+            "texto": "Escoges las fechas y ves cuánto cobraste, cuántos socios vinieron y qué planes se venden más.",
             "puntos": [
-              "Ingresos por medio de pago",
-              "Membresías vendidas, altas y renovaciones",
-              "Visitas por socio: la señal que avisa antes de que se caiga la renovación"
-            ]
-          },
-          {
-            "grupo": "En la mano",
-            "imagen": "movil.webp",
-            "tipo": "movil",
-            "ancho": 488,
-            "alto": 718,
-            "titulo": "El mismo sistema, en el teléfono",
-            "texto": "Recepción marca entradas desde el celular cuando hay fila, y el dueño ve la sala desde donde esté. No es otra aplicación: es la misma, adaptada.",
-            "puntos": [
-              "Se instala desde el navegador, sin tienda de aplicaciones",
-              "Mismos permisos: cada quien ve lo suyo",
-              "Pensada para usarse con una mano"
+              "Ingresos por método de pago",
+              "Asistencia y faltas de cada clase",
+              "Por qué se dan de baja tus socios"
             ]
           }
         ],
         "funciones_eyebrow": "Lo que hace",
-        "funciones_titulo": "Lo que resuelve, sin adornos",
+        "funciones_titulo": "Lo que tienes desde el primer día",
         "funciones": [
           {
             "icono": "fa-door-open",
-            "titulo": "Check in que decide",
-            "texto": "Membresía, pagos, horario del plan y certificado médico, en una sola respuesta y con el motivo escrito."
+            "titulo": "Check in con reglas",
+            "texto": "Membresía, horario del plan y entradas disponibles, con avisos de pago y de certificado médico."
           },
           {
             "icono": "fa-qrcode",
             "titulo": "Kiosko en la entrada",
-            "texto": "El socio pone su código y la pantalla contesta. La misma regla que usa el mostrador."
+            "texto": "El socio escanea o escribe su código y la pantalla le responde."
           },
           {
             "icono": "fa-phone",
             "titulo": "A quién llamar hoy",
-            "texto": "Los que pagan y no vienen, con el motivo y el teléfono. Una lista para llamar, no un tablero."
+            "texto": "Los que pagan y no vienen, con el motivo y el teléfono."
           },
           {
             "icono": "fa-id-card",
-            "titulo": "Planes a la medida",
-            "texto": "Por horario, por cantidad de accesos o libre, cada uno con sus días de congelación."
+            "titulo": "Planes a tu medida",
+            "texto": "Por horario, por cantidad de entradas o libres. También pases de día y paquetes."
           },
           {
             "icono": "fa-calendar-check",
             "titulo": "Clases con cupo",
-            "texto": "Y lista de espera que entra sola en cuanto alguien cancela."
+            "texto": "Con lista de espera que avanza sola cuando alguien cancela."
           },
           {
             "icono": "fa-cash-register",
-            "titulo": "Cierre de caja a ciegas",
-            "texto": "Se cuenta la gaveta primero; la diferencia sale después."
+            "titulo": "Caja por turno",
+            "texto": "Cada turno cuenta su efectivo y la diferencia queda registrada."
           },
           {
             "icono": "fa-snowflake",
             "titulo": "Membresías que se congelan",
-            "texto": "Con el tope de días que permita cada plan, y el vencimiento se corre solo."
+            "texto": "Con el tope de días de cada plan. El vencimiento se corre solo."
           },
           {
             "icono": "fa-chart-line",
-            "titulo": "Reportes del periodo",
-            "texto": "Ingresos por medio de pago, membresías vendidas y visitas por socio."
+            "titulo": "Reportes",
+            "texto": "Ingresos, asistencia, planes vendidos y motivos de baja."
           }
         ],
-        "funciones_nota": "Todo lo de arriba está funcionando hoy. Lo que no está, no se promete.",
         "hablemos": {
           "titulo": "¿Cuántos de tus socios llevan un mes sin venir?",
-          "texto": "Te montamos HUB Gym con tus planes, tus horarios y tus clases, y te enseñamos la lista de riesgo con tus propios datos."
+          "texto": "Te montamos HUB Gym con tus planes, tus horarios y tus clases, y empiezas a ver quién dejó de venir."
         },
         "beneficios": [
-          "Incluye factura electrónica DGI",
+          "Kiosko incluido, en la tablet que ya tengas",
+          "Reglas de entrada y planes a tu medida",
           "Soporte técnico incluido",
           "Todas las actualizaciones",
           "Implementación gratis si pagas el año · cancela cuando quieras"
@@ -3193,251 +3193,251 @@
         "cierre": "Cotización por proyecto según tu negocio y los módulos que necesites.",
         "seo": {
           "title": "HUB Gym: sistema para gimnasios, boxes de crossfit y estudios en Panamá",
-          "description": "Membresías, check in con kiosko, clases con cupo y lista de espera, caja que se cuadra a ciegas y la lista diaria de socios que dejaron de venir."
+          "description": "Membresías, check in con kiosko, clases con cupo y lista de espera, cierre de caja a ciegas y la lista de socios que dejaron de venir."
         },
-        "wa_text": "Hola, me interesa Hub Gym 🏋️",
-        "wa_demo": "Hola, quiero ver una demo de Hub Gym 🏋️"
+        "wa_text": "Hola, me interesa HUB Gym 🏋️",
+        "wa_demo": "Hola, quiero ver una demo de HUB Gym 🏋️"
       },
       "en": {
         "titulo": "HUB Gym",
-        "eyebrow": "A SuiteHub vertical",
+        "eyebrow": "Gyms, boxes and studios",
         "titular": "The member who stops coming never tells you",
         "tagline": "For gyms, crossfit boxes, studios and sports centers.",
-        "intro": "Memberships, door control, classes with capacity and a cash drawer, in one system. Plus a list, every morning, of the members who are paying and have already stopped coming.",
+        "intro": "Memberships, door control, classes with limited spots and a cash register in one system. And every day, the list of members who are paying and have stopped coming.",
         "chips": [
-          "✅ Check in seconds",
-          "✅ Kiosk at the door",
-          "✅ Classes with capacity",
-          "✅ Who to call today"
+          "🚪 Door control",
+          "📲 Kiosk at the door",
+          "📅 Classes with limited spots",
+          "📞 Who to call today"
         ],
         "url_label": "suitehub.net/en/verticals/gym",
         "problema": "😩 Do you find out a member left the day they fail to renew?",
-        "solucion": "😎 You know who is inside, who stopped coming and who cannot get in",
-        "solucion_sub": "The door decides on its own with the gym’s own rule, classes fill up with a waiting list, the drawer is counted blind, and every morning you get the list of who to call before they cancel.",
+        "solucion": "😎 Know who stopped coming in time to call them",
+        "solucion_sub": "The door applies your rules, classes manage their own waiting list and you always know who to call before they cancel.",
         "recorrido_titulo": "A day at the gym, screen by screen",
         "recorrido": [
           {
-            "grupo": "Today, at a glance",
             "imagen": "dashboard.webp",
             "tipo": "desktop",
+            "grupo": "Your day",
             "ancho": 2852,
             "alto": 1436,
-            "titulo": "The floor, the moment you open it",
-            "texto": "How many people are inside right now, how many came in today, whose membership expires this week and who has not shown up in days. All on the first screen, with nothing to look up.",
+            "titulo": "Your gym today, on one screen",
+            "texto": "See how many people are inside, how many came in today, whose membership expires this week and how much you have collected.",
             "puntos": [
-              "Inside right now, not \"active members\"",
-              "Attendance for the last two weeks, day by day",
-              "The call list, right next to the number"
+              "Attendance for the last two weeks",
+              "The classes still to come, with their spots",
+              "Members who stopped coming, right next to it"
             ]
           },
           {
-            "grupo": "The door",
             "imagen": "checkin.webp",
             "tipo": "desktop",
+            "grupo": "The door",
             "ancho": 2852,
             "alto": 1436,
-            "titulo": "Who gets in, and why not",
-            "texto": "The front desk types a name or scans a code and the system answers one thing: in or out, and the reason in words you can read out loud at the door.",
+            "titulo": "Know who can come in, and why",
+            "texto": "The front desk looks up the member and the system says yes or no, with the reason. It checks the membership, the plan's hours and the visits left.",
             "puntos": [
-              "Checks membership, payments, plan hours and medical clearance",
-              "A membership that expired yesterday still gets in if the gym allows grace days",
-              "Every refusal is counted, with its reason"
+              "It warns about an overdue payment or an expired medical certificate",
+              "You decide how many grace days to give",
+              "Every refusal is saved with its reason"
             ]
           },
           {
-            "grupo": "The door",
             "imagen": "kiosko.webp",
             "tipo": "desktop",
+            "grupo": "The door",
             "ancho": 2852,
             "alto": 1436,
             "titulo": "Members check themselves in",
-            "texto": "The same decision, on a tablet at the entrance. The member enters their code and the screen answers with their name, their plan and how long it is paid for.",
+            "texto": "Put a tablet at the door. Members scan their code or type it in, and the screen answers right away.",
             "puntos": [
-              "One rule for the desk and the kiosk: not two copies",
-              "The screen resets itself for the next person",
-              "How they came in is recorded"
+              "The same rules as the front desk",
+              "It reminds them when their plan expires",
+              "It resets itself for the next person"
             ]
           },
           {
-            "grupo": "The door",
             "imagen": "dentro.webp",
             "tipo": "desktop",
+            "grupo": "The door",
             "ancho": 2852,
             "alto": 1436,
-            "titulo": "Who's inside",
-            "texto": "The list of everyone who came in and has not left. It covers capacity, an evacuation, and knowing whether the six o’clock class regular has arrived.",
+            "titulo": "Who is inside right now",
+            "texto": "The list of everyone who came in and has not left, with the time and how long they have been there.",
             "puntos": [
-              "Updated with every entry and every exit",
-              "With the time each one came in",
-              "Checking someone out is one click from the same list"
+              "It builds itself with every entry and exit",
+              "Mark an exit with one click",
+              "Helps you keep an eye on capacity"
             ]
           },
           {
-            "grupo": "Every member",
             "imagen": "socio.webp",
             "tipo": "desktop",
+            "grupo": "Your members",
             "ancho": 2852,
             "alto": 1436,
-            "titulo": "Everything about a member on one page",
-            "texto": "Their membership and how far it runs, the credits left in the period, their last visits and whether they owe anything. With call and message buttons right there.",
+            "titulo": "Everything about each member in one place",
+            "texto": "Their plan and how long it runs, their latest visits and what they have paid. Call them or send a WhatsApp from there.",
             "puntos": [
-              "Visit history, with how they came in",
-              "Account status: what was paid and what went overdue",
-              "Notes the staff should know, with who wrote them"
+              "Freeze the membership and the end date moves",
+              "Emergency contact in plain sight",
+              "Team notes, with who wrote them"
             ]
           },
           {
-            "grupo": "Every member",
             "imagen": "riesgo.webp",
             "tipo": "desktop",
+            "grupo": "Your members",
             "ancho": 2852,
             "alto": 1436,
             "titulo": "Who to call today",
-            "texto": "Members who are paying and not showing up, sorted by urgency and with the reason spelled out. An active member two weeks absent has usually already decided to leave: this list is for calling, not for looking at.",
+            "texto": "Members who are paying and no longer coming, with the reason next to each name. Call them before they decide to leave.",
             "puntos": [
-              "The reason for each one: never came in, twenty days absent, payment overdue",
-              "Visits in the last thirty days, so you do not call someone who is coming",
-              "Call and message from the same row"
+              "Who never came in and who has been away for weeks",
+              "Their visits over the last 30 days",
+              "Call and WhatsApp on the same row"
             ]
           },
           {
-            "grupo": "Plans and classes",
-            "imagen": "planes.webp",
+            "imagen": "vencen.webp",
             "tipo": "desktop",
+            "grupo": "Your members",
             "ancho": 2852,
             "alto": 1436,
-            "titulo": "The gym’s plans, the way they really are",
-            "texto": "The cheaper morning plan, three times a week, the day pass and the annual one. Each with its hours, its visit cap and the days it can be frozen.",
+            "titulo": "Renew before it runs out",
+            "texto": "See who expires in the next few days and who expired this week without renewing. Message them or renew from the list.",
             "puntos": [
-              "Time window per plan: it is what makes the morning plan sellable",
-              "Visit cap per period, or unlimited",
-              "Freeze days allowed, per plan"
+              "Sorted by expiry date",
+              "With the plan and the amount to charge",
+              "Renewing creates the charge right away"
             ]
           },
           {
-            "grupo": "Plans and classes",
             "imagen": "clases.webp",
             "tipo": "desktop",
+            "grupo": "The classes",
             "ancho": 2852,
             "alto": 1436,
-            "titulo": "The day’s schedule",
-            "texto": "Today's classes with their capacity in plain sight: how many spots are taken, how many are left and which one is already full.",
+            "titulo": "The day's classes and their spots",
+            "texto": "See every class with its time, room, instructor and how many spots are left.",
             "puntos": [
-              "Capacity is visible before you open the class",
-              "Who teaches it and in which room",
-              "Move day by day without leaving the screen"
+              "Full classes stand out at a glance",
+              "Move between days with an arrow",
+              "Schedules repeat every week"
             ]
           },
           {
-            "grupo": "Plans and classes",
             "imagen": "sesion.webp",
             "tipo": "desktop",
+            "grupo": "The classes",
             "ancho": 2852,
             "alto": 1436,
-            "titulo": "Full does not mean no",
-            "texto": "When a class fills up, the next one in goes on the waiting list with their number. If someone cancels, they move up on their own: nobody has to remember to call them.",
+            "titulo": "When a class fills up, there is a waiting list",
+            "texto": "The next person waits with their number. If someone cancels, the first in line gets the spot automatically.",
             "puntos": [
-              "Waiting list in the order people arrived",
-              "They move up on their own when someone cancels",
-              "Attendance is marked, no-shows too"
+              "Mark who came and who did not",
+              "You can assign a spot, like bike 7",
+              "The report shows how many miss each class"
             ]
           },
           {
+            "imagen": "cobros.webp",
+            "tipo": "desktop",
             "grupo": "The money",
+            "ancho": 2852,
+            "alto": 1436,
+            "titulo": "Know who owes you",
+            "texto": "Every membership creates its charge. See what is pending with the days overdue and collect it from there.",
+            "puntos": [
+              "Cash, Yappy, card or bank transfer",
+              "Takes partial payments and tracks the balance",
+              "Filters for overdue and paid"
+            ]
+          },
+          {
             "imagen": "caja.webp",
             "tipo": "desktop",
+            "grupo": "The money",
             "ancho": 2852,
             "alto": 1436,
-            "titulo": "The shift closes blind",
-            "texto": "At closing, the system does not say how much should be there: you count the drawer first and the difference comes after. It is the only way the count means anything.",
+            "titulo": "A blind cash close",
+            "texto": "Whoever closes counts the cash and types the total without knowing how much there should be. The difference comes after.",
             "puntos": [
-              "Shift takings split by cash, card and Yappy",
-              "Whoever closes writes what they counted, not what they expected",
-              "If it is short or over, they have to say why"
+              "Shift payments by method",
+              "If it is short or over, the note stays",
+              "Keeps the latest closings and who opened"
             ]
           },
           {
-            "grupo": "The money",
             "imagen": "reportes.webp",
             "tipo": "desktop",
+            "grupo": "The money",
             "ancho": 2852,
             "alto": 1436,
-            "titulo": "The period, in numbers",
-            "texto": "What was actually collected in the range you pick, how many members came, how many visits each one made and which plans sold.",
+            "titulo": "Your month in numbers",
+            "texto": "Pick the dates and see how much you collected, how many members came and which plans sell the most.",
             "puntos": [
               "Income by payment method",
-              "Memberships sold, new and renewed",
-              "Visits per member: the signal that shows up before a renewal falls through"
-            ]
-          },
-          {
-            "grupo": "In hand",
-            "imagen": "movil.webp",
-            "tipo": "movil",
-            "ancho": 488,
-            "alto": 718,
-            "titulo": "The same system, on the phone",
-            "texto": "The front desk checks people in from a phone when there is a line, and the owner sees the floor from wherever they are. Not another app: the same one, fitted to the screen.",
-            "puntos": [
-              "Installs from the browser, no app store",
-              "Same permissions: everyone sees their own",
-              "Built to be used with one hand"
+              "Attendance and no-shows for each class",
+              "Why your members cancel"
             ]
           }
         ],
         "funciones_eyebrow": "What it does",
-        "funciones_titulo": "What it solves, plainly",
+        "funciones_titulo": "What you have from day one",
         "funciones": [
           {
             "icono": "fa-door-open",
-            "titulo": "A check-in that decides",
-            "texto": "Membership, payments, plan hours and medical clearance, in one answer with the reason written out."
+            "titulo": "Check-in with rules",
+            "texto": "Membership, plan hours and visits left, with payment and medical certificate warnings."
           },
           {
             "icono": "fa-qrcode",
             "titulo": "Kiosk at the entrance",
-            "texto": "The member enters their code and the screen answers. The same rule the front desk uses."
+            "texto": "Members scan or type their code and the screen answers."
           },
           {
             "icono": "fa-phone",
             "titulo": "Who to call today",
-            "texto": "The ones paying and not coming, with the reason and the phone number. A list to call, not a dashboard."
+            "texto": "The ones paying and not coming, with the reason and the phone number."
           },
           {
             "icono": "fa-id-card",
-            "titulo": "Plans that fit",
-            "texto": "By hours, by visit count or unlimited, each with its own freeze days."
+            "titulo": "Plans your way",
+            "texto": "By hours, by number of visits or unlimited. Day passes and packages too."
           },
           {
             "icono": "fa-calendar-check",
-            "titulo": "Classes with capacity",
-            "texto": "And a waiting list that moves up on its own when someone cancels."
+            "titulo": "Classes with limited spots",
+            "texto": "With a waiting list that moves up when someone cancels."
           },
           {
             "icono": "fa-cash-register",
-            "titulo": "Blind cash close",
-            "texto": "Count the drawer first; the difference comes after."
+            "titulo": "Cash by shift",
+            "texto": "Each shift counts its cash and any difference is recorded."
           },
           {
             "icono": "fa-snowflake",
             "titulo": "Memberships you can freeze",
-            "texto": "Up to the days each plan allows, and the expiry date moves on its own."
+            "texto": "Up to the days each plan allows. The end date moves on its own."
           },
           {
             "icono": "fa-chart-line",
-            "titulo": "Reports for the period",
-            "texto": "Income by payment method, memberships sold and visits per member."
+            "titulo": "Reports",
+            "texto": "Income, attendance, plans sold and reasons for leaving."
           }
         ],
-        "funciones_nota": "Everything above works today. What does not, we do not promise.",
         "hablemos": {
           "titulo": "How many of your members have not shown up in a month?",
-          "texto": "We set up HUB Gym with your plans, your hours and your classes, and show you the risk list with your own data."
+          "texto": "We set up HUB Gym with your plans, your hours and your classes, and you start seeing who stopped coming."
         },
         "beneficios": [
-          "Includes invoicing with automatic sales tax",
+          "Kiosk included, on the tablet you already have",
+          "Entry rules and plans your way",
           "Technical support included",
-          "All updates",
+          "All updates included",
           "Free implementation if you pay annually · cancel anytime"
         ],
         "cta": {
@@ -3448,13 +3448,13 @@
           },
           "texto": "We run a demo with your plans and your classes, no strings attached."
         },
-        "cierre": "Quoted per project, based on your business and the modules you need.",
+        "cierre": "Quoted per project based on your business and the modules you need.",
         "seo": {
           "title": "HUB Gym: software for gyms, crossfit boxes and studios in Panama",
           "description": "Memberships, kiosk check-in, classes with capacity and a waiting list, a blind cash close and a daily list of members who stopped coming."
         },
-        "wa_text": "Hi, I'm interested in Hub Gym 🏋️",
-        "wa_demo": "Hi, I'd like a demo of Hub Gym 🏋️"
+        "wa_text": "Hi, I'm interested in HUB Gym 🏋️",
+        "wa_demo": "Hi, I'd like a demo of HUB Gym 🏋️"
       }
     },
     "hotel": {

@@ -339,12 +339,12 @@
       "precio_pro_mes": null,
       "precio_pro_anio": null,
       "features": [
-        "Check in que decide",
+        "Check in con reglas",
         "Kiosko en la entrada",
         "A quién llamar hoy",
-        "Planes a la medida",
+        "Planes a tu medida",
         "Clases con cupo",
-        "Cierre de caja a ciegas"
+        "Caja por turno"
       ]
     },
     {
