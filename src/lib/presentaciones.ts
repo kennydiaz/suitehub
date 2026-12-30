@@ -249,6 +249,7 @@ const PANTALLA: Record<string, { imagen: string; movil?: string; foco?: string }
   gym:        { imagen: 'checkin.webp', movil: 'movil.webp', foco: '40% 40%' },
   hotel:      { imagen: 'reservaciones.webp', foco: '60% 60%' },
   ship:       { imagen: 'despacho.webp', movil: 'ruta-dia.webp', foco: '45% 60%' },
+  clean:      { imagen: 'tablero.webp', movil: 'seguimiento.webp', foco: '50% 60%' },
   time:       { imagen: 'semana.webp', movil: 'marcar.webp', foco: '50% 50%' },
 };
 
