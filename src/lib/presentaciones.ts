@@ -237,3 +237,33 @@ export async function enlaceVertical(key: string, lang: Idioma): Promise<string>
   if (p?.publicado) return ruta(p.slug, lang);
   return (lang === 'en' ? '/en/verticals' : '/verticales') + '#' + key;
 }
+
+/** La pantalla que representa a cada vertical en /verticales, y la del teléfono si la tiene. */
+const PANTALLA: Record<string, { imagen: string; movil?: string; foco?: string }> = {
+  taller:     { imagen: 'tablero.webp', movil: 'movil.webp', foco: '55% 70%' },
+  carwash:    { imagen: 'pistas.webp', movil: 'pistas-movil.webp', foco: '50% 50%' },
+  pos:        { imagen: 'mesas.webp', movil: 'movil.webp', foco: '20% 60%' },
+  restaurant: { imagen: 'shot-mesas.webp', foco: '40% 40%' },
+  market:     { imagen: 'pos.webp', foco: '90% 80%' },
+  salon:      { imagen: 'agenda.webp', movil: 'movil.webp', foco: '60% 40%' },
+  gym:        { imagen: 'checkin.webp', movil: 'movil.webp', foco: '40% 40%' },
+  hotel:      { imagen: 'reservaciones.webp', foco: '60% 60%' },
+  ship:       { imagen: 'despacho.webp', movil: 'ruta-dia.webp', foco: '45% 60%' },
+  time:       { imagen: 'semana.webp', movil: 'marcar.webp', foco: '50% 50%' },
+};
+
+/**
+ * El paso de un vertical publicado en el recorrido animado: pantalla, título y texto salen de su
+ * presentación. Sin pantalla elegida, o si ya no está en el recorrido, usa la primera de escritorio.
+ */
+export function pasoVertical(p: Producto, lang: Idioma, nombre: string, oficio: string) {
+  const e = PANTALLA[p.slug];
+  const rec = bloque(p, lang).recorrido;
+  const c = rec.find((x) => x.imagen === e?.imagen) ?? rec.find((x) => x.tipo === 'desktop') ?? rec[0];
+  const m = rec.find((x) => x.tipo === 'movil' && x.imagen === e?.movil);
+  return {
+    slug: p.slug, nombre, oficio, color: p.acento, href: ruta(p.slug, lang),
+    titulo: c.titulo, texto: c.texto, imagen: imagen(p, c.imagen),
+    movil: m && imagen(p, m.imagen), foco: e?.foco,
+  };
+}

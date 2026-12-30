@@ -1,6 +1,7 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
-import { getPresentaciones, bloque, imagen, ruta } from '../lib/presentaciones';
+import RecorridoPantallas from '../components/portada/RecorridoPantallas.astro';
+import { getPresentaciones, bloque, pasoVertical, ruta } from '../lib/presentaciones';
 
 const verticales = [
   {
@@ -227,12 +228,12 @@ const vista = verticales.map((v: any) => {
   return {
     ...v,
     landing: ruta(p.slug, 'es'),
-    screenshot: imagen(p, p.hero.imagen),
-    screenshotW: p.hero.ancho,
-    screenshotH: p.hero.alto,
     features: bloque(p, 'es').funciones.slice(0, 4).map((x) => ({ icon: x.icono, name: x.titulo, desc: x.texto })),
   };
 });
+
+// El recorrido animado: los publicados, en el orden de la lista.
+const pasos = vista.filter((v: any) => v.landing).map((v: any) => pasoVertical(presentaciones[v.key], 'es', v.name, v.sector));
 ---
 <BaseLayout title="Verticales · SuiteHub" description="17 verticales de SuiteHub, uno por oficio: taller, carwash, restaurante, minimarket, boutique, salón, clínica, gimnasio, hotel y más.">
 
@@ -279,29 +280,9 @@ const vista = verticales.map((v: any) => {
       <div class="text-center max-w-2xl mx-auto mb-12">
         <span class="eyebrow">Capturas reales</span>
         <h2 class="text-3xl lg:text-4xl font-display font-bold mt-3">Míralos <span class="text-gradient">por dentro</span>.</h2>
-        <p class="mt-5 text-ink-300 leading-relaxed">Cada captura sale del sistema funcionando. Entra a la página de cada uno para ver su recorrido completo.</p>
+        <p class="mt-5 text-ink-300 leading-relaxed">Cada captura sale del sistema funcionando, con datos de ejemplo. Baja para pasar de uno a otro y entra a la página de cada uno para ver su recorrido completo.</p>
       </div>
-      <div class="grid md:grid-cols-2 gap-6">
-        {vista.filter((v) => v.landing).map((v) => (
-          <a id={v.key} href={v.landing} class="group card-glass overflow-hidden hover:border-brand-500/30 transition-colors scroll-mt-28">
-            <img src={v.screenshot} alt={`Captura real de ${v.name}`} width={v.screenshotW} height={v.screenshotH} loading="lazy" decoding="async"
-                 class="w-full aspect-[16/10] object-cover object-left-top border-b border-white/10 bg-navy-950" />
-            <div class="p-6">
-              <div class="flex items-center gap-3">
-                <img src={`/images/products/${v.key}/badge.svg`} alt="" width="40" height="40" loading="lazy" decoding="async" class="w-10 h-10 flex-shrink-0" />
-                <div>
-                  <h3 class="text-lg font-display font-bold">{v.name}</h3>
-                  <div class="text-xs uppercase tracking-wider text-brand-400 font-semibold">{v.sector}</div>
-                </div>
-              </div>
-              <p class="mt-4 text-sm text-ink-300 leading-relaxed">{v.short}</p>
-              <span class="mt-4 inline-flex items-center gap-2 text-sm font-semibold text-brand-400 group-hover:text-brand-300">
-                Ver todo sobre {v.name} <i class="fa-solid fa-arrow-right text-xs"></i>
-              </span>
-            </div>
-          </a>
-        ))}
-      </div>
+      <RecorridoPantallas pasos={pasos} ver="Ver todo sobre" pantallaDe="Captura real de" conId />
     </div>
   </section>
 

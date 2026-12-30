@@ -588,6 +588,18 @@ const faq = b.preguntas.length > 0 ? {
   .show-glow::before { content: ''; position: absolute; inset: -2px; z-index: -1; border-radius: 16px; background: radial-gradient(60% 80% at 50% 0%, color-mix(in srgb, var(--acento) 32%, transparent), transparent 70%); filter: blur(22px); }
   @media (max-width: 640px) { .browser-url { display: none; } }
 
+  /* Las pantallas se enderezan al bajar. Lo mueve el propio scroll (sin JS): donde el navegador
+     no lo soporta, queda la aparición de siempre. */
+  @media (prefers-reduced-motion: no-preference) {
+    @supports (animation-timeline: view()) {
+      .show-glow { perspective: 1400px; }
+      .show-glow > .browser { animation: enderezar linear both; animation-timeline: view(); animation-range: entry 0% cover 42%; transform-origin: 50% 100%; }
+      .show-glow > .phone, .show-glow > .ticket { animation: subir linear both; animation-timeline: view(); animation-range: entry 0% cover 40%; }
+    }
+  }
+  @keyframes enderezar { from { transform: rotateX(18deg) scale(.9); } to { transform: none; } }
+  @keyframes subir { from { transform: translateY(70px) rotate(3deg); } to { transform: none; } }
+
   /* Capturas ampliables: lupa en la esquina; en pantallas táctiles siempre visible. */
   .ampliable { position: relative; cursor: zoom-in; }
   .lupa { position: absolute; right: 10px; bottom: 10px; width: 34px; height: 34px; border-radius: 999px; display: grid; place-items: center;

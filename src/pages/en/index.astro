@@ -2,7 +2,7 @@
 import { MOSTRAR_RAZON_SOCIAL, rs } from '../../config/razon-social';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import instalaciones from '../../data/instalaciones.json';
-import { enlaceVertical } from '../../lib/presentaciones';
+import { enlaceVertical, getPresentaciones, imagen } from '../../lib/presentaciones';
 import marca from '../../data/brand.json';
 import Cinta from '../../components/portada/Cinta.astro';
 import Escena from '../../components/portada/Escena.astro';
@@ -115,6 +115,9 @@ const spots = [
 ].map((p) => ({ ...p, href: enlace[p.key], color: color(p.key) }));
 
 // The scroll tour. Each line only says what the product does today.
+const pres = await getPresentaciones();
+// With the panel's version, so nobody keeps seeing a cached screenshot after a retake.
+const captura = (slug: string, f?: string) => (f && pres[slug] ? imagen(pres[slug], f) : f);
 const steps = [
   { slug: 'pos', oficio: 'Restaurants, bars and food trucks', imagen: 'mesas.webp', movil: 'movil.webp', foco: '20% 60%',
     titulo: 'Every table at a glance', texto: 'How much each table owes, who is serving it and what is left to charge. From there you send orders to the kitchen, split the bill and take payment.' },
@@ -128,7 +131,7 @@ const steps = [
     titulo: 'The door knows who is up to date', texto: 'At check-in, the system reviews the membership, payments, plan hours and medical certificate.' },
   { slug: 'ship', oficio: 'Parcel and last-mile delivery', imagen: 'despacho.webp', movil: 'ruta-dia.webp', foco: '45% 60%',
     titulo: 'Know who has every package', texto: 'Dispatch by zone, and the driver records the delivery on their phone, with a photo and a name, even without signal.' },
-].map((p) => ({ ...p, nombre: verticals.find((v) => v.key === p.slug)!.name, color: color(p.slug), href: enlace[p.slug] }));
+].map((p) => ({ ...p, nombre: verticals.find((v) => v.key === p.slug)!.name, color: color(p.slug), href: enlace[p.slug], imagen: captura(p.slug, p.imagen)!, movil: captura(p.slug, p.movil) }));
 
 const stats = [
   { num: '+50',  label: 'Active SMBs (Panama)' },

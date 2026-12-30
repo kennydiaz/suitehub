@@ -2,7 +2,7 @@
 import { MOSTRAR_RAZON_SOCIAL, rs } from '../config/razon-social';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import instalaciones from '../data/instalaciones.json';
-import { enlaceVertical } from '../lib/presentaciones';
+import { enlaceVertical, getPresentaciones, imagen } from '../lib/presentaciones';
 import marca from '../data/brand.json';
 import Cinta from '../components/portada/Cinta.astro';
 import Escena from '../components/portada/Escena.astro';
@@ -114,6 +114,9 @@ const puntos = [
   { key: 'salon',      x: 50.5, y: 82, nombre: 'Salón' },
 ].map((p) => ({ ...p, href: enlace[p.key], color: color(p.key) }));
 
+const pres = await getPresentaciones();
+// Con la versión del panel: al rehacer una captura nadie se queda viendo la guardada en su navegador.
+const captura = (slug: string, f?: string) => (f && pres[slug] ? imagen(pres[slug], f) : f);
 // Las pantallas del recorrido. Cada texto dice solo lo que el producto hace hoy.
 const pasos = [
   { slug: 'pos', oficio: 'Restaurantes, bares y food trucks', imagen: 'mesas.webp', movil: 'movil.webp', foco: '20% 60%',
@@ -128,7 +131,7 @@ const pasos = [
     titulo: 'La puerta sabe quién está al día', texto: 'Al marcar la entrada, el sistema revisa la membresía, los pagos, el horario del plan y el certificado médico.' },
   { slug: 'ship', oficio: 'Paquetería y última milla', imagen: 'despacho.webp', movil: 'ruta-dia.webp', foco: '45% 60%',
     titulo: 'Sabes quién tiene cada paquete', texto: 'Despachas por zona y el repartidor registra la entrega en su teléfono, con foto y nombre, aunque no tenga señal.' },
-].map((p) => ({ ...p, nombre: verticales.find((v) => v.key === p.slug)!.name, color: color(p.slug), href: enlace[p.slug] }));
+].map((p) => ({ ...p, nombre: verticales.find((v) => v.key === p.slug)!.name, color: color(p.slug), href: enlace[p.slug], imagen: captura(p.slug, p.imagen)!, movil: captura(p.slug, p.movil) }));
 
 const stats = [
   { num: '+50',  label: 'Pymes activas (Panamá)' },

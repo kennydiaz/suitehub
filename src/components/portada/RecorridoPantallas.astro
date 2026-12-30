@@ -5,14 +5,15 @@
  * Las capturas son las de cada producto en /images/products/<slug>/: al rehacerlas, cambian aquí.
  */
 interface Paso { slug: string; nombre: string; color: string; oficio: string; titulo: string; texto: string; imagen: string; movil?: string; href: string; foco?: string }
-interface Props { pasos: Paso[]; ver: string; pantallaDe: string }
-const { pasos, ver, pantallaDe } = Astro.props;
-const img = (p: Paso, f: string) => `/images/products/${p.slug}/${f}`;
+interface Props { pasos: Paso[]; ver: string; pantallaDe: string; conId?: boolean }
+const { pasos, ver, pantallaDe, conId = false } = Astro.props;
+// Una captura con versión llega como ruta completa (`imagen()` de lib/presentaciones); si no, es solo el nombre.
+const img = (p: Paso, f: string) => (f.startsWith('/') || f.startsWith('http') ? f : `/images/products/${p.slug}/${f}`);
 ---
 <div class="recorrido" data-recorrido>
   <ol class="pasos">
     {pasos.map((p, i) => (
-      <li class:list={['paso', { activo: i === 0 }]} data-paso={i} style={`--c:${p.color}`}>
+      <li id={conId ? p.slug : undefined} class:list={['paso', { activo: i === 0 }]} data-paso={i} style={`--c:${p.color}`}>
         <div class="flex items-center gap-3 mb-4">
           <img src={img(p, 'badge.svg')} alt="" width="44" height="44" class="w-11 h-11" loading="lazy" />
           <div>
@@ -51,6 +52,9 @@ const img = (p: Paso, f: string) => `/images/products/${p.slug}/${f}`;
 <style>
   .pasos { list-style: none; margin: 0; padding: 0; display: grid; gap: 4.5rem; }
   .propia { margin-top: 1.75rem; border-radius: .85rem; overflow: hidden; border: 1px solid rgba(255,255,255,.12); box-shadow: 0 24px 60px -24px var(--c); }
+  .paso { scroll-margin-top: 7rem; }
+  /* Todas al mismo formato, aunque la captura sea más alta: el marco no salta de tamaño. */
+  .propia img, .vista img { aspect-ratio: 2852 / 1436; object-fit: cover; object-position: top; }
   .propia img { display: block; width: 100%; height: auto; }
   .fija { display: none; }
   @media (min-width: 1024px) {
