@@ -4,6 +4,7 @@ import '../styles/global.css';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 import { getLocaleFromUrl, useTranslations, alternateHref } from '../i18n/utils';
+import { articuloTraducido, esArticulo } from '../i18n/blog';
 import { getEdiciones, precioEdicion } from '../lib/catalog';
 
 interface Props {
@@ -42,6 +43,8 @@ const {
 const canonical = new URL(Astro.url.pathname, Astro.site).toString();
 const altPath   = alternateHref(Astro.url.pathname, isEn ? 'es' : 'en');
 const altUrl    = new URL(altPath, Astro.site).toString();
+// Un artículo sin traducir no declara alternativa: el blog del otro idioma no es su traducción.
+const conAlterna = !esArticulo(Astro.url.pathname) || articuloTraducido(Astro.url.pathname) !== null;
 const esUrl     = isEn ? altUrl : canonical;
 const enUrl     = isEn ? canonical : altUrl;
 
@@ -59,9 +62,13 @@ const altOgLoc  = isEn ? 'es_PA' : 'en_US';
     <link rel="canonical" href={canonical} />
 
     <!-- hreflang alternates -->
-    <link rel="alternate" hreflang="es"      href={esUrl} />
-    <link rel="alternate" hreflang="en"      href={enUrl} />
-    <link rel="alternate" hreflang="x-default" href={esUrl} />
+    {conAlterna && (
+      <>
+        <link rel="alternate" hreflang="es"      href={esUrl} />
+        <link rel="alternate" hreflang="en"      href={enUrl} />
+        <link rel="alternate" hreflang="x-default" href={esUrl} />
+      </>
+    )}
 
     <!-- Favicon -->
     <link rel="icon" type="image/svg+xml" href="/favicons/favicon-hex.svg" />
@@ -77,7 +84,7 @@ const altOgLoc  = isEn ? 'es_PA' : 'en_US';
     <meta property="og:image"       content={new URL(ogImage, Astro.site).toString()} />
     <meta property="og:site_name"   content="SuiteHub" />
     <meta property="og:locale"      content={ogLocale} />
-    <meta property="og:locale:alternate" content={altOgLoc} />
+    {conAlterna && <meta property="og:locale:alternate" content={altOgLoc} />}
 
     <!-- Twitter -->
     <meta name="twitter:card"        content="summary_large_image" />

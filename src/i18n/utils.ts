@@ -1,5 +1,6 @@
 import { defaultLocale, locales, routes, ui } from './ui';
 import type { Locale, UiKey } from './ui';
+import { articuloTraducido, esArticulo } from './blog';
 
 export function getLocaleFromUrl(url: URL): Locale {
   const seg = url.pathname.split('/')[1];
@@ -35,6 +36,9 @@ export function alternateHref(currentPath: string, targetLocale: Locale): string
   // Vista previa de un borrador: /vista/<slug> ↔ /en/vista/<slug>.
   const vista = currentPath.match(/^\/(?:en\/)?vista\/([a-z0-9-]+)\/?$/);
   if (vista) return targetLocale === 'en' ? `/en/vista/${vista[1]}` : `/vista/${vista[1]}`;
+
+  // Artículo del blog: su traducción o, si no tiene, el blog del otro idioma.
+  if (esArticulo(currentPath)) return articuloTraducido(currentPath) ?? routes[targetLocale].blog;
 
   const currentRoutes = routes[currentLocale];
   for (const key of Object.keys(currentRoutes) as Array<keyof typeof currentRoutes>) {
