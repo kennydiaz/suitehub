@@ -7,13 +7,13 @@
       "publicado": true,
       "acento": "#0284C7",
       "imagenes_base": "https://suitehub.net/images/products/carwash/",
-      "version_imagenes": "",
+      "version_imagenes": "2026-12-30",
       "sitio": {
         "es": "https://suitehub.net/verticales/carwash",
         "en": "https://suitehub.net/en/verticals/carwash"
       },
       "hero": {
-        "imagen": "dashboard.webp",
+        "imagen": "pistas.webp",
         "ancho": 2852,
         "alto": 1436
       },
@@ -21,15 +21,15 @@
         "titulo": "HUB Carwash",
         "eyebrow": "Car wash y autolavados",
         "titular": {
-          "antes": "El sistema para tu car wash, ",
-          "destacado": "de la recepción a la factura.",
+          "antes": "Tu car wash en orden, ",
+          "destacado": "de la placa a la factura",
           "despues": ""
         },
         "tagline": "Un solo sistema para todo tu car wash 🚗💦",
-        "intro": "Registras el vehículo por la placa, ves cómo avanza en las pistas, cobras en caja y emites la factura electrónica ante la DGI. Las comisiones se reparten solas. Funciona desde cualquier dispositivo.",
+        "intro": "Recibes el carro por la placa, lo sigues por las pistas, cobras y emites la factura electrónica ante la DGI. Las comisiones de tus lavadores se calculan solas.",
         "chips": [
           "🧾 Factura electrónica DGI",
-          "🚦 Pistas en vivo",
+          "🚦 Tablero de pistas",
           "💸 Comisiones automáticas",
           "🎁 Fidelidad incluida"
         ],
@@ -40,124 +40,161 @@
           "destacado": "un solo panel",
           "despues": ""
         },
-        "solucion_sub": "Recepción por placa, pistas en vivo, caja con arqueo, comisiones calculadas al cerrar cada orden y factura electrónica DGI desde la misma pantalla. Hecho en Panamá 🇵🇦",
-        "recorrido_titulo": "Así se ve por dentro",
+        "solucion_sub": "Recepción por placa, tablero de pistas, caja con arqueo, comisiones y factura electrónica DGI en el mismo sistema. Hecho en Panamá 🇵🇦",
+        "recorrido_titulo": "De la placa a la factura, pantalla por pantalla",
         "recorrido": [
           {
-            "imagen": "dashboard.webp",
+            "imagen": "pistas.webp",
             "tipo": "desktop",
+            "grupo": "En las pistas",
             "ancho": 2852,
             "alto": 1436,
-            "titulo": "Tu operación de hoy, de un vistazo",
-            "texto": "Ventas del día y del mes, vehículos atendidos, ticket promedio y comisiones pendientes. Gráfica de ventas por día, mezcla por tipo de vehículo, servicios más vendidos y ranking de lavadores.",
+            "titulo": "Cada carro, en su pista",
+            "texto": "Ves qué está en espera, qué se está lavando y qué ya puedes entregar. En cada tarjeta salen la placa, la pista, los lavadores y hace cuánto llegó.",
             "puntos": [
-              "Vehículos atendidos por rango de fechas",
-              "Servicios más vendidos y mezcla por tipo de vehículo",
-              "Ranking de lavadores por comisión"
+              "Arrastras la tarjeta para cambiarla de estado",
+              "Filtro por pista y por lavador",
+              "El total de cada orden, a la vista"
             ]
           },
           {
             "imagen": "nueva-orden.webp",
             "tipo": "desktop",
+            "grupo": "En las pistas",
             "ancho": 2852,
             "alto": 1436,
-            "titulo": "Recepción por placa en segundos",
-            "texto": "Escribes la placa y el sistema trae al cliente, su vehículo y su historial. Eliges el tipo de vehículo, el lavado (sencillo, con cera o hidratación), los adicionales y la pista. El total, el ITBMS y la comisión se calculan solos.",
+            "titulo": "Recibe el carro por la placa",
+            "texto": "Escribes la placa y salen el cliente y su vehículo. Eliges el lavado y los adicionales, y el total se calcula con el ITBMS incluido.",
             "puntos": [
-              "Cliente y vehículo precargados por placa",
-              "Precios por tipo de vehículo y adicionales editables",
-              "Asignación de pista y lavadores en la misma pantalla"
-            ]
-          },
-          {
-            "imagen": "pistas.webp",
-            "tipo": "desktop",
-            "ancho": 2852,
-            "alto": 1436,
-            "titulo": "Pistas en vivo",
-            "texto": "Tablero de la cola: en espera, en proceso, terminado y entregado. Filtras por pista o por lavador. Cada lavador ve solo sus vehículos desde su celular y avanza el estado con un toque.",
-            "puntos": [
-              "Filtro por pista y por lavador",
-              "Vista de lavador en el celular, sin instalar nada",
-              "Contador de vehículos del día por estado"
+              "Precio según el tipo de vehículo, de moto a camioneta grande",
+              "Si el cliente tiene un lavado gratis, el sistema te avisa ahí mismo",
+              "Asignas la pista y uno o varios lavadores"
             ]
           },
           {
             "imagen": "pistas-movil.webp",
             "tipo": "movil",
+            "grupo": "En las pistas",
             "ancho": 488,
             "alto": 718,
-            "titulo": "El lavador, desde su celular",
-            "texto": "Cada lavador entra con su usuario y ve únicamente los vehículos que tiene asignados. Toca para pasar de \"en proceso\" a \"terminado\" y la caja se entera al instante. También consulta su comisión acumulada.",
+            "titulo": "El lavador trabaja desde su celular",
+            "texto": "Entra con su usuario y ve solo los carros que tiene asignados. Con una flecha los pasa a en proceso y luego a terminado.",
             "puntos": [
-              "Solo sus órdenes, nada más",
-              "Avanza el estado con un toque",
-              "Su comisión del período, siempre visible"
+              "Solo ve sus órdenes",
+              "Se abre en el navegador, sin instalar nada",
+              "Cada tarjeta dice la pista y el tipo de vehículo"
             ]
           },
           {
-            "imagen": "caja.webp",
+            "imagen": "cobrar.webp",
             "tipo": "desktop",
+            "grupo": "En la caja",
             "ancho": 2852,
             "alto": 1436,
-            "titulo": "Caja y cierre diario",
-            "texto": "Cobros en efectivo, tarjeta o Yappy, pagos mixtos y ticket de 80 mm. Al cerrar el día, el sistema compara lo vendido con lo declarado y deja el arqueo registrado con la diferencia.",
+            "titulo": "Cobra como quiera pagar el cliente",
+            "texto": "Efectivo, tarjeta o Yappy, o una parte con cada uno. El sistema suma lo ingresado y te muestra cuándo la cuenta está completa.",
             "puntos": [
-              "Ticket térmico 80 mm con tu logo",
-              "Arqueo con efectivo declarado vs. sistema",
-              "Resumen gerencial por correo al cerrar caja"
+              "Un pago parcial queda registrado y la orden sigue pendiente",
+              "Al completar el pago, el carro terminado pasa a entregado",
+              "Ticket de 80 mm o factura en hoja carta"
             ]
           },
           {
-            "imagen": "factura.webp",
+            "imagen": "factura-carta.webp",
             "tipo": "desktop",
+            "grupo": "En la caja",
             "ancho": 2852,
             "alto": 1436,
-            "titulo": "Factura electrónica ante la DGI",
-            "texto": "Emites la factura electrónica desde la misma orden: CUFE, QR de verificación y formato carta o ticket. Consulta de RUC y DV en línea para clientes con empresa. Anulación desde el panel.",
+            "titulo": "La factura electrónica sale al cobrar",
+            "texto": "Cuando la orden queda pagada, el sistema envía la factura a la DGI. El cliente la recibe con su CUFE y un código QR para consultarla.",
             "puntos": [
-              "CUFE y QR de verificación DGI",
-              "Consulta de RUC/DV para facturar a empresas",
-              "Estado por orden: emitida, pendiente, anulada"
+              "Consulta de RUC y DV para facturar a empresas",
+              "Si un envío falla, queda pendiente para que lo intentes de nuevo",
+              "Anulación desde el panel"
+            ]
+          },
+          {
+            "imagen": "cierre.webp",
+            "tipo": "desktop",
+            "grupo": "En la caja",
+            "ancho": 2852,
+            "alto": 1436,
+            "titulo": "El cierre te dice si la caja cuadra",
+            "texto": "Ves lo vendido en el día por método de pago. Cuentas el efectivo, escribes el monto y la diferencia sale al momento.",
+            "puntos": [
+              "Ventas, órdenes cobradas y comisiones del día",
+              "Notas para explicar un faltante o un sobrante",
+              "El resumen del día puede llegarte por correo al cerrar"
             ]
           },
           {
             "imagen": "cliente.webp",
             "tipo": "desktop",
+            "grupo": "Tus clientes",
             "ancho": 2852,
             "alto": 1436,
-            "titulo": "Historial del cliente y de cada vehículo",
-            "texto": "Ficha con teléfono, datos fiscales, vehículos registrados y todas las visitas: qué se le hizo, quién lo lavó, cuánto pagó. Varios vehículos por cliente, cada uno con su placa, marca, modelo y color.",
+            "titulo": "Conoces a cada cliente y sus carros",
+            "texto": "En su ficha ves cuánto ha gastado, cada visita con su placa y si le queda algo por pagar.",
             "puntos": [
               "Varios vehículos por cliente",
-              "Historial completo de servicios y pagos",
-              "Datos fiscales guardados para facturar"
+              "Datos fiscales guardados para la próxima factura",
+              "Los sellos que lleva y sus lavados gratis"
             ]
           },
           {
             "imagen": "fidelidad.webp",
             "tipo": "desktop",
+            "grupo": "Tus clientes",
             "ancho": 2852,
             "alto": 1436,
-            "titulo": "Fidelidad que trae clientes de vuelta",
-            "texto": "Tarjeta de sellos digital: cada lavado suma y al llegar a la meta el siguiente es gratis. Tú defines la meta. Ves quién está cerca del premio y cuántos lavados gratis se han canjeado.",
+            "titulo": "Una razón para volver",
+            "texto": "Cada lavado pagado suma un sello. Al completar la tarjeta, el cliente gana un lavado gratis y lo usa cuando quiera.",
             "puntos": [
-              "Meta configurable (ej. 7 lavados, el 8.º gratis)",
-              "Clientes cerca del premio para avisarles",
-              "Canje directo desde la orden"
+              "Tú decides cuántos lavados hacen falta",
+              "Ves cuántos clientes están cerca del premio",
+              "El lavado gratis se aplica al crear la orden"
             ]
           },
           {
             "imagen": "comisiones.webp",
             "tipo": "desktop",
+            "grupo": "Tu equipo y tus números",
             "ancho": 2852,
             "alto": 1436,
-            "titulo": "Comisiones claras para cada lavador",
-            "texto": "Cada orden reparte la comisión entre los lavadores asignados, con el porcentaje que definas. El lavador ve su acumulado desde su celular y tú liquidas por período con un clic.",
+            "titulo": "Comisiones sin sacar cuentas",
+            "texto": "El sistema calcula lo que le toca a cada lavador cuando termina el carro. Escoges las fechas y ves lo pagado y lo pendiente.",
             "puntos": [
-              "Porcentaje global o reparto por orden",
-              "Vista \"Mi comisión\" para cada lavador",
-              "Liquidación y registro de pagos"
+              "Partes iguales o el porcentaje que tú pongas en cada orden",
+              "Marcas varias comisiones como pagadas de una vez",
+              "Total y número de órdenes por lavador"
+            ]
+          },
+          {
+            "imagen": "comision-movil.webp",
+            "tipo": "movil",
+            "grupo": "Tu equipo y tus números",
+            "ancho": 488,
+            "alto": 718,
+            "titulo": "El lavador sabe cuánto lleva ganado",
+            "texto": "Desde su celular ve su comisión de hoy, la del período y lo que falta por pagarle.",
+            "puntos": [
+              "Solo ve sus propias ganancias",
+              "Escoge las fechas que quiere revisar",
+              "Los mismos números que ves tú"
+            ]
+          },
+          {
+            "imagen": "graficas.webp",
+            "tipo": "desktop",
+            "grupo": "Tu equipo y tus números",
+            "ancho": 2852,
+            "alto": 1436,
+            "titulo": "Sabes qué días vendes más",
+            "texto": "Las gráficas muestran las ventas de cada día, qué tipo de vehículo te visita y qué servicios se piden más.",
+            "puntos": [
+              "Ventas de hoy, del mes y del período que escojas",
+              "Ticket promedio y vehículos atendidos",
+              "Ranking de lavadores por comisión"
             ]
           }
         ],
@@ -167,12 +204,12 @@
           {
             "icono": "fa-bolt",
             "titulo": "Recepción por placa",
-            "texto": "Busca por placa o nombre; cliente, vehículo e historial precargados."
+            "texto": "Buscas por placa o por nombre y salen el cliente, su vehículo y sus lavados gratis."
           },
           {
             "icono": "fa-warehouse",
             "titulo": "Gestión de pistas",
-            "texto": "Pistas configurables, cola en vivo por estado, filtro por pista y lavador."
+            "texto": "Pistas con el nombre que quieras, cola por estado y filtro por pista y lavador."
           },
           {
             "icono": "fa-spray-can-sparkles",
@@ -310,8 +347,8 @@
         ],
         "cta": {
           "titular": {
-            "antes": "¿Listo para ver tus pistas ",
-            "destacado": "en vivo",
+            "antes": "¿Listo para poner tus pistas ",
+            "destacado": "en orden",
             "despues": "?"
           },
           "texto": "Te hacemos una demo con tus servicios y tus pistas, sin compromiso."
@@ -319,7 +356,7 @@
         "cierre": "Cotización por proyecto según tu negocio y los módulos que necesites.",
         "seo": {
           "title": "HUB Carwash: sistema para car wash y autolavados en Panamá",
-          "description": "Recepción por placa, pistas en vivo, caja, comisiones automáticas, fidelidad y factura electrónica DGI. El sistema para car wash hecho en Panamá."
+          "description": "Recepción por placa, tablero de pistas, caja, comisiones por lavador, fidelidad y factura electrónica DGI. El sistema para car wash hecho en Panamá."
         },
         "wa_text": "Hola, quiero info de HUB Carwash 🚗",
         "wa_demo": "Hola, quiero una demo de HUB Carwash para mi car wash"
@@ -328,15 +365,15 @@
         "titulo": "HUB Carwash",
         "eyebrow": "Car washes and detailing",
         "titular": {
-          "antes": "The system for your car wash, ",
-          "destacado": "from intake to invoice.",
+          "antes": "Your car wash in order, ",
+          "destacado": "from plate to invoice",
           "despues": ""
         },
         "tagline": "One system to run your whole car wash 🚗💦",
-        "intro": "Register each vehicle by its plate, follow it through the bays, take payment at the register and issue the DGI electronic invoice. Commissions split themselves. Works on any device.",
+        "intro": "Check cars in by plate, follow them through the bays, take payment and issue the DGI electronic invoice. Your washers' commissions work themselves out.",
         "chips": [
           "🧾 DGI e-invoicing",
-          "🚦 Live bays",
+          "🚦 Bay board",
           "💸 Automatic commissions",
           "🎁 Loyalty included"
         ],
@@ -347,124 +384,161 @@
           "destacado": "a single panel",
           "despues": ""
         },
-        "solucion_sub": "Intake by plate, live bays, cash register with reconciliation, commissions calculated when each order closes and DGI e-invoicing from the same screen. Made in Panama 🇵🇦",
-        "recorrido_titulo": "A look inside",
+        "solucion_sub": "Intake by plate, bay board, register with cash count, commissions and DGI e-invoicing in the same system. Made in Panama 🇵🇦",
+        "recorrido_titulo": "From plate to invoice, screen by screen",
         "recorrido": [
           {
-            "imagen": "dashboard.webp",
+            "imagen": "pistas.webp",
             "tipo": "desktop",
+            "grupo": "In the bays",
             "ancho": 2852,
             "alto": 1436,
-            "titulo": "Today's operation at a glance",
-            "texto": "Sales for the day and the month, vehicles served, average ticket and pending commissions. Sales-per-day chart, mix by vehicle type, best-selling services and washer ranking.",
+            "titulo": "Every car in its bay",
+            "texto": "See what is waiting, what is being washed and what is ready to hand over. Each card shows the plate, the bay, the washers and how long ago the car arrived.",
             "puntos": [
-              "Vehicles served by date range",
-              "Best-selling services and mix by vehicle type",
-              "Washer ranking by commission"
+              "Drag a card to change its status",
+              "Filter by bay and by washer",
+              "The total of every order in plain sight"
             ]
           },
           {
             "imagen": "nueva-orden.webp",
             "tipo": "desktop",
+            "grupo": "In the bays",
             "ancho": 2852,
             "alto": 1436,
-            "titulo": "Intake by plate in seconds",
-            "texto": "Type the plate and the system brings up the customer, their vehicle and their history. Pick the vehicle type, the wash (basic, wax or hydration), the add-ons and the bay. Total, tax and commission are calculated for you.",
+            "titulo": "Check cars in by plate",
+            "texto": "Type the plate and the customer and vehicle come up. Pick the wash and the extras, and the total is worked out with ITBMS included.",
             "puntos": [
-              "Customer and vehicle preloaded by plate",
-              "Prices per vehicle type and editable add-ons",
-              "Bay and washer assignment on the same screen"
-            ]
-          },
-          {
-            "imagen": "pistas.webp",
-            "tipo": "desktop",
-            "ancho": 2852,
-            "alto": 1436,
-            "titulo": "Live bays",
-            "texto": "Queue board: waiting, in progress, done and delivered. Filter by bay or by washer. Each washer sees only their vehicles from their phone and advances the status with one tap.",
-            "puntos": [
-              "Filter by bay and by washer",
-              "Washer view on the phone, nothing to install",
-              "Vehicle counter for the day by status"
+              "Prices by vehicle type, from motorcycles to large trucks",
+              "If the customer has a free wash, the system tells you right there",
+              "Assign the bay and one or more washers"
             ]
           },
           {
             "imagen": "pistas-movil.webp",
             "tipo": "movil",
+            "grupo": "In the bays",
             "ancho": 488,
             "alto": 718,
-            "titulo": "The washer, from their phone",
-            "texto": "Each washer logs in with their own user and sees only the vehicles assigned to them. Tap to move from \"in progress\" to \"done\" and the cashier sees it right away. They can also check their accumulated commission.",
+            "titulo": "Washers work from their phone",
+            "texto": "They sign in and see only the cars assigned to them. An arrow moves each one to in progress and then to finished.",
             "puntos": [
-              "Only their orders, nothing else",
-              "Advance the status with one tap",
-              "Their commission for the period, always visible"
+              "They only see their own orders",
+              "Opens in the browser, nothing to install",
+              "Each card shows the bay and the vehicle type"
             ]
           },
           {
-            "imagen": "caja.webp",
+            "imagen": "cobrar.webp",
             "tipo": "desktop",
+            "grupo": "At the register",
             "ancho": 2852,
             "alto": 1436,
-            "titulo": "Cash register and daily closing",
-            "texto": "Take cash, card or Yappy, split payments and print 80 mm receipts. At closing, the system compares what was sold with the cash declared and records the count along with any difference.",
+            "titulo": "Take payment any way the customer wants",
+            "texto": "Cash, card or Yappy, or part with each. The system adds up what you enter and shows you when the bill is covered.",
             "puntos": [
-              "80 mm thermal ticket with your logo",
-              "Reconciliation: declared cash vs. system",
-              "Management summary by email at closing"
+              "Partial payments are saved and the order stays pending",
+              "Once it is paid in full, a finished car moves to delivered",
+              "80 mm receipt or letter size invoice"
             ]
           },
           {
-            "imagen": "factura.webp",
+            "imagen": "factura-carta.webp",
             "tipo": "desktop",
+            "grupo": "At the register",
             "ancho": 2852,
             "alto": 1436,
-            "titulo": "Electronic invoice with the DGI",
-            "texto": "Issue the electronic invoice from the same order: CUFE, verification QR and letter or ticket format. Online RUC/DV lookup for business customers. Voiding from the panel.",
+            "titulo": "The e-invoice goes out when you get paid",
+            "texto": "As soon as an order is paid, the system sends the invoice to the DGI. The customer gets it with its CUFE and a QR code to look it up.",
             "puntos": [
-              "CUFE and DGI verification QR",
-              "RUC/DV lookup to invoice businesses",
-              "Status per order: issued, pending, voided"
+              "RUC and DV lookup to invoice companies",
+              "If a submission fails, it stays pending so you can try again",
+              "Void invoices from the panel"
+            ]
+          },
+          {
+            "imagen": "cierre.webp",
+            "tipo": "desktop",
+            "grupo": "At the register",
+            "ancho": 2852,
+            "alto": 1436,
+            "titulo": "Closing tells you if the register balances",
+            "texto": "See the day's sales by payment method. Count the cash, type in the amount and the difference shows up right away.",
+            "puntos": [
+              "Sales, paid orders and commissions for the day",
+              "Notes to explain a shortage or an overage",
+              "The daily summary can be emailed to you at closing"
             ]
           },
           {
             "imagen": "cliente.webp",
             "tipo": "desktop",
+            "grupo": "Your customers",
             "ancho": 2852,
             "alto": 1436,
-            "titulo": "Customer and vehicle history",
-            "texto": "Profile with phone, tax data, registered vehicles and every visit: what was done, who washed it, how much they paid. Several vehicles per customer, each with its plate, make, model and color.",
+            "titulo": "Know every customer and their cars",
+            "texto": "Their profile shows how much they have spent, each visit with its plate and whether anything is still unpaid.",
             "puntos": [
               "Several vehicles per customer",
-              "Full service and payment history",
-              "Tax data saved for invoicing"
+              "Tax details saved for the next invoice",
+              "Stamps collected and free washes"
             ]
           },
           {
             "imagen": "fidelidad.webp",
             "tipo": "desktop",
+            "grupo": "Your customers",
             "ancho": 2852,
             "alto": 1436,
-            "titulo": "Loyalty that brings customers back",
-            "texto": "Digital stamp card: every wash counts and when the goal is reached the next one is free. You set the goal. See who is close to the reward and how many free washes have been redeemed.",
+            "titulo": "A reason to come back",
+            "texto": "Every paid wash earns a stamp. When the card is full, the customer gets a free wash to use whenever they like.",
             "puntos": [
-              "Configurable goal (e.g. 7 washes, the 8th free)",
-              "Customers close to the reward, to let them know",
-              "Redeem directly from the order"
+              "You decide how many washes it takes",
+              "See how many customers are close to the reward",
+              "The free wash is applied when you create the order"
             ]
           },
           {
             "imagen": "comisiones.webp",
             "tipo": "desktop",
+            "grupo": "Your team and your numbers",
             "ancho": 2852,
             "alto": 1436,
-            "titulo": "Clear commissions for every washer",
-            "texto": "Each order splits the commission among the assigned washers, at the percentage you define. The washer sees their total from their phone and you settle by period with one click.",
+            "titulo": "Commissions without the math",
+            "texto": "The system works out what each washer earns when the car is finished. Pick the dates and see what is paid and what is pending.",
             "puntos": [
-              "Global percentage or split per order",
-              "\"My commission\" view for each washer",
-              "Settlement and payment record"
+              "Equal shares or the percentage you set on each order",
+              "Mark several commissions as paid at once",
+              "Total and number of orders per washer"
+            ]
+          },
+          {
+            "imagen": "comision-movil.webp",
+            "tipo": "movil",
+            "grupo": "Your team and your numbers",
+            "ancho": 488,
+            "alto": 718,
+            "titulo": "Washers know what they have earned",
+            "texto": "On their phone they see today's commission, the total for the period and what is still owed to them.",
+            "puntos": [
+              "They only see their own earnings",
+              "They pick the dates they want to check",
+              "The same numbers you see"
+            ]
+          },
+          {
+            "imagen": "graficas.webp",
+            "tipo": "desktop",
+            "grupo": "Your team and your numbers",
+            "ancho": 2852,
+            "alto": 1436,
+            "titulo": "Know which days sell the most",
+            "texto": "Charts show the sales for each day, which types of vehicles come in and which services people ask for most.",
+            "puntos": [
+              "Sales for today, the month and the period you pick",
+              "Average ticket and vehicles served",
+              "Washers ranked by commission"
             ]
           }
         ],
@@ -474,12 +548,12 @@
           {
             "icono": "fa-bolt",
             "titulo": "Intake by plate",
-            "texto": "Search by plate or name; customer, vehicle and history preloaded."
+            "texto": "Search by plate or name and the customer, the vehicle and any free washes come up."
           },
           {
             "icono": "fa-warehouse",
             "titulo": "Bay management",
-            "texto": "Configurable bays, live queue by status, filter by bay and washer."
+            "texto": "Name your bays as you like, with a queue by status and filters by bay and washer."
           },
           {
             "icono": "fa-spray-can-sparkles",
@@ -617,8 +691,8 @@
         ],
         "cta": {
           "titular": {
-            "antes": "Ready to see your bays ",
-            "destacado": "live",
+            "antes": "Ready to get your bays ",
+            "destacado": "in order",
             "despues": "?"
           },
           "texto": "We'll do a demo with your services and your bays, no strings attached."
@@ -626,7 +700,7 @@
         "cierre": "Quoted per project based on your business and the modules you need.",
         "seo": {
           "title": "HUB Carwash: car wash management system in Panama",
-          "description": "Intake by plate, live bays, cash register, automatic commissions, loyalty and DGI e-invoicing. The car wash system made in Panama."
+          "description": "Intake by plate, bay board, cash register, washer commissions, loyalty and DGI e-invoicing. The car wash system made in Panama."
         },
         "wa_text": "Hi, I'd like info about HUB Carwash 🚗",
         "wa_demo": "Hi, I'd like a demo of HUB Carwash for my car wash"
