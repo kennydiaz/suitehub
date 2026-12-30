@@ -6613,26 +6613,26 @@
         "en": "https://suitehub.net/en/verticals/restaurant"
       },
       "hero": {
-        "imagen": "web-1280.webp",
-        "ancho": 1280,
-        "alto": 875,
-        "portada": false
+        "imagen": "mesas.webp",
+        "ancho": 2852,
+        "alto": 1436
       },
       "es": {
         "titulo": "HUB Restaurant",
         "eyebrow": "Restaurantes y bares con salón",
         "titular": {
-          "antes": "HUB ",
-          "destacado": "Restaurant",
+          "antes": "Salón, cocina y caja, ",
+          "destacado": "al mismo ritmo",
           "despues": ""
         },
         "tagline": "Para restaurantes, cafeterías y bares con salón: mesas, cocina y caja conectadas.",
-        "intro": "Dibuja el mapa de tu salón, toma pedidos, controla tus mesas y cobra. Está pensado para restaurantes, cafeterías, bares y food trucks.",
+        "intro": "Dibuja el mapa de tu salón, toma pedidos, sigue cada plato en cocina y cobra. El cliente también puede pedir solo, desde su celular o en un kiosko.",
         "chips": [
           "🪑 Mesas en vivo",
-          "👨‍🍳 Comanda a cocina",
-          "💵 Cobro en segundos",
-          "🗺️ Mapa de tu salón"
+          "👨‍🍳 Pantalla de cocina",
+          "📱 Menú en línea",
+          "🖥️ Kiosko de autoservicio",
+          "📦 Inventario por receta"
         ],
         "url_label": "suitehub.net/restaurant",
         "problema": "😩 ¿Comandas en papel, saloneros gritando a cocina y una caja que nunca cuadra?",
@@ -6642,52 +6642,147 @@
           "despues": ""
         },
         "solucion_sub": "Mesas, comandas, cobro e inventario en la misma app. No hay comisiones por venta. Hecho en Panamá 🇵🇦",
-        "recorrido_titulo": "Así se ve por dentro",
+        "recorrido_titulo": "Un servicio completo, pantalla por pantalla",
         "recorrido": [
           {
-            "imagen": "shot-pedido.webp",
+            "imagen": "mesas.webp",
             "tipo": "desktop",
-            "ancho": 1440,
-            "alto": 900,
-            "titulo": "Toma el pedido en un toque",
-            "texto": "Los productos aparecen en botones grandes, ordenados por categoría, con modificadores (tamaños, extras con precio, quitar ingredientes) y notas. De la orden al cobro en segundos.",
-            "puntos": []
+            "grupo": "Salón, cocina y cobro",
+            "ancho": 2852,
+            "alto": 1436,
+            "titulo": "Tu salón completo, en una pantalla",
+            "texto": "El plano es igual a tu local. En cada mesa ves cuánto lleva consumido, hace cuánto se sentaron, cuántos son y quién los atiende.",
+            "puntos": [
+              "Libre, ocupada, reservada o esperando la cuenta, cada una con su color",
+              "Una campana avisa cuando cocina tiene un plato listo para esa mesa",
+              "Reservas con nombre, hora y teléfono sobre la misma mesa"
+            ]
           },
           {
-            "imagen": "shot-mesas.webp",
+            "imagen": "orden.webp",
             "tipo": "desktop",
-            "ancho": 1440,
-            "alto": 900,
-            "titulo": "Controla tu salón en vivo",
-            "texto": "Un plano igual a la distribución de tu salón, donde ves de un vistazo qué mesas están libres, ocupadas o esperando la cuenta. Cada mesa lleva su orden por rondas, y puedes unir o dividir mesas.",
-            "puntos": []
+            "grupo": "Salón, cocina y cobro",
+            "ancho": 2852,
+            "alto": 1436,
+            "titulo": "La cuenta de la mesa, ronda por ronda",
+            "texto": "El salonero agrega lo que van pidiendo y lo manda a cocina. En la misma orden ve qué está listo y qué se sigue preparando.",
+            "puntos": [
+              "Mover un plato a otra mesa o unir dos mesas",
+              "Notas para cocina en cada plato",
+              "Descuentos y cortesías solo para quien tenga permiso"
+            ]
           },
           {
-            "imagen": "shot-cobro.webp",
+            "imagen": "modificadores.webp",
             "tipo": "desktop",
-            "ancho": 1440,
-            "alto": 900,
-            "titulo": "Cobra como tu cliente quiera",
-            "texto": "Efectivo, tarjeta, Yappy o pago mixto, con propina y vuelto calculados al instante. También puedes dividir la cuenta por persona o por producto.",
-            "puntos": []
+            "grupo": "Salón, cocina y cobro",
+            "ancho": 2852,
+            "alto": 1436,
+            "titulo": "Cada plato, como lo pidió el cliente",
+            "texto": "El sistema pregunta el término, el acompañante y los extras. Si falta algo obligatorio, el plato no entra a la orden.",
+            "puntos": [
+              "Tú defines las opciones de cada plato y cuáles son obligatorias",
+              "Los extras suman su precio al momento",
+              "La cocina recibe el detalle completo"
+            ]
           },
           {
-            "imagen": "shot-cocina.webp",
+            "imagen": "cocina.webp",
             "tipo": "desktop",
-            "ancho": 1440,
-            "alto": 900,
-            "titulo": "Las comandas llegan solas a cocina",
-            "texto": "Pantalla de cocina (KDS) con cada orden y su tiempo en vivo: nuevo, preparando y listo en un toque. Si prefieres papel, cada ítem sale por la impresora de su estación, de red o USB.",
-            "puntos": []
+            "grupo": "Salón, cocina y cobro",
+            "ancho": 2852,
+            "alto": 1436,
+            "titulo": "La cocina sabe qué sigue",
+            "texto": "Cada comanda llega a la pantalla de cocina con sus notas y sus minutos de espera. Con un toque pasa de nuevo a preparando y de preparando a listo.",
+            "puntos": [
+              "Filtro por estación: cocina, parrilla, bar o las que tengas",
+              "Las alergias y los cambios se ven debajo del plato",
+              "Si prefieres papel, sale en la impresora de cada estación"
+            ]
           },
           {
-            "imagen": "shot-reportes.webp",
+            "imagen": "cobrar.webp",
             "tipo": "desktop",
-            "ancho": 1440,
-            "alto": 900,
-            "titulo": "Mira cómo va tu negocio",
-            "texto": "Ventas por método de pago, propinas y el efectivo que debería haber en el turno, en vivo y con cada movimiento de caja registrado. Al cierre haces el arqueo y sacas el reporte Z impreso o en Excel.",
-            "puntos": []
+            "grupo": "Salón, cocina y cobro",
+            "ancho": 2852,
+            "alto": 1436,
+            "titulo": "Cobra con propina y vuelto calculados",
+            "texto": "Eliges la propina y el método de pago, escribes cuánto te dieron y el sistema te dice cuánto devolver.",
+            "puntos": [
+              "Efectivo, tarjeta, Yappy, transferencia o crédito",
+              "La cuenta de una mesa se divide en partes o por plato, con varios métodos de pago",
+              "Los datos de factura del cliente quedan guardados para la próxima"
+            ]
+          },
+          {
+            "imagen": "menu-movil.webp",
+            "tipo": "movil",
+            "grupo": "El cliente pide solo",
+            "ancho": 488,
+            "alto": 718,
+            "titulo": "Tu menú en el celular del cliente",
+            "texto": "Compartes un enlace, o lo pones en un QR, y el cliente arma su pedido desde el celular. No descarga nada ni crea una cuenta.",
+            "puntos": [
+              "El pedido te llega a la caja, y no va a cocina hasta que lo aceptes",
+              "Para comer en el local o para llevar",
+              "Los precios y las opciones son los mismos de tu menú"
+            ]
+          },
+          {
+            "imagen": "kiosko.webp",
+            "tipo": "desktop",
+            "grupo": "El cliente pide solo",
+            "ancho": 2852,
+            "alto": 1436,
+            "titulo": "Un kiosko para que pidan solos",
+            "texto": "Pones una pantalla en la entrada. El cliente arma su pedido, escribe su nombre y pasa a pagar a la caja.",
+            "puntos": [
+              "El pedido confirmado entra directo a cocina",
+              "Combos con bebida y postre a elegir",
+              "Cuando termina un cliente, la pantalla queda lista para el siguiente"
+            ]
+          },
+          {
+            "imagen": "inventario.webp",
+            "tipo": "desktop",
+            "grupo": "Control del negocio",
+            "ancho": 2852,
+            "alto": 1436,
+            "titulo": "Cada plato vendido baja del inventario",
+            "texto": "Escribes la receta una vez y cada venta descuenta sus ingredientes. Lo que llega al mínimo se marca en rojo.",
+            "puntos": [
+              "Insumos por kilo, libra, litro, onza o unidad",
+              "Los extras también pueden descontar su insumo",
+              "El inicio te avisa cuántos insumos están por acabarse"
+            ]
+          },
+          {
+            "imagen": "cierre.webp",
+            "tipo": "desktop",
+            "grupo": "Control del negocio",
+            "ancho": 2852,
+            "alto": 1436,
+            "titulo": "El cierre te dice si la caja cuadra",
+            "texto": "El sistema calcula cuánto efectivo debería haber. Cuentas, escribes el monto y ves la diferencia antes de cerrar el turno.",
+            "puntos": [
+              "Cuenta el fondo inicial, las ventas en efectivo, los gastos y los retiros",
+              "La diferencia queda guardada con el turno",
+              "El resumen del cierre puede llegarte por correo"
+            ]
+          },
+          {
+            "imagen": "reportes.webp",
+            "tipo": "desktop",
+            "grupo": "Control del negocio",
+            "ancho": 2852,
+            "alto": 1436,
+            "titulo": "Sabes qué se vende y quién lo vende",
+            "texto": "Escoges las fechas y ves ventas, ticket promedio, propinas y descuentos, con la gráfica de cada día.",
+            "puntos": [
+              "Los platos que más venden y las ventas por categoría",
+              "Ventas por persona y por método de pago",
+              "Todo se baja a Excel para tu contador"
+            ]
           }
         ],
         "funciones_eyebrow": "Todo lo que incluye",
@@ -6711,7 +6806,7 @@
           {
             "icono": "fa-fire-burner",
             "titulo": "Comanda a cocina",
-            "texto": "La comanda sale sola en la impresora de cada estación (de red o USB), según la categoría del producto."
+            "texto": "En pantalla o en la impresora de cada estación, de red o USB, según la categoría del producto."
           },
           {
             "icono": "fa-cash-register",
@@ -6721,12 +6816,12 @@
           {
             "icono": "fa-box-open",
             "titulo": "Inventario por receta",
-            "texto": "Cada plato vendido descuenta sus ingredientes del stock, así sabes tu costo real y cuándo te toca reponer."
+            "texto": "Cada plato vendido descuenta sus ingredientes del stock, así sabes cuándo te toca reponer."
           },
           {
             "icono": "fa-receipt",
             "titulo": "Facturación electrónica DGI",
-            "texto": "Ticket con CUFE y QR de la DGI, conectado a tu PAC. Listo para Panamá."
+            "texto": "Ticket con CUFE y código QR para consultar la factura en la DGI."
           },
           {
             "icono": "fa-map",
@@ -6762,8 +6857,8 @@
         },
         "cierre": "Cotización por proyecto según tu negocio y los módulos que necesites.",
         "seo": {
-          "title": "HUB Restaurant: sistema de gestión para restaurantes y bares",
-          "description": "Mapa del salón, comanda a cocina, caja con arqueo, inventario por receta y factura electrónica DGI. Para restaurantes de Panamá."
+          "title": "HUB Restaurant: sistema para restaurantes y bares",
+          "description": "Mapa del salón, pantalla de cocina, menú en línea, kiosko, cierre de caja, inventario por receta y factura electrónica DGI. Para restaurantes de Panamá."
         },
         "wa_text": "Hola, quiero info de HUB Restaurant 🍽️",
         "wa_demo": "Hola, quiero una demo de HUB Restaurant para mi restaurante"
@@ -6772,17 +6867,18 @@
         "titulo": "HUB Restaurant",
         "eyebrow": "Full-service restaurants and bars",
         "titular": {
-          "antes": "HUB ",
-          "destacado": "Restaurant",
+          "antes": "Floor, kitchen and register, ",
+          "destacado": "in step",
           "despues": ""
         },
         "tagline": "For restaurants, cafés and bars with a dining room: tables, kitchen and checkout connected.",
-        "intro": "Draw your floor plan, take orders, manage your tables and get paid. Built for restaurants, cafés, bars and food trucks.",
+        "intro": "Draw your floor plan, take orders, follow every dish in the kitchen and get paid. Guests can also order on their own, from their phone or at a kiosk.",
         "chips": [
           "🪑 Live tables",
-          "👨‍🍳 Orders straight to the kitchen",
-          "💵 Checkout in seconds",
-          "🗺️ Your floor plan"
+          "👨‍🍳 Kitchen display",
+          "📱 Online menu",
+          "🖥️ Self service kiosk",
+          "📦 Recipe inventory"
         ],
         "url_label": "suitehub.net/restaurant",
         "problema": "😩 Orders on paper, servers shouting at the kitchen, and a register that never balances?",
@@ -6792,52 +6888,147 @@
           "despues": ""
         },
         "solucion_sub": "Tables, kitchen tickets, payments and inventory in one app. There are no per-sale fees. Built in Panama 🇵🇦",
-        "recorrido_titulo": "A look inside",
+        "recorrido_titulo": "A full service, screen by screen",
         "recorrido": [
           {
-            "imagen": "shot-pedido.webp",
+            "imagen": "mesas.webp",
             "tipo": "desktop",
-            "ancho": 1440,
-            "alto": 900,
-            "titulo": "Take the order in one tap",
-            "texto": "Big product buttons sorted by category, with modifiers (sizes, paid extras, ingredients left out) and notes. From order to payment in seconds.",
-            "puntos": []
+            "grupo": "Floor, kitchen and checkout",
+            "ancho": 2852,
+            "alto": 1436,
+            "titulo": "Your whole dining room on one screen",
+            "texto": "The floor plan matches your place. On each table you see the running total, how long they have been seated, how many guests there are and who is serving them.",
+            "puntos": [
+              "Open, seated, reserved or waiting on the check, each with its own color",
+              "A bell shows up when the kitchen has a dish ready for that table",
+              "Reservations with name, time and phone, right on the table"
+            ]
           },
           {
-            "imagen": "shot-mesas.webp",
+            "imagen": "orden.webp",
             "tipo": "desktop",
-            "ancho": 1440,
-            "alto": 900,
-            "titulo": "Watch your floor live",
-            "texto": "A floor plan that matches your dining room, so you can see at a glance which tables are open, seated or waiting on the check. Each table keeps its order in rounds, and you can merge or split tables.",
-            "puntos": []
+            "grupo": "Floor, kitchen and checkout",
+            "ancho": 2852,
+            "alto": 1436,
+            "titulo": "The table's check, round by round",
+            "texto": "The server adds whatever the table asks for and sends it to the kitchen. The same order shows what is ready and what is still cooking.",
+            "puntos": [
+              "Move a dish to another table or merge two tables",
+              "Kitchen notes on every dish",
+              "Discounts and comps only for staff with permission"
+            ]
           },
           {
-            "imagen": "shot-cobro.webp",
+            "imagen": "modificadores.webp",
             "tipo": "desktop",
-            "ancho": 1440,
-            "alto": 900,
-            "titulo": "Let guests pay however they want",
-            "texto": "Cash, card, Yappy or split payment, with tip and change calculated instantly. You can also split the bill by person or by item.",
-            "puntos": []
+            "grupo": "Floor, kitchen and checkout",
+            "ancho": 2852,
+            "alto": 1436,
+            "titulo": "Every dish the way the guest ordered it",
+            "texto": "The system asks for doneness, side and extras. If something required is missing, the dish does not go into the order.",
+            "puntos": [
+              "You set the options for each dish and which ones are required",
+              "Extras add their price right away",
+              "The kitchen gets every detail"
+            ]
           },
           {
-            "imagen": "shot-cocina.webp",
+            "imagen": "cocina.webp",
             "tipo": "desktop",
-            "ancho": 1440,
-            "alto": 900,
-            "titulo": "Tickets reach the kitchen on their own",
-            "texto": "A kitchen display (KDS) shows every order with a live timer, and cooks move it from new to cooking to ready with one tap. If you prefer paper, each item prints at its station's network or USB printer.",
-            "puntos": []
+            "grupo": "Floor, kitchen and checkout",
+            "ancho": 2852,
+            "alto": 1436,
+            "titulo": "The kitchen knows what comes next",
+            "texto": "Every ticket reaches the kitchen display with its notes and its waiting time. One tap takes it from new to cooking, and from cooking to ready.",
+            "puntos": [
+              "Filter by station: kitchen, grill, bar or whichever ones you have",
+              "Allergies and changes show right under the dish",
+              "If you prefer paper, it prints at each station's printer"
+            ]
           },
           {
-            "imagen": "shot-reportes.webp",
+            "imagen": "cobrar.webp",
             "tipo": "desktop",
-            "ancho": 1440,
-            "alto": 900,
-            "titulo": "See how your business is doing",
-            "texto": "Sales by payment method, tips and the cash you should have for the shift, live, with every cash movement logged. At closing, count the drawer and print the Z report or export it to Excel.",
-            "puntos": []
+            "grupo": "Floor, kitchen and checkout",
+            "ancho": 2852,
+            "alto": 1436,
+            "titulo": "Take payment with tip and change worked out",
+            "texto": "Pick the tip and the payment method, type in what you were given, and the system tells you how much change to hand back.",
+            "puntos": [
+              "Cash, card, Yappy, bank transfer or credit",
+              "Split a table's check into equal parts or by dish, with several payment methods",
+              "The customer's invoice details are saved for next time"
+            ]
+          },
+          {
+            "imagen": "menu-movil.webp",
+            "tipo": "movil",
+            "grupo": "Guests order on their own",
+            "ancho": 488,
+            "alto": 718,
+            "titulo": "Your menu on your customer's phone",
+            "texto": "Share a link, or put it in a QR code, and customers build their order from their phone. Nothing to download and no account to create.",
+            "puntos": [
+              "The order reaches your register and does not go to the kitchen until you accept it",
+              "Dine in or takeout",
+              "Same prices and options as your menu"
+            ]
+          },
+          {
+            "imagen": "kiosko.webp",
+            "tipo": "desktop",
+            "grupo": "Guests order on their own",
+            "ancho": 2852,
+            "alto": 1436,
+            "titulo": "A kiosk so guests can order on their own",
+            "texto": "Set up a screen at the entrance. The guest builds the order, types in a name and pays at the register.",
+            "puntos": [
+              "Once confirmed, the order goes straight to the kitchen",
+              "Combos with a choice of drink and dessert",
+              "When one guest finishes, the screen is ready for the next"
+            ]
+          },
+          {
+            "imagen": "inventario.webp",
+            "tipo": "desktop",
+            "grupo": "Running the business",
+            "ancho": 2852,
+            "alto": 1436,
+            "titulo": "Every dish you sell comes out of inventory",
+            "texto": "Enter the recipe once and every sale takes out its ingredients. Anything that reaches its minimum turns red.",
+            "puntos": [
+              "Supplies by kilo, pound, liter, ounce or unit",
+              "Extras can take out their own ingredient too",
+              "The home screen tells you how many supplies are running low"
+            ]
+          },
+          {
+            "imagen": "cierre.webp",
+            "tipo": "desktop",
+            "grupo": "Running the business",
+            "ancho": 2852,
+            "alto": 1436,
+            "titulo": "Closing tells you if the register balances",
+            "texto": "The system works out how much cash there should be. Count it, type in the amount and see the difference before you close the shift.",
+            "puntos": [
+              "It includes the starting float, cash sales, expenses and withdrawals",
+              "The difference is saved with the shift",
+              "The closing summary can be sent to your email"
+            ]
+          },
+          {
+            "imagen": "reportes.webp",
+            "tipo": "desktop",
+            "grupo": "Running the business",
+            "ancho": 2852,
+            "alto": 1436,
+            "titulo": "Know what sells and who sells it",
+            "texto": "Pick the dates and see sales, average ticket, tips and discounts, with a chart for each day.",
+            "puntos": [
+              "Best selling dishes and sales by category",
+              "Sales by staff member and by payment method",
+              "Download it all to Excel for your accountant"
+            ]
           }
         ],
         "funciones": [
@@ -6859,7 +7050,7 @@
           {
             "icono": "fa-fire-burner",
             "titulo": "Tickets to kitchen",
-            "texto": "Tickets print automatically at each station's network or USB printer, based on the product category."
+            "texto": "On screen or at each station's network or USB printer, based on the product category."
           },
           {
             "icono": "fa-cash-register",
@@ -6868,13 +7059,13 @@
           },
           {
             "icono": "fa-box-open",
-            "titulo": "Recipe-based inventory",
-            "texto": "Every dish you sell takes its ingredients out of stock, so you know your real cost and when to restock."
+            "titulo": "Recipe inventory",
+            "texto": "Every dish you sell takes its ingredients out of stock, so you know when to restock."
           },
           {
             "icono": "fa-receipt",
             "titulo": "DGI electronic invoicing",
-            "texto": "Receipt with CUFE and DGI QR, connected to your PAC. Ready for Panama."
+            "texto": "Receipt with CUFE and a QR code to look up the invoice with the DGI."
           },
           {
             "icono": "fa-map",
@@ -6912,8 +7103,8 @@
         },
         "cierre": "Quoted per project based on your business and the modules you need.",
         "seo": {
-          "title": "HUB Restaurant: management system for restaurants and bars",
-          "description": "Floor plan, kitchen tickets, cash reconciliation, recipe inventory and DGI e-invoicing. For restaurants in Panama."
+          "title": "HUB Restaurant: system for restaurants and bars",
+          "description": "Floor plan, kitchen display, online menu, kiosk, cash close, recipe inventory and DGI electronic invoicing. For restaurants in Panama."
         },
         "wa_text": "Hi, I'd like info about HUB Restaurant 🍽️",
         "wa_demo": "Hi, I'd like a demo of HUB Restaurant for my restaurant"
