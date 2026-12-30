@@ -3808,214 +3808,516 @@
     "lite": {
       "slug": "lite",
       "nombre": "Hub Lite",
-      "publicado": false,
+      "publicado": true,
       "acento": "#64748B",
       "imagenes_base": "https://suitehub.net/images/products/lite/",
-      "version_imagenes": "",
+      "version_imagenes": "2026-12-30",
       "sitio": {
         "es": "https://suitehub.net/verticales/lite",
         "en": "https://suitehub.net/en/verticals/lite"
       },
       "hero": {
-        "imagen": "dashboard.svg",
-        "ancho": 1000,
-        "alto": 620
+        "imagen": "dashboard.webp",
+        "ancho": 2852,
+        "alto": 1436
       },
       "es": {
         "titulo": "HUB Lite",
-        "tagline": "Cotiza y factura desde el celular 📱🧾",
-        "intro": "Clientes, inventario, servicios, cotizaciones y factura electrónica con CUFE y QR en una app liviana que usas desde el celular o la PC. Hecho para Panamá 🇵🇦",
+        "eyebrow": "La edición para empezar",
+        "titular": {
+          "antes": "Cotiza, factura y cobra ",
+          "destacado": "desde el celular",
+          "despues": ", sin complicarte"
+        },
+        "tagline": "La edición de SuiteHub para negocios que están empezando",
+        "intro": "Clientes, cotizaciones, factura electrónica, punto de venta e inventario en una app liviana. Lo necesario para poner orden, sin pantallas que no vas a usar.",
         "chips": [
           "🧾 Factura electrónica",
-          "📄 Cotizaciones",
-          "🧑‍🤝‍🧑 Clientes",
-          "📦 Inventario"
+          "📄 Cotizaciones por WhatsApp",
+          "🛒 Punto de venta",
+          "📦 Inventario y compras"
         ],
-        "problema": "😩 ¿Cotizas en Word, facturas a mano y pierdes el control de quién te debe?",
-        "solucion": "😎 Cotiza, emite factura electrónica y controla tu negocio desde el celular",
-        "solucion_sub": "Llevas tus clientes, el inventario y los servicios, armas cotizaciones y emites factura electrónica con CUFE y QR. Todo desde una app liviana que abre en el celular o en la PC. Hecho para Panamá 🇵🇦",
+        "problema": "😩 ¿Cotizas en Word, facturas aparte y no sabes quién te debe?",
+        "solucion": "😎 HUB Lite: cotizas, facturas y cobras en un solo lugar",
+        "solucion_sub": "La cotización pasa a factura electrónica sin volver a escribirla, los pagos quedan anotados y el mostrador baja el inventario. Todo desde el celular o la PC.",
+        "recorrido_titulo": "De la cotización al cobro, pantalla por pantalla",
         "recorrido": [
           {
-            "imagen": "dashboard.svg",
+            "grupo": "Tu día",
+            "imagen": "dashboard.webp",
             "tipo": "desktop",
-            "ancho": 1000,
-            "alto": 620,
-            "titulo": "📊 Tu negocio de un vistazo: clientes, cobros, folios e inventario",
-            "texto": "",
-            "puntos": []
+            "ancho": 2852,
+            "alto": 1436,
+            "titulo": "Abres y sabes cómo va el negocio",
+            "texto": "Lo que te deben, las cotizaciones abiertas, los productos por agotarse y las ventas de los últimos días, en una sola pantalla.",
+            "puntos": [
+              "Ventas de 7, 30 o 90 días",
+              "Cuánto está por cobrar",
+              "Qué productos llegaron a su mínimo"
+            ]
           },
           {
-            "imagen": "factura.svg",
+            "grupo": "Vende",
+            "imagen": "cotizacion.webp",
             "tipo": "desktop",
-            "ancho": 680,
-            "alto": 720,
-            "titulo": "🧾 Factura electrónica con CUFE y QR, lista para imprimir o PDF",
-            "texto": "",
-            "puntos": []
+            "ancho": 2852,
+            "alto": 1436,
+            "titulo": "Armas la cotización y el total sale solo",
+            "texto": "Escoges al cliente, agregas productos y servicios, y el sistema calcula descuentos e impuesto. Si es un trabajo que se repite, la duplicas.",
+            "puntos": [
+              "Descuento por línea o para toda la cotización",
+              "Líneas libres para lo que no está en tu catálogo",
+              "Sabes si está enviada, aceptada o vencida"
+            ]
           },
           {
-            "imagen": "movil.svg",
+            "grupo": "Vende",
+            "imagen": "cotizacion-cliente.webp",
+            "tipo": "desktop",
+            "ancho": 2852,
+            "alto": 1436,
+            "titulo": "Tu cliente recibe un documento presentable",
+            "texto": "La cotización sale con tus datos, tu logo, la fecha de validez y tus condiciones. La mandas por WhatsApp con un enlace o la imprimes.",
+            "puntos": [
+              "Tu cliente la abre sin crear una cuenta",
+              "El enlace es de solo lectura",
+              "También la puede guardar en PDF"
+            ]
+          },
+          {
+            "grupo": "Vende",
+            "imagen": "convertir.webp",
+            "tipo": "desktop",
+            "ancho": 2852,
+            "alto": 1436,
+            "titulo": "Te la aprueban y la pasas a factura",
+            "texto": "El cliente, las líneas y los descuentos ya vienen puestos. Revisas, guardas y listo, sin volver a escribir nada.",
+            "puntos": [
+              "Cada cotización se factura una sola vez",
+              "Queda enlazada con su factura",
+              "Si anulas la factura, la puedes convertir de nuevo"
+            ]
+          },
+          {
+            "grupo": "Vende",
+            "imagen": "factura.webp",
+            "tipo": "desktop",
+            "ancho": 2852,
+            "alto": 1436,
+            "titulo": "Factura electrónica con CUFE y QR",
+            "texto": "La emites desde la misma pantalla y ahí mismo registras los pagos. Si te abonan una parte, ves el saldo que falta.",
+            "puntos": [
+              "Abonos hasta completar el total",
+              "Se imprime en carta o en ticket de 80 mm",
+              "Queda anotado con qué método te pagaron"
+            ]
+          },
+          {
+            "grupo": "Vende",
+            "imagen": "facturas.webp",
+            "tipo": "desktop",
+            "ancho": 2852,
+            "alto": 1436,
+            "titulo": "Sabes qué está pagado y qué falta",
+            "texto": "La lista de facturas muestra el total, lo pagado y el saldo de cada una. Y desde ahí mismo la mandas por WhatsApp.",
+            "puntos": [
+              "Buscas por número, cliente o fecha",
+              "Filtras las que están por cobrar",
+              "El mensaje de WhatsApp ya va escrito"
+            ]
+          },
+          {
+            "grupo": "Mostrador",
+            "imagen": "pos.webp",
+            "tipo": "desktop",
+            "ancho": 2852,
+            "alto": 1436,
+            "titulo": "Vendes en el mostrador en segundos",
+            "texto": "Tocas la categoría, tocas el producto y cobras. Si pagan en efectivo, te dice cuánto es el vuelto.",
+            "puntos": [
+              "Buscas por nombre o por código",
+              "Productos y servicios en el mismo ticket",
+              "La venta baja el inventario sola"
+            ]
+          },
+          {
+            "grupo": "Existencias",
+            "imagen": "inventario.webp",
+            "tipo": "desktop",
+            "ancho": 2852,
+            "alto": 1436,
+            "titulo": "Tu inventario avisa antes de que se acabe",
+            "texto": "Cada producto tiene su existencia, su costo, su precio y un mínimo. Cuando llega a ese mínimo, aparece marcado.",
+            "puntos": [
+              "Guardas en qué estante está cada cosa",
+              "Cada entrada y salida queda registrada",
+              "Ajustes con su motivo"
+            ]
+          },
+          {
+            "grupo": "Existencias",
+            "imagen": "compras.webp",
+            "tipo": "desktop",
+            "ancho": 2852,
+            "alto": 1436,
+            "titulo": "Lo que compras entra al inventario",
+            "texto": "Registras la compra a tu proveedor y, al recibirla, suben las existencias y se actualiza el costo de cada producto.",
+            "puntos": [
+              "Puedes dejarla en borrador hasta que llegue",
+              "Lista de proveedores",
+              "Con el número de documento del proveedor"
+            ]
+          },
+          {
+            "grupo": "Control",
+            "imagen": "utilidad.webp",
+            "tipo": "desktop",
+            "ancho": 2852,
+            "alto": 1436,
+            "titulo": "Cuánto te deja cada factura",
+            "texto": "El reporte compara lo que vendiste con lo que te costó y te da la utilidad y el margen de cada factura.",
+            "puntos": [
+              "Te dice qué producto te deja más",
+              "Te avisa qué ventas no tienen costo registrado",
+              "Lo exportas a Excel en CSV"
+            ]
+          },
+          {
+            "grupo": "Control",
+            "imagen": "rentabilidad.webp",
+            "tipo": "desktop",
+            "ancho": 2852,
+            "alto": 1436,
+            "titulo": "Qué reponer y qué está parado",
+            "texto": "Ves el margen de cada producto, a qué ritmo se vende y para cuántos días te alcanza.",
+            "puntos": [
+              "Lista de lo que hay que reponer pronto",
+              "El dinero detenido en productos que no salen",
+              "Mides los últimos 30, 90 o 180 días"
+            ]
+          },
+          {
+            "grupo": "En el celular",
+            "imagen": "movil-panel.webp",
             "tipo": "movil",
-            "ancho": 420,
-            "alto": 760,
-            "titulo": "📱 Cotiza y factura desde el celular con un editor pensado para móvil",
-            "texto": "",
-            "puntos": []
+            "ancho": 488,
+            "alto": 718,
+            "titulo": "Todo esto cabe en tu teléfono",
+            "texto": "Cotizas, facturas y cobras desde el celular, donde el cliente. Las pantallas se acomodan y lo instalas como una app.",
+            "puntos": [
+              "Los mismos datos en el celular y en la PC",
+              "Ícono propio en tu pantalla de inicio",
+              "No ocupas una tienda de aplicaciones"
+            ]
           }
         ],
+        "funciones_eyebrow": "Lo que trae",
+        "funciones_titulo": "Lo que tienes desde el primer día",
         "funciones": [
           {
             "icono": "🧾",
             "titulo": "Factura electrónica",
-            "texto": "Emítela con CUFE y QR y luego imprímela o guárdala en PDF."
+            "texto": "Con CUFE y QR, en carta o en ticket, y con sus abonos."
           },
           {
             "icono": "📄",
             "titulo": "Cotizaciones",
-            "texto": "Los totales se calculan mientras las armas y pasan a factura con un clic."
+            "texto": "Con tu logo, por WhatsApp o impresas, y pasan a factura."
           },
           {
-            "icono": "🧑‍🤝‍🧑",
+            "icono": "👥",
             "titulo": "Clientes",
-            "texto": "Guarda el RUC, el tipo de receptor según la DGI y los datos fiscales de cada cliente."
+            "texto": "Con sus datos fiscales, listos para facturar."
+          },
+          {
+            "icono": "🛒",
+            "titulo": "Punto de venta",
+            "texto": "Para vender en el mostrador y calcular el vuelto."
           },
           {
             "icono": "📦",
             "titulo": "Inventario",
-            "texto": "Control de stock por producto, alerta cuando llega al mínimo y registro de cada movimiento."
+            "texto": "Mínimos, movimientos y las compras a tus proveedores."
           },
           {
             "icono": "🛠️",
             "titulo": "Servicios",
-            "texto": "Tus servicios facturables, cada uno con su unidad e ITBMS."
+            "texto": "Tu catálogo de trabajos, cada uno con su precio e ITBMS."
           },
           {
             "icono": "📊",
             "titulo": "Reportes",
-            "texto": "Reportes listos que puedes exportar a Excel (CSV)."
+            "texto": "Ventas, impuesto, utilidad y existencias, para exportar."
           },
           {
-            "icono": "📱",
-            "titulo": "Desde el celular",
-            "texto": "Pensado para el móvil: cotiza y factura donde estés. Se instala como app (PWA)."
-          },
-          {
-            "icono": "🔒",
-            "titulo": "Roles y auditoría",
-            "texto": "Cada usuario tiene sus permisos y la bitácora registra cada acción del equipo."
+            "icono": "📥",
+            "titulo": "Importador",
+            "texto": "Traes tus clientes, productos y servicios desde un archivo CSV."
           }
         ],
+        "funciones_nota": "+ Usuarios con roles, usuarios de solo lectura y manual dentro del sistema.",
         "beneficios": [
-          "Incluye factura electrónica DGI (CUFE y QR)",
-          "Funciona en celular y PC · app instalable (PWA)",
-          "Actualizaciones y soporte local incluidos",
-          "Usuarios con roles y bitácora de auditoría",
-          "Sin contratos eternos · cancela cuando quieras"
+          "Incluye factura electrónica DGI",
+          "Funciona en el celular y en la PC",
+          "Se instala como app, sin tienda de aplicaciones",
+          "Soporte y actualizaciones incluidos"
         ],
         "cierre": "Cotización por proyecto según tu negocio y los módulos que necesites.",
         "seo": {
-          "title": "HUB Lite: cotiza y factura desde el celular 📱🧾",
-          "description": "Clientes, inventario, servicios, cotizaciones y factura electrónica con CUFE y QR en una app liviana que usas desde el celular o la PC. Hecho para Panamá 🇵🇦"
+          "title": "HUB Lite: cotiza, factura y cobra desde el celular",
+          "description": "Cotizaciones por WhatsApp, factura electrónica, punto de venta, inventario y reportes en una app liviana para negocios que están empezando."
         },
-        "wa_text": "Hola, me interesa Hub Lite 💼"
+        "wa_text": "Hola, me interesa HUB Lite 💼",
+        "wa_demo": "Hola, quiero ver una demo de HUB Lite 💼"
       },
       "en": {
         "titulo": "HUB Lite",
-        "tagline": "Quote and invoice from your phone 📱🧾",
-        "intro": "Customers, inventory, services, quotes and invoicing with automatic sales tax in one lightweight app you can use on your phone or PC. Built for the US 🇺🇸",
+        "eyebrow": "The edition to get started",
+        "titular": {
+          "antes": "Quote, invoice and collect ",
+          "destacado": "from your phone",
+          "despues": ", without the hassle"
+        },
+        "tagline": "The SuiteHub edition for businesses getting started",
+        "intro": "Customers, quotes, invoicing, point of sale and inventory in one lightweight app. What you need to get organized, without screens you will never use.",
         "chips": [
           "🧾 Invoicing",
-          "📄 Quotes",
-          "🧑‍🤝‍🧑 Customers",
-          "📦 Inventory"
+          "📄 Quotes on WhatsApp",
+          "🛒 Point of sale",
+          "📦 Inventory and purchases"
         ],
-        "problema": "😩 Quoting in Word, invoicing by hand and losing track of who owes you?",
-        "solucion": "😎 Quote, invoice with automatic sales tax and run your business from your phone",
-        "solucion_sub": "Keep track of customers, inventory and services, put together quotes and send invoices with sales tax already added. It's a lightweight app that runs on your phone or PC. Built for the US 🇺🇸",
+        "problema": "😩 Quoting in Word, invoicing somewhere else and not sure who owes you?",
+        "solucion": "😎 HUB Lite: quote, invoice and collect in one place",
+        "solucion_sub": "The quote becomes an invoice with nothing to retype, payments are recorded and the counter takes stock down. All from your phone or your PC.",
+        "recorrido_titulo": "From the quote to the payment, screen by screen",
         "recorrido": [
           {
-            "imagen": "dashboard.svg",
+            "grupo": "Your day",
+            "imagen": "dashboard.webp",
             "tipo": "desktop",
-            "ancho": 1000,
-            "alto": 620,
-            "titulo": "📊 Your business at a glance: customers, payments and inventory",
-            "texto": "",
-            "puntos": []
+            "ancho": 2852,
+            "alto": 1436,
+            "titulo": "Open it and know how the business is doing",
+            "texto": "What you are owed, open quotes, products running low and recent sales, all on one screen.",
+            "puntos": [
+              "Sales for 7, 30 or 90 days",
+              "How much is still to be collected",
+              "Which products hit their minimum"
+            ]
           },
           {
-            "imagen": "factura.svg",
+            "grupo": "Sell",
+            "imagen": "cotizacion.webp",
             "tipo": "desktop",
-            "ancho": 680,
-            "alto": 720,
-            "titulo": "🧾 Invoice with sales tax and receipt, ready to print or PDF",
-            "texto": "",
-            "puntos": []
+            "ancho": 2852,
+            "alto": 1436,
+            "titulo": "Build the quote and the total adds up by itself",
+            "texto": "Pick the customer, add products and services, and the system works out discounts and tax. If the job repeats, duplicate it.",
+            "puntos": [
+              "Discount per line or for the whole quote",
+              "Free lines for anything not in your catalog",
+              "See if it was sent, accepted or expired"
+            ]
           },
           {
-            "imagen": "movil.svg",
+            "grupo": "Sell",
+            "imagen": "cotizacion-cliente.webp",
+            "tipo": "desktop",
+            "ancho": 2852,
+            "alto": 1436,
+            "titulo": "Your customer gets a professional document",
+            "texto": "The quote carries your details, your logo, the expiry date and your terms. Send it on WhatsApp with a link, or print it.",
+            "puntos": [
+              "Your customer opens it without an account",
+              "The link is read only",
+              "They can also save it as a PDF"
+            ]
+          },
+          {
+            "grupo": "Sell",
+            "imagen": "convertir.webp",
+            "tipo": "desktop",
+            "ancho": 2852,
+            "alto": 1436,
+            "titulo": "They approve it and you turn it into an invoice",
+            "texto": "The customer, the lines and the discounts are already filled in. Review, save and you are done, with nothing to retype.",
+            "puntos": [
+              "Each quote is invoiced only once",
+              "It stays linked to its invoice",
+              "If you void the invoice, you can convert it again"
+            ]
+          },
+          {
+            "grupo": "Sell",
+            "imagen": "factura.webp",
+            "tipo": "desktop",
+            "ancho": 2852,
+            "alto": 1436,
+            "titulo": "The invoice and its payments in one place",
+            "texto": "Issue the invoice and record payments on the same screen. If they pay part of it, you see the balance left.",
+            "puntos": [
+              "Partial payments until it is settled",
+              "Prints on letter size or an 80 mm receipt",
+              "Keeps the payment method used"
+            ]
+          },
+          {
+            "grupo": "Sell",
+            "imagen": "facturas.webp",
+            "tipo": "desktop",
+            "ancho": 2852,
+            "alto": 1436,
+            "titulo": "Know what is paid and what is not",
+            "texto": "The invoice list shows the total, the amount paid and the balance of each one. You can also send it on WhatsApp from there.",
+            "puntos": [
+              "Search by number, customer or date",
+              "Filter the ones still to be collected",
+              "The WhatsApp message is already written"
+            ]
+          },
+          {
+            "grupo": "Counter",
+            "imagen": "pos.webp",
+            "tipo": "desktop",
+            "ancho": 2852,
+            "alto": 1436,
+            "titulo": "Sell at the counter in seconds",
+            "texto": "Tap the category, tap the product and charge. If they pay cash, it tells you the change.",
+            "puntos": [
+              "Search by name or by code",
+              "Products and services on the same receipt",
+              "The sale takes the stock down by itself"
+            ]
+          },
+          {
+            "grupo": "Stock",
+            "imagen": "inventario.webp",
+            "tipo": "desktop",
+            "ancho": 2852,
+            "alto": 1436,
+            "titulo": "Your inventory warns you before it runs out",
+            "texto": "Every product has its stock, cost, price and a minimum. When it reaches that minimum, it gets flagged.",
+            "puntos": [
+              "Keep track of the shelf each item is on",
+              "Every movement in or out is recorded",
+              "Adjustments with their reason"
+            ]
+          },
+          {
+            "grupo": "Stock",
+            "imagen": "compras.webp",
+            "tipo": "desktop",
+            "ancho": 2852,
+            "alto": 1436,
+            "titulo": "What you buy goes into inventory",
+            "texto": "Record the purchase from your supplier and, when you receive it, stock goes up and the cost of each product is updated.",
+            "puntos": [
+              "Keep it as a draft until it arrives",
+              "Supplier list",
+              "With the supplier document number"
+            ]
+          },
+          {
+            "grupo": "Control",
+            "imagen": "utilidad.webp",
+            "tipo": "desktop",
+            "ancho": 2852,
+            "alto": 1436,
+            "titulo": "What each invoice leaves you",
+            "texto": "The report compares what you sold with what it cost, and gives you the profit and margin of each invoice.",
+            "puntos": [
+              "Shows which product earns you the most",
+              "Flags sales with no recorded cost",
+              "Export it to Excel as CSV"
+            ]
+          },
+          {
+            "grupo": "Control",
+            "imagen": "rentabilidad.webp",
+            "tipo": "desktop",
+            "ancho": 2852,
+            "alto": 1436,
+            "titulo": "What to restock and what is not moving",
+            "texto": "See the margin of each product, how fast it sells and how many days your stock will last.",
+            "puntos": [
+              "A list of what to restock soon",
+              "The money tied up in products that do not sell",
+              "Measure the last 30, 90 or 180 days"
+            ]
+          },
+          {
+            "grupo": "On your phone",
+            "imagen": "movil-panel.webp",
             "tipo": "movil",
-            "ancho": 420,
-            "alto": 760,
-            "titulo": "📱 Quote and invoice from your phone with an editor made for mobile",
-            "texto": "",
-            "puntos": []
+            "ancho": 488,
+            "alto": 718,
+            "titulo": "All of this fits on your phone",
+            "texto": "Quote, invoice and collect from your phone, at the customer site. Screens adapt and you can install it as an app.",
+            "puntos": [
+              "The same data on your phone and your PC",
+              "Its own icon on your home screen",
+              "No app store needed"
+            ]
           }
         ],
+        "funciones_eyebrow": "What it includes",
+        "funciones_titulo": "What you have from day one",
         "funciones": [
           {
             "icono": "🧾",
             "titulo": "Invoicing",
-            "texto": "Issue invoices with sales tax added automatically, plus a receipt. Print them or save as PDF."
+            "texto": "Letter size or receipt, with partial payments."
           },
           {
             "icono": "📄",
             "titulo": "Quotes",
-            "texto": "Totals update as you build them, and one click turns a quote into an invoice."
+            "texto": "With your logo, on WhatsApp or printed, and they become invoices."
           },
           {
-            "icono": "🧑‍🤝‍🧑",
+            "icono": "👥",
             "titulo": "Customers",
-            "texto": "Keep each customer's tax ID, billing details and contact info on file."
+            "texto": "With their tax details, ready to invoice."
+          },
+          {
+            "icono": "🛒",
+            "titulo": "Point of sale",
+            "texto": "To sell at the counter and work out the change."
           },
           {
             "icono": "📦",
             "titulo": "Inventory",
-            "texto": "Track stock for each product, get an alert when it runs low and see a log of every movement."
+            "texto": "Minimums, movements and purchases from your suppliers."
           },
           {
             "icono": "🛠️",
             "titulo": "Services",
-            "texto": "Your billable services, each with its unit and tax rate."
+            "texto": "Your catalog of jobs, each with its price and tax."
           },
           {
             "icono": "📊",
             "titulo": "Reports",
-            "texto": "Ready-made reports you can export to Excel (CSV)."
+            "texto": "Sales, tax, profit and stock, ready to export."
           },
           {
-            "icono": "📱",
-            "titulo": "From your phone",
-            "texto": "Made for mobile: quote and invoice wherever you are. Install it like an app (PWA)."
-          },
-          {
-            "icono": "🔒",
-            "titulo": "Roles & audit",
-            "texto": "Each user gets their own permissions, and the log records everything your team does."
+            "icono": "📥",
+            "titulo": "Importer",
+            "texto": "Bring your customers, products and services from a CSV file."
           }
         ],
+        "funciones_nota": "+ Users with roles, read only users and a manual inside the system.",
         "beneficios": [
-          "Automatic sales tax on every invoice",
-          "Works on phone and PC · installable app (PWA)",
-          "Updates and local support included",
-          "Users with roles and an audit log",
-          "No long contracts · cancel anytime"
+          "Works on your phone and your PC",
+          "Installs as an app, no app store needed",
+          "Support and updates included",
+          "Bring your customers and products from a file"
         ],
         "cierre": "Quoted per project based on your business and the modules you need.",
         "seo": {
-          "title": "HUB Lite: quote and invoice from your phone 📱🧾",
-          "description": "Customers, inventory, services, quotes and invoicing with automatic sales tax in one lightweight app you can use on your phone or PC. Built for the US 🇺🇸"
+          "title": "HUB Lite: quote, invoice and collect from your phone",
+          "description": "Quotes on WhatsApp, invoicing, point of sale, inventory and reports in one lightweight app for businesses getting started."
         },
-        "wa_text": "Hi, I'm interested in Hub Lite 💼"
+        "wa_text": "Hi, I'm interested in HUB Lite 💼",
+        "wa_demo": "Hi, I'd like a demo of HUB Lite 💼"
       }
     },
     "market": {
