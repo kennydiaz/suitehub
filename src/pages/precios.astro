@@ -141,7 +141,7 @@ const colorMap = {
 // Preguntas frecuentes → schema FAQPage (rich result en Google).
 const faqs = [
   { q: '¿Tengo que firmar contrato anual?', a: 'No. Pagas mes a mes y puedes cancelar cuando quieras. Si prefieres pagar el año por adelantado te llevas 16% de descuento, pero es opcional.' },
-  { q: '¿Qué pasa si supero los límites de mi edición?', a: 'Cuando llegas al 80% del límite, el sistema te avisa. Desde la misma plataforma puedes pasarte a la siguiente edición sin migrar datos y sin perder lo que ya configuraste.' },
+  { q: '¿Qué pasa si supero los límites de mi edición?', a: 'Los límites son los de Hub Lite, Hub Core, Hub Pro y Hub Enterprise. Cuando llegas al 80% del límite, el sistema te avisa. Desde la misma plataforma puedes pasarte a la siguiente edición sin migrar datos y sin perder lo que ya configuraste.' },
   { q: '¿La implementación se cobra aparte?', a: implFaq },
   { q: '¿Cómo se paga? ¿Aceptan ACH, Yappy, tarjeta?', a: 'Puedes pagar por transferencia ACH, Yappy, tarjeta de crédito o depósito bancario. Las cuentas Hub Enterprise también pueden pagar contra factura a 30 días.' },
   { q: '¿El costo del PAC para FE va incluido?', a: 'No. Al PAC (Digifact, The Factory HKA, Ebi, Factura Fácil, eFacturapty o Siteck en Panamá; The Factory HKA Venezuela en Venezuela) le pagas tú directamente. SuiteHub se conecta con él sin cobro adicional, y durante el onboarding te ayudamos a contratarlo.' },
@@ -212,15 +212,15 @@ const faqLd = {
   <section class="pb-12">
     <div class="wrap">
       <h2 class="text-2xl font-display font-bold mb-2">Precio por vertical</h2>
-      <p class="text-sm text-ink-400 mb-8">Cada vertical viene en dos versiones: «HUB X» sobre Hub Core y «HUB X Pro» sobre Hub Pro. El anual equivale a 10 meses.</p>
+      <p class="text-sm text-ink-400 mb-8">Cada vertical tiene un solo precio, con todas sus funciones. El anual equivale a 10 meses.</p>
 
       <div class="card-glass overflow-x-auto">
         <table class="w-full text-sm">
           <thead>
             <tr class="border-b border-white/10">
               <th class="text-left p-3 px-4 sm:p-4 sm:px-5 font-display font-semibold text-ink-200">Vertical</th>
-              <th class="p-4 text-center font-display font-semibold text-ink-200">HUB X</th>
-              <th class="p-4 text-center font-display font-semibold text-ink-200">HUB X Pro</th>
+              <th class="p-4 text-center font-display font-semibold text-ink-200">Al mes</th>
+              <th class="p-4 text-center font-display font-semibold text-ink-200">Al año</th>
             </tr>
           </thead>
           <tbody>
@@ -230,12 +230,12 @@ const faqLd = {
                   <div class="text-ink-100 font-medium">{v.name}</div>
                   <div class="text-xs text-ink-500">{v.sector}</div>
                 </td>
-                {['core', 'pro'].map((ed) => (
-                  <td class="p-3 sm:p-4 text-center text-ink-200 whitespace-nowrap">
-                    <span class="font-semibold">${v.planes?.[ed]?.precio_mes}</span><span class="text-xs text-ink-500">/mes</span>
-                    <div class="text-xs text-ink-500">${v.planes?.[ed]?.precio_anio} al año</div>
-                  </td>
-                ))}
+                <td class="p-3 sm:p-4 text-center text-ink-200 whitespace-nowrap">
+                  <span class="font-semibold">${v.planes?.core?.precio_mes}</span><span class="text-xs text-ink-500">/mes</span>
+                </td>
+                <td class="p-3 sm:p-4 text-center text-ink-200 whitespace-nowrap">
+                  <span class="font-semibold">${v.planes?.core?.precio_anio}</span><span class="text-xs text-ink-500">/año</span>
+                </td>
               </tr>
             ))}
           </tbody>
@@ -367,7 +367,7 @@ const faqLd = {
             <i class="fa-solid fa-plus text-brand-400 group-open:rotate-45 transition-transform"></i>
           </summary>
           <div class="px-6 pb-5 text-sm text-ink-300 leading-relaxed">
-            Cuando llegas al 80% del límite, el sistema te avisa. Desde la misma plataforma puedes pasarte a la siguiente edición sin migrar datos y sin perder lo que ya configuraste.
+            Los límites son los de Hub Lite, Hub Core, Hub Pro y Hub Enterprise. Cuando llegas al 80% del límite, el sistema te avisa. Desde la misma plataforma puedes pasarte a la siguiente edición sin migrar datos y sin perder lo que ya configuraste.
           </div>
         </details>
         <details class="card-glass group">

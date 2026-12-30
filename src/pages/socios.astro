@@ -25,10 +25,10 @@ const _verts = await getVerticales();
 const usd = (n: number) => `$${Number(n).toLocaleString('en-US')}`;
 const lineaCore = _ed.core?.precio_mes ?? 48;
 const lineaPro = _ed.pro?.precio_mes ?? 64;
-// Verticales con precio propio en alguna de las dos líneas: se nombran para no prometer «el mismo precio».
+// Verticales con precio propio, distinto al de Hub Core: se nombran para no prometer «el mismo precio».
 const conPropio = _verts
-  .filter((v: any) => v.planes?.core?.propio || v.planes?.pro?.propio)
-  .map((v: any) => `${v.name} (${usd(v.planes.core.precio_mes)} o ${usd(v.planes.pro.precio_mes)} en Pro)`);
+  .filter((v: any) => v.planes?.core?.propio)
+  .map((v: any) => `${v.name} (${usd(v.planes.core.precio_mes)})`);
 
 const ediciones = [
   {
@@ -97,7 +97,7 @@ const disponibles = [
   {
     nombre: 'HUB Hotel', color: '#CA8A04', para: 'Hoteles boutique, hostales, glampings y B&B',
     texto: 'Calendario de habitaciones, reservas directas o por canal, check-in y check-out con factura, consumos de minibar y control de limpieza.',
-    chips: ['Tape chart de ocupación', 'Check-in/out con factura', 'Housekeeping', 'Booking y Airbnb (Pro)'],
+    chips: ['Tape chart de ocupación', 'Check-in/out con factura', 'Housekeeping'],
     pie: null, demo: 'https://hubhotel.suitehub.net',
   },
   {
@@ -369,7 +369,7 @@ footer b{color:var(--ink-2); font-weight:600}
 
     <div class="nota">
       <h3>La regla de oro para no equivocarte</h3>
-      <p>Cada vertical se vende de dos maneras y nada más: <b>HUB X</b> a {usd(lineaCore)}/mes (línea Core) o <b>HUB X Pro</b> a {usd(lineaPro)}/mes (línea Pro){conPropio.length > 0 && <Fragment>, salvo los que tienen precio propio: {conPropio.join(', ')}</Fragment>}. No existe «HUB X Lite». Y si el negocio tiene más de una sucursal, la respuesta siempre es <b>Hub Enterprise</b>, que incluye cualquier vertical.</p>
+      <p>Cada vertical se vende de una sola manera: <b>HUB X</b> a {usd(lineaCore)}/mes, con todas sus funciones{conPropio.length > 0 && <Fragment>, salvo los que tienen precio propio: {conPropio.join(', ')}</Fragment>}. No existen «HUB X Lite» ni «HUB X Pro». Y si el negocio tiene más de una sucursal, la respuesta siempre es <b>Hub Enterprise</b>, que incluye cualquier vertical.</p>
     </div>
   </section>
 
@@ -403,8 +403,8 @@ footer b{color:var(--ink-2); font-weight:600}
     <div class="eyebrow">Las verticales</div>
     <h2>Quince oficios, un mismo precio</h2>
     <p class="sub">{conPropio.length === 0
-      ? <Fragment>Todos los verticales cuestan lo mismo: {usd(lineaCore)}/mes en línea Core o {usd(lineaPro)}/mes en línea Pro, y el anual son diez meses.</Fragment>
-      : <Fragment>Los verticales cuestan {usd(lineaCore)}/mes en línea Core o {usd(lineaPro)}/mes en línea Pro, salvo {conPropio.join(', ')}. El anual son diez meses.</Fragment>} Lo que cambia entre los dos grupos de abajo no es el precio, <b>es qué puedes enseñarle al cliente hoy</b>.</p>
+      ? <Fragment>Todos los verticales cuestan lo mismo: {usd(lineaCore)}/mes, y el anual son diez meses.</Fragment>
+      : <Fragment>Los verticales cuestan {usd(lineaCore)}/mes, salvo {conPropio.join(', ')}. El anual son diez meses.</Fragment>} Lo que cambia entre los dos grupos de abajo no es el precio, <b>es qué puedes enseñarle al cliente hoy</b>.</p>
 
     <div class="nota">
       <h3>Cómo funcionan las demos</h3>
