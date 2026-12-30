@@ -1582,142 +1582,740 @@
     "enterprise": {
       "slug": "enterprise",
       "nombre": "Hub Enterprise",
-      "publicado": false,
+      "publicado": true,
       "acento": "#0A2540",
       "imagenes_base": "https://suitehub.net/images/products/enterprise/",
-      "version_imagenes": "",
+      "version_imagenes": "2026-12-30",
       "sitio": {
         "es": "https://suitehub.net/verticales/enterprise",
         "en": "https://suitehub.net/en/verticals/enterprise"
       },
-      "hero": null,
+      "hero": {
+        "imagen": "panel.webp",
+        "ancho": 2852,
+        "alto": 1436
+      },
       "es": {
         "titulo": "HUB Enterprise",
         "tagline": "La edición de SuiteHub para negocios con varias sucursales",
-        "intro": "Inventario, ventas y caja por sucursal, traslados con aprobación y reportes para comparar tus locales. Y si tu grupo tiene varias empresas, las ves juntas en un solo tablero.",
+        "intro": "Cada tienda vende con su caja y su inventario, se pide mercancía a las demás y cierra su día. Tú comparas las ventas de todas y, si tienes varias empresas, también las ves juntas.",
         "chips": [
           "🏢 Multi-sucursal",
           "🔄 Traslados con aprobación",
           "📊 Reportes por sucursal",
-          "🏛️ Varias empresas"
+          "🏛️ Varias empresas",
+          "📣 Promociones por correo"
         ],
         "problema": "😩 ¿Tu operación creció y tu sistema actual se te quedó chico?",
-        "solucion": "😎 Hub Enterprise: todas tus sucursales en un solo sistema",
-        "solucion_sub": "Cada sucursal con su inventario y su caja, traslados entre locales, reportes por sucursal, promociones por correo y documentos con tus plantillas. Con SLA por contrato e integraciones hechas a la medida.",
+        "solucion": "😎 HUB Enterprise: todas tus sucursales en un solo sistema",
+        "solucion_sub": "Cada sucursal con su inventario y su caja, traslados entre locales, reportes para compararlos, promociones por correo y documentos con tus plantillas.",
         "funciones": [
           {
             "icono": "🏢",
             "titulo": "Multi-sucursal",
-            "texto": "Inventario, ventas y caja por sucursal, y cambias de una a otra sin volver a entrar."
+            "texto": "Inventario, ventas y caja por sucursal, y cambias de una a otra sin volver a entrar"
           },
           {
             "icono": "🔄",
             "titulo": "Traslados entre sucursales",
-            "texto": "Un local pide, el otro aprueba y el que recibe confirma. Ves lo que va en tránsito."
+            "texto": "Una tienda pide, la otra aprueba y quien recibe confirma"
           },
           {
             "icono": "📊",
             "titulo": "Reportes por sucursal",
-            "texto": "Compara ventas, inventario y corte de caja entre tus locales."
+            "texto": "Compara ventas, inventario y corte de caja entre tus locales"
           },
           {
             "icono": "🏛️",
             "titulo": "Varias empresas en un grupo",
-            "texto": "Cada empresa con sus datos separados, y un tablero que suma las cifras de todas."
+            "texto": "Cada una con sus datos separados, y un tablero que las suma"
+          },
+          {
+            "icono": "👥",
+            "titulo": "Roles y sucursales",
+            "texto": "Cada persona con su rol y limitada a las tiendas donde trabaja"
           },
           {
             "icono": "📣",
             "titulo": "Promociones por correo",
-            "texto": "Campañas a tus clientes, con baja automática para quien no quiera más."
+            "texto": "Campañas a los clientes que escojas, con baja automática"
           },
           {
             "icono": "📄",
             "titulo": "Documentos con plantillas",
-            "texto": "Genera documentos desde tus propias plantillas y guarda los emitidos."
+            "texto": "Se llenan con los datos del cliente y queda copia de cada uno"
           },
           {
             "icono": "📞",
             "titulo": "SLA e integraciones a la medida",
-            "texto": "Tiempos de respuesta por contrato y conexión con los sistemas que ya usa tu empresa, cotizada por proyecto."
+            "texto": "Tiempos de respuesta por contrato y conexión con tus otros sistemas, cotizada por proyecto"
           }
         ],
         "beneficios": [
-          "La sucursal principal incluida y todas las que quieras sumar",
+          "La sucursal principal está incluida; las demás se cotizan según cuántas sean",
           "Incluye factura electrónica DGI",
-          "Soporte técnico incluido",
-          "Todas las actualizaciones",
-          "Sin costo de instalación · cancela cuando quieras"
+          "Un consultor asignado para la puesta en marcha",
+          "Soporte técnico y todas las actualizaciones",
+          "Cancela cuando quieras"
         ],
         "cierre": "Cotización por proyecto según tu negocio y los módulos que necesites.",
         "seo": {
-          "title": "HUB Enterprise: la edición de SuiteHub para varias sucursales",
+          "title": "HUB Enterprise: todas tus sucursales en un solo sistema",
           "description": "Inventario, ventas y caja por sucursal, traslados con aprobación, reportes para comparar tus locales y un tablero para grupos con varias empresas."
         },
-        "wa_text": "Hola, me interesa Hub Enterprise 🏢"
+        "wa_text": "Hola, me interesa HUB Enterprise 🏢",
+        "eyebrow": "La edición para varias sucursales",
+        "titular": {
+          "antes": "Todas tus sucursales, ",
+          "destacado": "en un solo sistema",
+          "despues": " y con cuentas claras"
+        },
+        "recorrido_titulo": "De la tienda a la gerencia, pantalla por pantalla",
+        "funciones_eyebrow": "Lo que trae",
+        "funciones_titulo": "Lo que cambia cuando tus tiendas trabajan conectadas",
+        "recorrido": [
+          {
+            "imagen": "panel.webp",
+            "tipo": "desktop",
+            "grupo": "Ver todas tus tiendas",
+            "ancho": 2852,
+            "alto": 1436,
+            "titulo": "Cada tienda, con sus números",
+            "texto": "Eliges la sucursal arriba y el tablero cambia con ella: ventas, facturas y utilidad bruta de esa tienda.",
+            "puntos": [
+              "Cambias de sucursal sin volver a entrar",
+              "Hoy, la semana, el mes o las fechas que escojas",
+              "Quien trabaja en una sola tienda ve solo la suya"
+            ]
+          },
+          {
+            "imagen": "ventas-sucursal.webp",
+            "tipo": "desktop",
+            "grupo": "Ver todas tus tiendas",
+            "ancho": 2852,
+            "alto": 1436,
+            "titulo": "Cuál tienda vende más",
+            "texto": "Las ventas de todas tus sucursales en una misma gráfica, en las fechas que elijas.",
+            "puntos": [
+              "Lo facturado, lo cobrado y lo que falta por cobrar en cada una",
+              "Se descarga en PDF o en CSV",
+              "Otros reportes separan las ventas por vendedor, por producto o por forma de pago"
+            ]
+          },
+          {
+            "imagen": "inventario-sucursal.webp",
+            "tipo": "desktop",
+            "grupo": "Ver todas tus tiendas",
+            "ancho": 2852,
+            "alto": 1436,
+            "titulo": "Cuánto tienes invertido en cada local",
+            "texto": "El valor de la mercancía que hay en cada sucursal, para saber dónde sobra y dónde falta.",
+            "puntos": [
+              "Cada tienda con su propio almacén",
+              "El total de la empresa en la misma pantalla",
+              "Un reporte aparte con lo que va en tránsito"
+            ]
+          },
+          {
+            "imagen": "resultado.webp",
+            "tipo": "desktop",
+            "grupo": "Ver todas tus tiendas",
+            "ancho": 2852,
+            "alto": 1436,
+            "titulo": "El resultado de toda la empresa",
+            "texto": "Ventas, costo de lo vendido y gastos en un solo estado de resultados.",
+            "puntos": [
+              "La utilidad bruta y lo que queda después de los gastos",
+              "Los gastos se llevan por empresa, no por tienda",
+              "Listo para enviárselo a tu contador"
+            ]
+          },
+          {
+            "imagen": "grupo.webp",
+            "tipo": "desktop",
+            "grupo": "Ver todas tus tiendas",
+            "ancho": 2852,
+            "alto": 1436,
+            "titulo": "Si tienes varias empresas, las ves juntas",
+            "texto": "La Vista Grupo suma las ventas, las compras y lo que te deben en todas tus empresas, y también las desglosa.",
+            "puntos": [
+              "Los datos de cada empresa están separados de los de las demás",
+              "Entras a cualquiera desde ahí, sin otra contraseña",
+              "Cada persona ve solo las empresas que le asignas"
+            ]
+          },
+          {
+            "imagen": "traslados.webp",
+            "tipo": "desktop",
+            "grupo": "Mover la mercancía",
+            "ancho": 2852,
+            "alto": 1436,
+            "titulo": "Qué se mueve y en qué va",
+            "texto": "Todos los traslados entre tiendas en una lista, desde que se piden hasta que llegan.",
+            "puntos": [
+              "Solicitado, en tránsito, recibido o rechazado",
+              "De dónde sale y a dónde va cada uno",
+              "Lo que está en camino no se pierde de vista"
+            ]
+          },
+          {
+            "imagen": "traslado.webp",
+            "tipo": "desktop",
+            "grupo": "Mover la mercancía",
+            "ancho": 2852,
+            "alto": 1436,
+            "titulo": "Una tienda pide, la otra aprueba",
+            "texto": "La mercancía sale del inventario cuando la tienda que la tiene aprueba, y entra cuando la otra confirma que la recibió.",
+            "puntos": [
+              "Los números de serie viajan con el traslado",
+              "Remito para imprimir y mandar con la mercancía",
+              "Si se cancela en camino, vuelve al inventario de donde salió"
+            ]
+          },
+          {
+            "imagen": "traslado-movil.webp",
+            "tipo": "movil",
+            "grupo": "Mover la mercancía",
+            "ancho": 488,
+            "alto": 718,
+            "titulo": "Se recibe desde el celular",
+            "texto": "Quien recibe abre el traslado en su teléfono, compara lo que llegó y lo confirma ahí mismo.",
+            "puntos": [
+              "Los productos y las cantidades a la vista",
+              "Los números de serie para revisar uno por uno",
+              "Sin buscar una computadora en la bodega"
+            ]
+          },
+          {
+            "imagen": "avisos.webp",
+            "tipo": "desktop",
+            "grupo": "Mover la mercancía",
+            "ancho": 2852,
+            "alto": 1436,
+            "titulo": "Nadie tiene que llamar para avisar",
+            "texto": "Cuando otra tienda pide mercancía, el aviso aparece en la campana del sistema.",
+            "puntos": [
+              "Quién pide y desde cuál sucursal",
+              "Un clic y estás en la solicitud",
+              "Apruebas, o rechazas y explicas por qué"
+            ]
+          },
+          {
+            "imagen": "inventario.webp",
+            "tipo": "desktop",
+            "grupo": "Mover la mercancía",
+            "ancho": 2852,
+            "alto": 1436,
+            "titulo": "Lo que hay en esta tienda",
+            "texto": "Las existencias que ves son las del almacén de tu sucursal, con su categoría y sus precios.",
+            "puntos": [
+              "Dos listas de precio para el mismo producto",
+              "Números de serie con sus meses de garantía",
+              "Buscas por nombre, por código o por categoría"
+            ]
+          },
+          {
+            "imagen": "caja.webp",
+            "tipo": "desktop",
+            "grupo": "Vender y cerrar el día",
+            "ancho": 2852,
+            "alto": 1436,
+            "titulo": "Vender rápido en el mostrador",
+            "texto": "Pasas el código por el lector, escoges el cliente y cobras. La venta queda en la sucursal donde estás.",
+            "puntos": [
+              "Efectivo, tarjeta, Yappy o una combinación",
+              "El número de serie se escoge al vender",
+              "Cambiar un precio necesita permiso o la autorización de un supervisor"
+            ]
+          },
+          {
+            "imagen": "caja-movil.webp",
+            "tipo": "movil",
+            "grupo": "Vender y cerrar el día",
+            "ancho": 488,
+            "alto": 718,
+            "titulo": "La misma caja, en el celular",
+            "texto": "Cuando hay fila, otra persona cobra desde su teléfono con el mismo inventario.",
+            "puntos": [
+              "El mismo catálogo y los mismos precios",
+              "La venta entra en el cierre de esa tienda",
+              "Se abre en el navegador, sin instalar nada"
+            ]
+          },
+          {
+            "imagen": "facturas.webp",
+            "tipo": "desktop",
+            "grupo": "Vender y cerrar el día",
+            "ancho": 2852,
+            "alto": 1436,
+            "titulo": "Cada tienda con su numeración",
+            "texto": "Las facturas llevan la serie de la sucursal que las hizo, así sabes de dónde salió cada una.",
+            "puntos": [
+              "Cuáles están pagadas y cuánto falta en las demás",
+              "Estado de la factura electrónica DGI en la misma fila",
+              "Punto de facturación propio por sucursal"
+            ]
+          },
+          {
+            "imagen": "cierre.webp",
+            "tipo": "desktop",
+            "grupo": "Vender y cerrar el día",
+            "ancho": 2852,
+            "alto": 1436,
+            "titulo": "El día de la tienda, en un correo",
+            "texto": "Al cerrar, la tienda envía el resumen con un botón y tú lo lees donde estés.",
+            "puntos": [
+              "Total vendido y utilidad",
+              "Cuánto entró por cada forma de pago",
+              "Las ventas de los últimos 14 días para comparar"
+            ]
+          },
+          {
+            "imagen": "cierre-reporte.webp",
+            "tipo": "desktop",
+            "grupo": "Vender y cerrar el día",
+            "ancho": 2852,
+            "alto": 1436,
+            "titulo": "El cierre, por escrito",
+            "texto": "El reporte del día en PDF, con lo que se vendió y cómo se cobró en esa sucursal.",
+            "puntos": [
+              "Ventas al contado y a crédito, y lo que entró por cada forma de pago",
+              "Cada producto vendido, con su cantidad y su total",
+              "Puedes sacar el de cualquier fecha anterior"
+            ]
+          },
+          {
+            "imagen": "promocion.webp",
+            "tipo": "desktop",
+            "grupo": "Tus clientes y tu equipo",
+            "ancho": 2852,
+            "alto": 1436,
+            "titulo": "Una promoción para quien le interesa",
+            "texto": "Escoges a los clientes por lo que compraron, por la fecha o por la provincia, y ves cuántos la van a recibir.",
+            "puntos": [
+              "No repite direcciones de correo",
+              "Te recuerda cuándo toca volver a enviarla",
+              "No sale nada hasta que tú la envías"
+            ]
+          },
+          {
+            "imagen": "correo.webp",
+            "tipo": "desktop",
+            "grupo": "Tus clientes y tu equipo",
+            "ancho": 2852,
+            "alto": 1436,
+            "titulo": "Así le llega a tu cliente",
+            "texto": "Un correo con tu logo, los productos que escogiste y su precio.",
+            "puntos": [
+              "El precio queda como estaba cuando armaste la promoción",
+              "Se lee bien en el celular",
+              "Quien no quiera más se da de baja solo"
+            ]
+          },
+          {
+            "imagen": "documentos.webp",
+            "tipo": "desktop",
+            "grupo": "Tus clientes y tu equipo",
+            "ancho": 2852,
+            "alto": 1436,
+            "titulo": "Tus documentos, ya llenos",
+            "texto": "Escribes la plantilla una vez y el sistema la completa con los datos del cliente y de la venta.",
+            "puntos": [
+              "Cartas, constancias, contratos o lo que uses",
+              "Se descarga en PDF",
+              "Lo emitido se guarda tal como salió"
+            ]
+          },
+          {
+            "imagen": "usuarios.webp",
+            "tipo": "desktop",
+            "grupo": "Tus clientes y tu equipo",
+            "ancho": 2852,
+            "alto": 1436,
+            "titulo": "Cada quien en su tienda",
+            "texto": "A cada persona le das un rol y las sucursales donde trabaja.",
+            "puntos": [
+              "Gerente de tienda, cajero, vendedor, bodega o contador",
+              "Una o varias sucursales, con la suya de base",
+              "Las facturas y los reportes se limitan a esas tiendas"
+            ]
+          },
+          {
+            "imagen": "auditoria.webp",
+            "tipo": "desktop",
+            "grupo": "Tus clientes y tu equipo",
+            "ancho": 2852,
+            "alto": 1436,
+            "titulo": "Quién hizo qué, y dónde",
+            "texto": "El registro de lo que pasó en todas tus empresas, en una sola lista.",
+            "puntos": [
+              "Usuario, acción, fecha y dirección IP",
+              "Filtras por empresa, por persona o por tipo de acción",
+              "Para aclarar un cambio sin depender de la memoria de nadie"
+            ]
+          }
+        ]
       },
       "en": {
         "titulo": "HUB Enterprise",
         "tagline": "The SuiteHub edition for businesses with several branches",
-        "intro": "Inventory, sales and register per branch, transfers with approval and reports to compare your locations. And if your group owns several companies, you see them together on one dashboard.",
+        "intro": "Each store sells with its own register and inventory, asks the others for stock and closes its day. You compare sales across all of them and, if you own several companies, see those together too.",
         "chips": [
           "🏢 Multi-branch",
           "🔄 Transfers with approval",
           "📊 Reports per branch",
-          "🏛️ Several companies"
+          "🏛️ Several companies",
+          "📣 Email promotions"
         ],
         "problema": "Has your operation outgrown the system you're using?",
-        "solucion": "Hub Enterprise: all your branches in one system",
-        "solucion_sub": "Each branch with its own inventory and register, transfers between locations, reports per branch, email promotions and documents from your templates. With a contractual SLA and custom integrations.",
+        "solucion": "HUB Enterprise: all your branches in one system",
+        "solucion_sub": "Each branch with its own inventory and register, transfers between locations, reports to compare them, email promotions and documents from your templates.",
         "funciones": [
           {
             "icono": "🏢",
             "titulo": "Multi-branch",
-            "texto": "Inventory, sales and register per branch, and you switch between them without signing in again."
+            "texto": "Inventory, sales and register per branch, and you switch between them without signing in again"
           },
           {
             "icono": "🔄",
             "titulo": "Transfers between branches",
-            "texto": "One location requests, the other approves and the receiver confirms. You see what is in transit."
+            "texto": "One store asks, the other approves and the receiver confirms"
           },
           {
             "icono": "📊",
             "titulo": "Reports per branch",
-            "texto": "Compare sales, inventory and cash closes across your locations."
+            "texto": "Compare sales, inventory and cash closes across your locations"
           },
           {
             "icono": "🏛️",
             "titulo": "Several companies in one group",
-            "texto": "Each company keeps its data separate, and one dashboard adds up the figures for all of them."
+            "texto": "Each keeps its data separate, and one dashboard adds them up"
+          },
+          {
+            "icono": "👥",
+            "titulo": "Roles and branches",
+            "texto": "Each person has a role and is limited to the stores where they work"
           },
           {
             "icono": "📣",
             "titulo": "Email promotions",
-            "texto": "Campaigns to your customers, with automatic unsubscribe."
+            "texto": "Campaigns to the customers you pick, with automatic unsubscribe"
           },
           {
             "icono": "📄",
             "titulo": "Documents from templates",
-            "texto": "Generate documents from your own templates and keep the ones you issue."
+            "texto": "Filled in with the customer’s details, with a copy kept of each one"
           },
           {
             "icono": "📞",
             "titulo": "SLA and custom integrations",
-            "texto": "Response times by contract and connections to the systems your company already uses, quoted per project."
+            "texto": "Response times by contract and connections to your other systems, quoted per project"
           }
         ],
         "beneficios": [
-          "Main branch included, add as many branches as you need",
-          "Invoicing included",
-          "Technical support included",
-          "All updates included",
-          "No setup fee · cancel anytime"
+          "Main branch included; the others are quoted based on how many you have",
+          "Includes invoicing with automatic sales tax",
+          "A consultant assigned to get you up and running",
+          "Technical support and all updates",
+          "Cancel anytime"
         ],
         "cierre": "Quoted per project based on your business and the modules you need.",
         "seo": {
-          "title": "HUB Enterprise: the SuiteHub edition for several branches",
+          "title": "HUB Enterprise: all your branches in one system",
           "description": "Inventory, sales and register per branch, transfers with approval, reports to compare your locations and one dashboard for groups with several companies."
         },
-        "wa_text": "Hi, I'm interested in Hub Enterprise 🏢"
+        "wa_text": "Hi, I'm interested in HUB Enterprise 🏢",
+        "eyebrow": "The edition for several branches",
+        "titular": {
+          "antes": "All your branches, ",
+          "destacado": "in one system",
+          "despues": " with clear numbers"
+        },
+        "recorrido_titulo": "From the store to management, screen by screen",
+        "funciones_eyebrow": "What's included",
+        "funciones_titulo": "What changes when your stores work together",
+        "recorrido": [
+          {
+            "imagen": "panel.webp",
+            "tipo": "desktop",
+            "grupo": "See all your stores",
+            "ancho": 2852,
+            "alto": 1436,
+            "titulo": "Every store, with its own numbers",
+            "texto": "Pick the branch at the top and the dashboard follows: sales, invoices and gross profit for that store.",
+            "puntos": [
+              "Switch branches without signing in again",
+              "Today, the week, the month or the dates you choose",
+              "Someone who works at one store sees only that store"
+            ]
+          },
+          {
+            "imagen": "ventas-sucursal.webp",
+            "tipo": "desktop",
+            "grupo": "See all your stores",
+            "ancho": 2852,
+            "alto": 1436,
+            "titulo": "Which store sells the most",
+            "texto": "Sales from all your branches on one chart, for the dates you choose.",
+            "puntos": [
+              "What each one invoiced, collected and is still owed",
+              "Download it as a PDF or CSV",
+              "Other reports split sales by salesperson, product or payment method"
+            ]
+          },
+          {
+            "imagen": "inventario-sucursal.webp",
+            "tipo": "desktop",
+            "grupo": "See all your stores",
+            "ancho": 2852,
+            "alto": 1436,
+            "titulo": "How much you have invested in each location",
+            "texto": "The value of the stock at each branch, so you know where there is too much and where there is too little.",
+            "puntos": [
+              "Each store has its own warehouse",
+              "The company total on the same screen",
+              "A separate report for what is in transit"
+            ]
+          },
+          {
+            "imagen": "resultado.webp",
+            "tipo": "desktop",
+            "grupo": "See all your stores",
+            "ancho": 2852,
+            "alto": 1436,
+            "titulo": "The result for the whole company",
+            "texto": "Sales, cost of goods sold and expenses on a single income statement.",
+            "puntos": [
+              "Gross profit and what is left after expenses",
+              "Expenses are kept by company, not by store",
+              "Ready to send to your accountant"
+            ]
+          },
+          {
+            "imagen": "grupo.webp",
+            "tipo": "desktop",
+            "grupo": "See all your stores",
+            "ancho": 2852,
+            "alto": 1436,
+            "titulo": "If you own several companies, see them together",
+            "texto": "Group View adds up sales, purchases and what you are owed across all your companies, and breaks it down too.",
+            "puntos": [
+              "Each company keeps its data separate from the others",
+              "Enter any of them from there, with no extra password",
+              "Each person sees only the companies you assign"
+            ]
+          },
+          {
+            "imagen": "traslados.webp",
+            "tipo": "desktop",
+            "grupo": "Move your stock",
+            "ancho": 2852,
+            "alto": 1436,
+            "titulo": "What is moving and where it stands",
+            "texto": "Every transfer between stores on one list, from the request until it arrives.",
+            "puntos": [
+              "Requested, in transit, received or rejected",
+              "Where each one leaves from and where it goes",
+              "What is on its way stays in sight"
+            ]
+          },
+          {
+            "imagen": "traslado.webp",
+            "tipo": "desktop",
+            "grupo": "Move your stock",
+            "ancho": 2852,
+            "alto": 1436,
+            "titulo": "One store asks, the other approves",
+            "texto": "Stock leaves inventory when the store that has it approves, and enters when the other confirms it arrived.",
+            "puntos": [
+              "Serial numbers travel with the transfer",
+              "A delivery slip to print and send with the goods",
+              "If it is cancelled on the way, stock goes back to where it left"
+            ]
+          },
+          {
+            "imagen": "traslado-movil.webp",
+            "tipo": "movil",
+            "grupo": "Move your stock",
+            "ancho": 488,
+            "alto": 718,
+            "titulo": "Received from a phone",
+            "texto": "Whoever receives it opens the transfer on their phone, compares what arrived and confirms it on the spot.",
+            "puntos": [
+              "Products and quantities in view",
+              "Serial numbers to check one by one",
+              "No need to look for a computer in the stockroom"
+            ]
+          },
+          {
+            "imagen": "avisos.webp",
+            "tipo": "desktop",
+            "grupo": "Move your stock",
+            "ancho": 2852,
+            "alto": 1436,
+            "titulo": "Nobody has to call to let you know",
+            "texto": "When another store asks for stock, the alert shows up on the system bell.",
+            "puntos": [
+              "Who is asking and from which branch",
+              "One click takes you to the request",
+              "Approve it, or reject it and say why"
+            ]
+          },
+          {
+            "imagen": "inventario.webp",
+            "tipo": "desktop",
+            "grupo": "Move your stock",
+            "ancho": 2852,
+            "alto": 1436,
+            "titulo": "What this store has",
+            "texto": "The stock you see is the one in your branch warehouse, with its category and prices.",
+            "puntos": [
+              "Two price lists for the same product",
+              "Serial numbers with their months of warranty",
+              "Search by name, code or category"
+            ]
+          },
+          {
+            "imagen": "caja.webp",
+            "tipo": "desktop",
+            "grupo": "Sell and close the day",
+            "ancho": 2852,
+            "alto": 1436,
+            "titulo": "Sell fast at the counter",
+            "texto": "Scan the code, pick the customer and charge. The sale is recorded at the branch where you are.",
+            "puntos": [
+              "Cash, card, Yappy or a combination",
+              "The serial number is picked at the sale",
+              "Changing a price needs permission or a supervisor to authorize it"
+            ]
+          },
+          {
+            "imagen": "caja-movil.webp",
+            "tipo": "movil",
+            "grupo": "Sell and close the day",
+            "ancho": 488,
+            "alto": 718,
+            "titulo": "The same register, on a phone",
+            "texto": "When there is a line, someone else can charge from their phone against the same inventory.",
+            "puntos": [
+              "Same catalog and same prices",
+              "The sale goes into that store’s daily close",
+              "It opens in the browser, with nothing to install"
+            ]
+          },
+          {
+            "imagen": "facturas.webp",
+            "tipo": "desktop",
+            "grupo": "Sell and close the day",
+            "ancho": 2852,
+            "alto": 1436,
+            "titulo": "Each store with its own numbering",
+            "texto": "Invoices carry the series of the branch that issued them, so you know where each one came from.",
+            "puntos": [
+              "Which ones are paid and how much is left on the rest",
+              "Tax document status on the same row",
+              "A billing point for each branch"
+            ]
+          },
+          {
+            "imagen": "cierre.webp",
+            "tipo": "desktop",
+            "grupo": "Sell and close the day",
+            "ancho": 2852,
+            "alto": 1436,
+            "titulo": "The store’s day, in one email",
+            "texto": "At closing, the store sends the summary with one button and you read it wherever you are.",
+            "puntos": [
+              "Total sold and profit",
+              "How much came in by each payment method",
+              "The last 14 days of sales to compare"
+            ]
+          },
+          {
+            "imagen": "cierre-reporte.webp",
+            "tipo": "desktop",
+            "grupo": "Sell and close the day",
+            "ancho": 2852,
+            "alto": 1436,
+            "titulo": "The daily close, in writing",
+            "texto": "The day’s report as a PDF, with what was sold and how it was paid at that branch.",
+            "puntos": [
+              "Cash and credit sales, and what came in by each payment method",
+              "Every product sold, with its quantity and total",
+              "Pull up the one for any earlier date"
+            ]
+          },
+          {
+            "imagen": "promocion.webp",
+            "tipo": "desktop",
+            "grupo": "Your customers and your team",
+            "ancho": 2852,
+            "alto": 1436,
+            "titulo": "A promotion for those who care",
+            "texto": "Pick customers by what they bought, by date or by province, and see how many will receive it.",
+            "puntos": [
+              "It never repeats an email address",
+              "It reminds you when it is time to send it again",
+              "Nothing goes out until you send it"
+            ]
+          },
+          {
+            "imagen": "correo.webp",
+            "tipo": "desktop",
+            "grupo": "Your customers and your team",
+            "ancho": 2852,
+            "alto": 1436,
+            "titulo": "What your customer receives",
+            "texto": "An email with your logo, the products you picked and their price.",
+            "puntos": [
+              "The price stays as it was when you built the promotion",
+              "Easy to read on a phone",
+              "Anyone who wants out can unsubscribe on their own"
+            ]
+          },
+          {
+            "imagen": "documentos.webp",
+            "tipo": "desktop",
+            "grupo": "Your customers and your team",
+            "ancho": 2852,
+            "alto": 1436,
+            "titulo": "Your documents, already filled in",
+            "texto": "Write the template once and the system completes it with the customer and sale details.",
+            "puntos": [
+              "Letters, certificates, contracts or whatever you use",
+              "Download it as a PDF",
+              "What you issue is kept exactly as it went out"
+            ]
+          },
+          {
+            "imagen": "usuarios.webp",
+            "tipo": "desktop",
+            "grupo": "Your customers and your team",
+            "ancho": 2852,
+            "alto": 1436,
+            "titulo": "Everyone at their own store",
+            "texto": "Give each person a role and the branches where they work.",
+            "puntos": [
+              "Store manager, cashier, salesperson, stockroom or accountant",
+              "One or several branches, with a home branch",
+              "Invoices and reports are limited to those stores"
+            ]
+          },
+          {
+            "imagen": "auditoria.webp",
+            "tipo": "desktop",
+            "grupo": "Your customers and your team",
+            "ancho": 2852,
+            "alto": 1436,
+            "titulo": "Who did what, and where",
+            "texto": "A record of what happened across all your companies, on one list.",
+            "puntos": [
+              "User, action, date and IP address",
+              "Filter by company, person or type of action",
+              "Settle a question without relying on anyone’s memory"
+            ]
+          }
+        ]
       }
     },
     "gym": {
