@@ -15,7 +15,7 @@ const ENDPOINT = import.meta.env.PUBLIC_CATALOG_URL || 'https://panel.suitehub.n
 
 let _cache: any = null;
 
-/** Catálogo completo (ediciones, verticales, especiales, addons, meta). Cada vertical trae planes core y pro. */
+/** Catálogo completo (ediciones, verticales, especiales, addons, meta). Cada vertical trae su plan core. */
 export async function getCatalog(): Promise<any> {
   if (_cache) return _cache;
   try {
@@ -72,7 +72,7 @@ export async function getImplementacion(): Promise<{ precio: number; gratis_con_
 }
 
 /**
- * Verticales en el orden del catálogo. Cada uno trae `planes.core` y `planes.pro` con
+ * Verticales en el orden del catálogo. Cada uno trae `planes.core` con
  * `precio_mes`, `precio_anio` y `propio` (true = precio propio, no el de la edición).
  */
 export async function getVerticales(): Promise<any[]> {

@@ -92,7 +92,7 @@ npm run preview   # Sirve dist/ localmente
 ## Vocabulario
 
 - ❌ "tier", "plan" → ✅ **"edición"**. Las ediciones se nombran siempre completas: **Hub Lite · Hub Core · Hub Pro · Hub Enterprise** (nunca "Lite" o "Core" a secas).
-- ❌ "producto" para un vertical → ✅ **"vertical"** (HUB Taller, HUB Restaurant…). Cada vertical se vende como **HUB X** (línea Core) o **HUB X Pro** (línea Pro).
+- ❌ "producto" para un vertical → ✅ **"vertical"** (HUB Taller, HUB Restaurant…). Cada vertical se vende solo como **HUB X**, al precio de Hub Core. «HUB X Pro» se retiró el 2026-12-30.
 - HUB POS y HUB Restaurant son **dos verticales distintos** (food service ligero vs. full-service con salón), no versiones uno del otro.
 - ❌ "SaaS" → ✅ **"suite empresarial"** o **"plataforma de gestión"**
 

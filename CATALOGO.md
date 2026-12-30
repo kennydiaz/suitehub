@@ -23,23 +23,24 @@ Se nombran siempre completas: **Hub Lite · Hub Core · Hub Pro · Hub Enterpris
 
 **Multi-sucursal vive solo en Hub Enterprise.** Hub Lite, Hub Core y Hub Pro son de una sucursal.
 
-## 2. Verticales (eje vertical): dos precios por vertical
+## 2. Verticales (eje vertical): un solo precio por vertical
 
 | Presentación | Precio por defecto | Qué es |
 |---|---|---|
-| **HUB X** | **$48/mes · $480/año** (línea Core) | El vertical sobre la edición Hub Core |
-| **HUB X Pro** | **$64/mes · $640/año** (línea Pro) | El vertical sobre la edición Hub Pro |
+| **HUB X** | **$48/mes · $480/año** (línea Core) | El vertical con todas sus funciones |
+
+«HUB X Pro» se retiró el 2026-12-30: ningún producto tenía funciones reservadas para esa línea.
 
 Verticales en catálogo (17): Taller · Carwash · POS · Restaurant · Market · Boutique · Pet · Salon · Clinic · Gym · Clean · Inmobiliaria · Hotel · Phone · Ship · Traffic · Time (el hardware se cotiza aparte). Time es el único que no sigue las ediciones: se cobra por empleados activos.
 
-- **Precio propio opcional (desde 2026-09-15)**: en el panel cada vertical puede tener su precio en la línea Core, en la Pro o en las dos. Vacío = sigue la edición. El JSON lo marca con `planes.core.propio` / `planes.pro.propio`.
-- Sin grupos, sin deltas, sin módulos especiales. Nunca "HUB X Lite".
+- **Precio propio opcional (desde 2026-09-15)**: en el panel cada vertical puede tener su propio precio. Vacío = sigue a Hub Core. El JSON lo marca con `planes.core.propio`.
+- Sin grupos, sin deltas, sin módulos especiales. Nunca "HUB X Lite" ni "HUB X Pro".
 - HUB POS (food service ligero) y HUB Restaurant (full-service con salón y mesas) son dos verticales distintos que comparten base.
 - Un vertical con varias sucursales → **Hub Enterprise ($196)**, que incluye cualquier vertical.
 - Casos reales publicados: HUB Taller (QS Express, La Chorrera) y HUB Clean (Clean Factory, Panamá).
 - Fuera del catálogo: HUB Kiosko (módulo de HUB POS).
 
-Cambiar Hub Core o Hub Pro en el panel mueve a la vez todos los verticales que **no** tienen precio propio en esa línea.
+Cambiar Hub Core en el panel mueve a la vez todos los verticales que **no** tienen precio propio.
 
 ## 2b. Productos independientes: no siguen las ediciones
 
@@ -67,9 +68,9 @@ El PAC de facturación electrónica lo contrata y paga el cliente directo a su P
 
 - **Edición** (no "tier", no "plan"): Hub Lite / Hub Core / Hub Pro / Hub Enterprise.
 - **Vertical** (no "producto"): HUB Taller, HUB Restaurant…
-- **HUB X / HUB X Pro**: las dos únicas presentaciones de un vertical.
+- **HUB X**: la única presentación de un vertical.
 - **Suite empresarial** o **plataforma de gestión** (no "SaaS").
-- SKU: `HUB-{VERTICAL}-{CORE|PRO}-{MENSUAL|ANUAL}`.
+- SKU: `HUB-{VERTICAL}-CORE-{MENSUAL|ANUAL}`.
 
 ## 5. Pendientes
 
