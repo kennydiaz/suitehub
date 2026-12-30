@@ -3,6 +3,11 @@ import { MOSTRAR_RAZON_SOCIAL, rs } from '../../config/razon-social';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import instalaciones from '../../data/instalaciones.json';
 import { enlaceVertical } from '../../lib/presentaciones';
+import marca from '../../data/brand.json';
+import Cinta from '../../components/portada/Cinta.astro';
+import Escena from '../../components/portada/Escena.astro';
+import Manzana from '../../components/portada/Manzana.astro';
+import RecorridoPantallas from '../../components/portada/RecorridoPantallas.astro';
 
 const verticals = [
   { key: 'taller',     name: 'HUB Workshop',    desc: 'Auto repair shops',         icon: 'fa-screwdriver-wrench' },
@@ -94,10 +99,41 @@ const enlace = Object.fromEntries(
   await Promise.all(verticals.map(async (v) => [v.key, await enlaceVertical(v.key, 'en')])),
 );
 
+const color = (k: string) => (marca.products as any)[k].color as string;
+const available = verticals.filter((v) => !v.desarrollo);
+const inDevelopment = verticals.filter((v) => v.desarrollo);
+
+// Buildings in the diorama that already have a product. The clinic is in development: no marker.
+const spots = [
+  { key: 'restaurant', x: 17, y: 41, nombre: 'Restaurant' },
+  { key: 'boutique',   x: 31, y: 33, nombre: 'Store' },
+  { key: 'taller',     x: 43, y: 36, nombre: 'Repair shop' },
+  { key: 'hotel',      x: 87, y: 36, nombre: 'Hotel' },
+  { key: 'gym',        x: 68, y: 68, nombre: 'Gym' },
+  { key: 'carwash',    x: 36, y: 69, nombre: 'Car wash' },
+  { key: 'salon',      x: 50.5, y: 82, nombre: 'Salon' },
+].map((p) => ({ ...p, href: enlace[p.key], color: color(p.key) }));
+
+// The scroll tour. Each line only says what the product does today.
+const steps = [
+  { slug: 'pos', oficio: 'Restaurants, bars and food trucks', imagen: 'mesas.webp', movil: 'movil.webp', foco: '20% 60%',
+    titulo: 'Every table at a glance', texto: 'How much each table owes, who is serving it and what is left to charge. From there you send orders to the kitchen, split the bill and take payment.' },
+  { slug: 'market', oficio: 'Minimarkets and supermarkets', imagen: 'pos.webp', foco: '90% 80%',
+    titulo: 'Scan, weigh and charge', texto: 'Barcodes, sales by weight with a scale, and your best sellers one tap away.' },
+  { slug: 'salon', oficio: 'Beauty salons and barbershops', imagen: 'agenda.webp', movil: 'movil.webp', foco: '60% 40%',
+    titulo: 'A schedule for every stylist', texto: 'Clients book online and only see open slots. You see the whole day, person by person.' },
+  { slug: 'taller', oficio: 'Auto repair shops', imagen: 'tablero.webp', movil: 'movil.webp', foco: '55% 70%',
+    titulo: 'Every car, at its stage', texto: 'From check-in to delivery, with the plate, the mechanic and what still needs approval. The invoice comes from the same order.' },
+  { slug: 'gym', oficio: 'Gyms and CrossFit boxes', imagen: 'checkin.webp', movil: 'movil.webp', foco: '40% 40%',
+    titulo: 'The door knows who is up to date', texto: 'At check-in, the system reviews the membership, payments, plan hours and medical certificate.' },
+  { slug: 'ship', oficio: 'Parcel and last-mile delivery', imagen: 'despacho.webp', movil: 'ruta-dia.webp', foco: '45% 60%',
+    titulo: 'Know who has every package', texto: 'Dispatch by zone, and the driver records the delivery on their phone, with a photo and a name, even without signal.' },
+].map((p) => ({ ...p, nombre: verticals.find((v) => v.key === p.slug)!.name, color: color(p.slug), href: enlace[p.slug] }));
+
 const stats = [
   { num: '+50',  label: 'Active SMBs (Panama)' },
   { num: '5',    label: 'Target countries (PA · US · VE · ES · CO)' },
-  { num: '15',   label: 'Specialized verticals' },
+  { num: String(available.length), label: 'Verticals available' },
   { num: '<24h', label: 'Support response time' },
 ];
 
@@ -109,91 +145,32 @@ const stats = [
   <!-- HERO -->
   <section class="relative overflow-hidden">
     <div class="aurora" aria-hidden="true"></div>
-    <div class="absolute inset-0 bg-grid pointer-events-none" aria-hidden="true"></div>
-    <div class="absolute inset-x-0 top-0 h-[600px] bg-radial-brand pointer-events-none" aria-hidden="true"></div>
-
-    <div class="wrap relative section">
-      <div class="grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">
-        <div class="animate-fade-up">
-          <span class="eyebrow">
-            <i class="fa-solid fa-bolt mr-1"></i> Software for SMBs · PA · US · VE · ES · CO
-          </span>
-          <h1 class="text-4xl sm:text-5xl lg:text-6xl font-display font-bold leading-[1.05] tracking-tight">
-            The system<br/>
-            <span class="text-gradient">that grows</span><br/>
-            with your business.
+    <div class="wrap relative pt-14 lg:pt-0">
+      <div class="lg:min-h-[min(calc(100vh-5rem),820px)] flex flex-col lg:justify-center">
+        <div class="relative z-10 max-w-xl animate-fade-up">
+          <h1 class="text-[2.75rem] sm:text-6xl xl:text-7xl font-display font-bold leading-[1.02] tracking-tight">
+            The system <span class="text-gradient whitespace-nowrap">that grows</span> with your business.
           </h1>
-          <p class="mt-6 text-lg text-ink-300 max-w-xl leading-relaxed">
-            Business management software for small businesses in <strong class="text-white">Panama, USA, Venezuela, Spain, and Colombia</strong>.
-            E-invoicing for your country, multiple branches, automated tasks, and a REST API.
-            <span class="text-brand-300">From $24/month.</span>
+          <p class="mt-6 text-lg text-ink-200 max-w-md leading-relaxed">
+            Sell, take payments and issue e-invoices with a system built for your trade.
+            <span class="text-white font-semibold">From $24/month.</span>
           </p>
-
-          <div class="mt-5 inline-flex items-center gap-2 text-xs px-3 py-1.5 rounded-full bg-brand-500/10 border border-brand-500/20 text-brand-300">
-            <i class="fa-solid fa-globe"></i>
-            Available in <strong class="text-white">English</strong> and <strong class="text-white">Spanish</strong>
-          </div>
-
           <div class="mt-8 flex flex-col sm:flex-row gap-3">
-            <a href="https://wa.me/50766326006?text=Hello%2C%20I%27d%20like%20a%20demo"
-               target="_blank" rel="noopener" class="btn-primary text-base">
+            <a href="https://wa.me/50766326006?text=Hello%2C%20I%27d%20like%20a%20demo" target="_blank" rel="noopener" class="btn-primary text-base">
               <svg class="ico text-xl" aria-hidden="true"><use href="#i-whatsapp"></use></svg>
               Talk to our team
             </a>
-            <a href="/en/pricing" class="btn-secondary text-base">
-              See editions and pricing
-              <i class="fa-solid fa-arrow-right text-xs ml-1"></i>
-            </a>
+            <a href="#screens" class="btn-secondary text-base">See it inside <i class="fa-solid fa-arrow-down text-xs ml-1" aria-hidden="true"></i></a>
           </div>
-
-          <div class="mt-10 flex flex-wrap items-center gap-6 text-sm text-ink-400">
-            <div class="flex items-center gap-2">
-              <i class="fa-solid fa-shield-halved text-emerald-400"></i>
-              Electronic invoicing
-            </div>
-            <div class="flex items-center gap-2">
-              <i class="fa-solid fa-clock text-brand-400"></i>
-              Ready in 24 hours
-            </div>
-            <div class="flex items-center gap-2">
-              <i class="fa-solid fa-headset text-brand-400"></i>
-              EN / ES support
-            </div>
-          </div>
+          <p class="mt-8 text-sm text-ink-300">Panama, USA, Venezuela, Spain and Colombia · Support in English and Spanish</p>
         </div>
-
-        <!-- Visual: illustration of the SuiteHub office -->
-        <div class="relative animate-fade-in" style="perspective:1200px;">
-          <!-- Glow orb -->
-          <div class="absolute -inset-10 bg-brand-600/20 rounded-full blur-3xl" aria-hidden="true"></div>
-
-          <div id="hero-tilt" class="tilt relative browser-mock">
-            <img src="/images/suitehub-hero.webp" alt="Illustration of the SuiteHub office with the team at work"
-                 width="1200" height="896" fetchpriority="high"
-                 class="w-full block" />
-          </div>
-
-          <!-- Floating pill: e-invoicing -->
-          <div class="absolute -top-4 -right-2 sm:-right-5 card-glass px-3.5 py-2 flex items-center gap-2 shadow-2xl">
-            <i class="fa-solid fa-receipt text-emerald-400"></i>
-            <span class="text-xs font-medium">Electronic invoice with CUFE</span>
-          </div>
-
-          <!-- Floating pill: live -->
-          <div class="absolute -bottom-5 left-3 sm:-left-5 card-glass px-4 py-2.5 flex items-center gap-3 shadow-2xl">
-            <span class="relative flex h-2 w-2">
-              <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
-              <span class="relative inline-flex rounded-full h-2 w-2 bg-emerald-500"></span>
-            </span>
-            <span class="text-xs font-medium">+50 businesses invoicing today</span>
-          </div>
-        </div>
+        <Escena alt="Illustration of the SuiteHub office with the team at work" />
       </div>
 
-      <div class="reveal mt-20 lg:mt-28 grid grid-cols-2 lg:grid-cols-4 gap-px bg-white/5 rounded-2xl overflow-hidden border border-white/5">
+      <div class="relative z-10 reveal mt-8 lg:mt-0 mb-20 grid grid-cols-2 lg:grid-cols-4 gap-px bg-white/5 rounded-2xl overflow-hidden border border-white/5">
         {stats.map((s, i) => (
           <div class={`reveal reveal-delay-${i + 1} bg-navy-950 p-6 lg:p-8 text-center`}>
-            <div class="text-3xl lg:text-4xl font-display font-bold text-white tabular-nums" data-countup={s.num}>{s.num}</div>
+            <div class="text-3xl lg:text-4xl font-display font-bold text-white tabular-nums">{s.num}</div>
             <div class="text-xs uppercase tracking-wider text-ink-400 mt-2">{s.label}</div>
           </div>
         ))}
@@ -210,23 +187,29 @@ const stats = [
           Your business and the one next door, <span class="text-gradient">on the same system.</span>
         </h2>
         <p class="mt-5 text-ink-300 leading-relaxed">
-          A restaurant, a repair shop, a salon, a store, a clinic and a hotel all work differently,
+          A restaurant, a repair shop, a salon, a store and a hotel all work differently,
           and each one runs its own version of SuiteHub. Underneath, it is the same engine: sales,
           inventory, electronic invoicing and reports in one place.
         </p>
       </div>
 
-      <figure class="reveal max-w-5xl mx-auto">
-        <img src="/images/suitehub-ecosistema.webp"
-             alt="Illustration of a block of businesses (restaurant, store, repair shop, salon, clinic, gym and hotel) connected to the SuiteHub system"
-             width="1200" height="670" loading="lazy" decoding="async"
-             class="w-full block rounded-2xl border border-white/10 shadow-2xl" />
-      </figure>
+      <Manzana puntos={spots} alt="Illustration of a block of businesses (restaurant, store, repair shop, salon, clinic, gym and hotel) connected to the SuiteHub system" />
 
       <p class="text-center mt-8 text-sm text-ink-400">
-        There is a version for every trade.
+        Tap a building to see its version.
         <a href="/en/verticals" class="text-brand-400 hover:text-brand-300 font-medium">See the verticals</a>.
       </p>
+    </div>
+  </section>
+
+  <!-- SCREENS ON SCROLL -->
+  <section id="screens" class="pt-20 pb-20 sm:pt-28 lg:pb-0 border-t border-white/5 scroll-mt-20">
+    <div class="wrap">
+      <div class="max-w-2xl mb-14 lg:mb-0">
+        <h2 class="text-3xl sm:text-4xl lg:text-5xl font-display font-bold">See it <span class="text-gradient">at work.</span></h2>
+        <p class="mt-5 text-ink-300 leading-relaxed">Real screens with sample data, shown in Spanish. Scroll to see how it changes by business.</p>
+      </div>
+      <RecorridoPantallas pasos={steps} ver="Explore" pantallaDe="Screenshot of" />
     </div>
   </section>
 
@@ -267,21 +250,25 @@ const stats = [
           A version <span class="text-gradient">for every business.</span>
         </h2>
         <p class="mt-5 text-ink-300 leading-relaxed">
-          A repair shop doesn't run like a restaurant or a clinic.
-          Each vertical is SuiteHub adjusted to one type of business, with its own terms and steps, and you can start using it on day one.
+          A repair shop doesn't run like a restaurant or a hotel.
+          Each vertical is SuiteHub adjusted to one type of business, with its own terms and steps.
         </p>
       </div>
 
       <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4">
-        {verticals.map((v, i) => (
+        {available.map((v, i) => (
           <a href={enlace[v.key]}
              class={`reveal reveal-delay-${(i % 4) + 1} group lift card-glass p-5 hover:border-brand-500/30 hover:bg-white/[0.05] transition-all`}>
             <img src={`/images/products/${v.key}/badge.svg`} alt={v.name} width="48" height="48" class="w-12 h-12 mb-4 group-hover:scale-110 transition-transform" loading="lazy" />
             <h3 class="text-base font-display font-semibold mb-1">{v.name}</h3>
             <p class="text-xs text-ink-400">{v.desc}</p>
-            {v.desarrollo && <span class="inline-block mt-2 text-[9px] uppercase tracking-wider font-bold text-amber-300 bg-amber-300/10 border border-amber-300/30 rounded-full px-2 py-0.5 whitespace-nowrap">In development</span>}
           </a>
         ))}
+      </div>
+
+      <div class="mt-10 flex flex-wrap items-center justify-center gap-x-5 gap-y-3 text-sm text-ink-400">
+        <span class="text-[10px] uppercase tracking-wider font-bold text-amber-300 bg-amber-300/10 border border-amber-300/30 rounded-full px-2.5 py-1">In development</span>
+        {inDevelopment.map((v) => <a href={enlace[v.key]} class="hover:text-white transition-colors">{v.name}</a>)}
       </div>
 
       <div class="text-center mt-12">
@@ -306,17 +293,7 @@ const stats = [
         </p>
       </div>
 
-      <ul class="flex flex-wrap justify-center gap-5 sm:gap-6 max-w-5xl mx-auto">
-        {clients.map((c, i) => (
-          <li class={`reveal reveal-delay-${(i % 4) + 1} text-center`}>
-            <div class="w-32 h-20 sm:w-36 sm:h-24 rounded-2xl bg-white p-3.5 flex items-center justify-center">
-              <img src={c.logo} alt={c.name} width="144" height="96" loading="lazy" class="max-h-full max-w-full object-contain" />
-            </div>
-            <div class="mt-2.5 text-xs font-medium text-ink-200">{c.name}</div>
-            <div class="text-[11px] text-ink-500">{c.sector}</div>
-          </li>
-        ))}
-      </ul>
+      <Cinta clientes={clients} />
 
       <div class="max-w-2xl mx-auto mt-14">
         {testimonials.map((t, i) => (
@@ -384,53 +361,5 @@ const stats = [
       </div>
     </div>
   </section>
-
-  <!-- Micro-interactions: count-up · hero tilt -->
-  <script is:inline>
-    (function () {
-      const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-
-      /* Count-up on stats */
-      const counters = document.querySelectorAll('[data-countup]');
-      if (counters.length && !reduce && 'IntersectionObserver' in window) {
-        counters.forEach((el) => {
-          const m = (el.dataset.countup || '').match(/^(\D*)(\d+)(.*)$/);
-          if (m) el.textContent = m[1] + '0' + m[3];
-        });
-        const obs = new IntersectionObserver((entries) => {
-          entries.forEach((e) => {
-            if (!e.isIntersecting) return;
-            obs.unobserve(e.target);
-            const el = e.target;
-            const raw = el.dataset.countup;
-            const m = raw.match(/^(\D*)(\d+)(.*)$/);
-            if (!m) { el.textContent = raw; return; }
-            const pre = m[1], target = parseInt(m[2], 10), suf = m[3];
-            const dur = 1100, t0 = performance.now();
-            (function tick(now) {
-              const p = Math.min((now - t0) / dur, 1);
-              const eased = 1 - Math.pow(1 - p, 3);
-              el.textContent = pre + Math.round(target * eased) + suf;
-              if (p < 1) requestAnimationFrame(tick); else el.textContent = raw;
-            })(t0);
-          });
-        }, { threshold: 0.4 });
-        counters.forEach((el) => obs.observe(el));
-      }
-
-      /* Hero 3D tilt (fine pointer only, no reduced-motion) */
-      const tilt = document.getElementById('hero-tilt');
-      if (tilt && !reduce && window.matchMedia('(pointer: fine)').matches) {
-        const max = 6;
-        tilt.addEventListener('mousemove', (ev) => {
-          const r = tilt.getBoundingClientRect();
-          const px = (ev.clientX - r.left) / r.width - 0.5;
-          const py = (ev.clientY - r.top) / r.height - 0.5;
-          tilt.style.transform = 'rotateY(' + (px * max) + 'deg) rotateX(' + (-py * max) + 'deg)';
-        });
-        tilt.addEventListener('mouseleave', () => { tilt.style.transform = ''; });
-      }
-    })();
-  </script>
 
 </BaseLayout>

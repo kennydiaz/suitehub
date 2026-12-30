@@ -1,0 +1,97 @@
+---
+/**
+ * Escena — el diorama de la oficina, sin marco y fundido con el fondo del héroe.
+ * La imagen es la misma de siempre: los letreros de neón, los charcos y la lluvia se animan
+ * con capas encima. Las posiciones van en % de la imagen (1200×896).
+ */
+interface Props { alt: string }
+const { alt } = Astro.props;
+const luces = [
+  // x, y, ancho, color, animación, retraso
+  { x: 9.5, y: 12, w: 26, c: '45,212,255', a: 'pulso', d: 0 },
+  { x: 23.5, y: 9, w: 12, c: '244,114,182', a: 'parpadeo', d: 1.2 },
+  { x: 70, y: 4, w: 26, c: '236,72,153', a: 'pulso', d: 2.1 },
+  { x: 90.5, y: 15, w: 24, c: '217,70,239', a: 'parpadeo', d: 3.4 },
+  { x: 3, y: 27, w: 12, c: '45,212,255', a: 'pulso', d: 1.7 },
+  { x: 97, y: 28, w: 12, c: '96,165,250', a: 'pulso', d: .8 },
+  { x: 27, y: 50, w: 26, c: '255,190,92', a: 'pulso', d: .4 },
+  { x: 13, y: 77, w: 24, c: '45,212,255', a: 'pulso', d: 0 },
+  { x: 92, y: 70, w: 24, c: '236,72,153', a: 'parpadeo', d: 3.4 },
+  { x: 29, y: 89, w: 24, c: '255,190,92', a: 'pulso', d: .4 },
+];
+---
+<div class="escena" data-escena>
+  <div class="escena-capa" data-escena-capa>
+    <img src="/images/suitehub-hero.webp" alt={alt} width="1200" height="896" fetchpriority="high" />
+    <div aria-hidden="true">
+      {luces.map((l) => (
+        <span class={`luz ${l.a}`} style={`left:${l.x}%;top:${l.y}%;width:${l.w}%;--c:${l.c};animation-delay:-${l.d}s`}></span>
+      ))}
+    </div>
+    <canvas class="lluvia" data-lluvia aria-hidden="true"></canvas>
+  </div>
+</div>
+
+<style>
+  .escena { position: relative; margin: 0 -1.25rem; }
+  .escena-capa {
+    position: relative; aspect-ratio: 1200 / 896; will-change: transform;
+    -webkit-mask-image: linear-gradient(transparent, #000 18%, #000 74%, transparent); mask-image: linear-gradient(transparent, #000 18%, #000 74%, transparent);
+  }
+  .escena img, .lluvia { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+  @media (min-width: 1024px) {
+    .escena { position: absolute; margin: 0; right: calc(50% - 50vw); top: 50%; width: min(70vw, 1320px); transform: translateY(-50%); }
+    .escena-capa {
+      -webkit-mask-image: linear-gradient(90deg, transparent 2%, #000 34%), linear-gradient(transparent, #000 14%, #000 76%, transparent 98%);
+      mask-image: linear-gradient(90deg, transparent 2%, #000 34%), linear-gradient(transparent, #000 14%, #000 76%, transparent 98%);
+      -webkit-mask-composite: source-in; mask-composite: intersect;
+    }
+  }
+  .luz {
+    position: absolute; aspect-ratio: 1; transform: translate(-50%, -50%); mix-blend-mode: screen; pointer-events: none;
+    background: radial-gradient(circle, rgba(var(--c), .55), rgba(var(--c), .16) 38%, transparent 68%);
+  }
+  .pulso { animation: pulso 5.5s ease-in-out infinite; }
+  .parpadeo { animation: parpadeo 7s linear infinite; }
+  @keyframes pulso { 0%, 100% { opacity: .25; } 50% { opacity: .95; } }
+  @keyframes parpadeo { 0%, 58%, 63%, 66%, 100% { opacity: .75; } 60%, 64.5% { opacity: .1; } }
+  @media (prefers-reduced-motion: reduce) { .luz { animation: none; opacity: .4; } .lluvia { display: none; } }
+</style>
+
+<script is:inline>
+  (function () {
+    const esc = document.querySelector('[data-escena]');
+    if (!esc || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    const capa = esc.querySelector('[data-escena-capa]');
+    const cv = esc.querySelector('[data-lluvia]');
+    const cx = cv.getContext('2d');
+    let visible = false, mx = 0, my = 0, x = 0, y = 0, w = 0, h = 0, gotas = [];
+    const medir = () => {
+      w = cv.width = capa.clientWidth; h = cv.height = capa.clientHeight;
+      gotas = Array.from({ length: Math.round(w / 14) }, () => ({ x: Math.random() * w, y: Math.random() * h, l: 8 + Math.random() * 16, v: 7 + Math.random() * 7 }));
+    };
+    medir();
+    addEventListener('resize', medir);
+    if (matchMedia('(pointer: fine)').matches) addEventListener('pointermove', (e) => { mx = e.clientX / innerWidth - .5; my = e.clientY / innerHeight - .5; }, { passive: true });
+    function cuadro() {
+      if (!visible) return;
+      x += (mx - x) * .05; y += (my - y) * .05;
+      const s = Math.min(scrollY, 900);
+      capa.style.transform = `translate3d(${-x * 22}px,${-y * 14 + s * .12}px,0) scale(${1.02 + s * .00012})`;
+      cx.clearRect(0, 0, w, h);
+      cx.strokeStyle = 'rgba(190,220,255,.20)'; cx.beginPath();
+      for (const g of gotas) {
+        cx.moveTo(g.x, g.y); cx.lineTo(g.x - g.l * .14, g.y + g.l);
+        g.y += g.v; g.x -= g.v * .14;
+        if (g.y > h) { g.y = -g.l; g.x = Math.random() * w * 1.1; }
+      }
+      cx.stroke();
+      requestAnimationFrame(cuadro);
+    }
+    // Fuera de pantalla se detiene, para no gastar batería.
+    new IntersectionObserver(([en]) => {
+      const antes = visible; visible = en.isIntersecting;
+      if (visible && !antes) requestAnimationFrame(cuadro);
+    }).observe(esc);
+  })();
+</script>

@@ -1,0 +1,62 @@
+---
+/**
+ * Manzana — el diorama de la cuadra de negocios. Se endereza y crece al bajar, y cada local
+ * con producto disponible lleva su punto con enlace. Posiciones en % de la imagen (1200×670).
+ */
+interface Punto { x: number; y: number; nombre: string; href: string; color: string }
+interface Props { alt: string; puntos: Punto[] }
+const { alt, puntos } = Astro.props;
+---
+<div class="manzana" data-manzana>
+  <figure>
+    <img src="/images/suitehub-ecosistema.webp" alt={alt} width="1200" height="670" loading="lazy" decoding="async" />
+    <span class="nucleo" aria-hidden="true"></span>
+    <span class="nucleo n2" aria-hidden="true"></span>
+    {puntos.map((p, i) => (
+      <a href={p.href} class="punto" style={`left:${p.x}%;top:${p.y}%;--c:${p.color};--i:${i}`}>
+        <i aria-hidden="true"></i><span>{p.nombre}</span>
+      </a>
+    ))}
+  </figure>
+</div>
+
+<style>
+  .manzana { perspective: 1400px; }
+  figure {
+    position: relative; margin: 0; border-radius: 1.5rem; overflow: hidden; border: 1px solid rgba(255,255,255,.1);
+    box-shadow: 0 50px 120px -40px rgba(21,130,245,.45);
+    transform: rotateX(calc((1 - var(--p, 1)) * 24deg)) scale(calc(.86 + var(--p, 1) * .14)); transform-origin: 50% 100%; will-change: transform;
+  }
+  img { display: block; width: 100%; height: auto; }
+  .nucleo {
+    position: absolute; left: 50.6%; top: 47%; width: 34%; aspect-ratio: 2 / 1; border-radius: 50%; border: 2px solid rgba(94,234,255,.75);
+    transform: translate(-50%, -50%) scale(.2); opacity: 0; animation: onda 4.5s ease-out infinite; mix-blend-mode: screen;
+  }
+  .n2 { animation-delay: 2.25s; }
+  @keyframes onda { 0% { transform: translate(-50%, -50%) scale(.2); opacity: .9; } 100% { transform: translate(-50%, -50%) scale(2.3); opacity: 0; } }
+  .punto {
+    position: absolute; transform: translate(-50%, -50%); display: flex; align-items: center; gap: .45rem; min-width: 28px; min-height: 28px; justify-content: center;
+    padding: .35rem .75rem .35rem .55rem; border-radius: 99px; background: rgba(6,20,36,.82); border: 1px solid rgba(255,255,255,.2);
+    color: #fff; font-size: .78rem; font-weight: 600; white-space: nowrap; transition: transform .25s, background .25s;
+  }
+  .punto i { width: 9px; height: 9px; border-radius: 50%; background: var(--c); box-shadow: 0 0 0 0 var(--c); animation: latido 2.8s infinite; animation-delay: calc(var(--i) * .35s); }
+  .punto:hover, .punto:focus-visible { transform: translate(-50%, -50%) scale(1.1); background: var(--c); }
+  .punto:hover i { background: #fff; }
+  @keyframes latido { 0% { box-shadow: 0 0 0 0 var(--c); } 70%, 100% { box-shadow: 0 0 0 11px transparent; } }
+  @media (max-width: 767px) {
+    .punto { padding: 0; background: none; border: 0; } .punto span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+    .punto i { width: 13px; height: 13px; border: 2px solid #fff; }
+  }
+  @media (prefers-reduced-motion: reduce) { figure { transform: none; } .nucleo { display: none; } .punto i { animation: none; } }
+</style>
+
+<script is:inline>
+  (function () {
+    const m = document.querySelector('[data-manzana]');
+    if (!m || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    let pide = false;
+    const poner = () => { pide = false; const t = m.getBoundingClientRect().top; m.style.setProperty('--p', Math.max(0, Math.min(1, (innerHeight - t) / (innerHeight * .8))).toFixed(3)); };
+    addEventListener('scroll', () => { if (!pide) { pide = true; requestAnimationFrame(poner); } }, { passive: true });
+    poner();
+  })();
+</script>

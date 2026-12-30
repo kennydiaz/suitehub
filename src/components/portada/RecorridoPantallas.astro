@@ -1,0 +1,99 @@
+---
+/**
+ * RecorridoPantallas — las pantallas reales cambian al bajar. En escritorio el marco queda fijo
+ * y el texto corre a la izquierda; en el teléfono cada paso lleva su propia pantalla.
+ * Las capturas son las de cada producto en /images/products/<slug>/: al rehacerlas, cambian aquí.
+ */
+interface Paso { slug: string; nombre: string; color: string; oficio: string; titulo: string; texto: string; imagen: string; movil?: string; href: string; foco?: string }
+interface Props { pasos: Paso[]; ver: string; pantallaDe: string }
+const { pasos, ver, pantallaDe } = Astro.props;
+const img = (p: Paso, f: string) => `/images/products/${p.slug}/${f}`;
+---
+<div class="recorrido" data-recorrido>
+  <ol class="pasos">
+    {pasos.map((p, i) => (
+      <li class:list={['paso', { activo: i === 0 }]} data-paso={i} style={`--c:${p.color}`}>
+        <div class="flex items-center gap-3 mb-4">
+          <img src={img(p, 'badge.svg')} alt="" width="44" height="44" class="w-11 h-11" loading="lazy" />
+          <div>
+            <div class="font-display font-bold text-white">{p.nombre}</div>
+            <div class="text-xs text-ink-400">{p.oficio}</div>
+          </div>
+        </div>
+        <h3 class="text-2xl sm:text-3xl font-display font-bold leading-tight">{p.titulo}</h3>
+        <p class="mt-3 text-ink-300 leading-relaxed">{p.texto}</p>
+        <a href={p.href} class="mt-5 inline-flex items-center gap-2 text-sm font-semibold text-brand-300 hover:text-white transition-colors">
+          {ver} {p.nombre} <i class="fa-solid fa-arrow-right text-xs" aria-hidden="true"></i>
+        </a>
+        <div class="reveal propia">
+          <img src={img(p, p.imagen)} alt={`${pantallaDe} ${p.nombre}`} width="2852" height="1436" loading="lazy" decoding="async" />
+        </div>
+      </li>
+    ))}
+  </ol>
+
+  <div class="fija" aria-hidden="true">
+    <div class="marco">
+      {pasos.map((p, i) => (
+        <div class="pantalla" data-pantalla={i} data-estado={i === 0 ? 'activa' : 'sigue'} style={`--c:${p.color}`}>
+          <div class="ventana">
+            <div class="barra"><span></span><span></span><span></span><b>{p.nombre}</b></div>
+            <div class="vista"><img src={img(p, p.imagen)} alt="" width="2852" height="1436" loading="lazy" decoding="async" style={`transform-origin:${p.foco ?? '50% 50%'}`} /></div>
+          </div>
+          {p.movil && <div class="telefono"><img src={img(p, p.movil)} alt="" width="488" height="718" loading="lazy" decoding="async" /></div>}
+        </div>
+      ))}
+    </div>
+    <div class="avance">{pasos.map((p, i) => <span data-avance={i} class:list={{ on: i === 0 }} style={`--c:${p.color}`}></span>)}</div>
+  </div>
+</div>
+
+<style>
+  .pasos { list-style: none; margin: 0; padding: 0; display: grid; gap: 4.5rem; }
+  .propia { margin-top: 1.75rem; border-radius: .85rem; overflow: hidden; border: 1px solid rgba(255,255,255,.12); box-shadow: 0 24px 60px -24px var(--c); }
+  .propia img { display: block; width: 100%; height: auto; }
+  .fija { display: none; }
+  @media (min-width: 1024px) {
+    .recorrido { display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 8fr); gap: 3.5rem; }
+    .pasos { gap: 0; }
+    .paso { min-height: 78vh; display: flex; flex-direction: column; justify-content: center; align-items: flex-start; opacity: .22; transition: opacity .5s; }
+    .paso.activo { opacity: 1; }
+    .propia { display: none; }
+    .fija { display: block; position: sticky; top: 5rem; height: calc(100vh - 5rem); }
+    .marco { position: absolute; inset: 0; perspective: 1600px; }
+    .pantalla { position: absolute; left: 0; right: 0; top: 50%; transform: translateY(-50%); transition: transform .9s cubic-bezier(.2,.8,.2,1), opacity .6s; will-change: transform, opacity; }
+    .pantalla[data-estado='sigue'] { opacity: 0; transform: translateY(12%) rotateX(-16deg) scale(.96); }
+    .pantalla[data-estado='pasada'] { opacity: 0; transform: translateY(-78%) rotateX(14deg) scale(.9); }
+    .ventana { border-radius: 1rem; overflow: hidden; background: #0b1c2e; border: 1px solid rgba(255,255,255,.14); box-shadow: 0 50px 110px -45px var(--c), 0 30px 70px -40px #000; }
+    .barra { display: flex; align-items: center; gap: .4rem; padding: .65rem .9rem; border-bottom: 1px solid rgba(255,255,255,.08); }
+    .barra span { width: .6rem; height: .6rem; border-radius: 50%; background: rgba(255,255,255,.2); }
+    .barra b { margin-left: .6rem; font-size: .72rem; font-weight: 500; color: #94a3b8; }
+    .vista { overflow: hidden; }
+    .vista img { display: block; width: 100%; height: auto; transform: scale(1.12); transition: transform 1.8s cubic-bezier(.2,.8,.2,1); }
+    [data-estado='activa'] .vista img { transform: scale(1); }
+    .telefono { position: absolute; right: -1.25rem; bottom: -3.5rem; width: 21%; padding: .35rem; border-radius: 1.4rem; background: #0b1c2e; border: 1px solid rgba(255,255,255,.2); box-shadow: 0 30px 60px -20px #000; transform: translateY(45%); opacity: 0; transition: transform .8s cubic-bezier(.2,.8,.2,1) 0s, opacity .4s; }
+    .telefono img { display: block; width: 100%; height: auto; border-radius: 1.1rem; }
+    [data-estado='activa'] .telefono { transform: none; opacity: 1; transition-delay: .35s; }
+    .avance { position: absolute; bottom: 5vh; left: 0; display: flex; gap: .5rem; }
+    .avance span { width: 1.4rem; height: 4px; border-radius: 9px; background: rgba(255,255,255,.15); transition: width .4s, background .4s; }
+    .avance .on { width: 3rem; background: var(--c); }
+  }
+  @media (prefers-reduced-motion: reduce) { .pantalla, .vista img, .telefono, .paso { transition: none !important; } [data-estado='activa'] .vista img { transform: none; } }
+</style>
+
+<script is:inline>
+  (function () {
+    const r = document.querySelector('[data-recorrido]');
+    if (!r || !('IntersectionObserver' in window)) return;
+    const pasos = [...r.querySelectorAll('[data-paso]')], pant = [...r.querySelectorAll('[data-pantalla]')], av = [...r.querySelectorAll('[data-avance]')];
+    const ir = (n) => {
+      pasos.forEach((p, i) => p.classList.toggle('activo', i === n));
+      pant.forEach((p, i) => { p.dataset.estado = i === n ? 'activa' : i < n ? 'pasada' : 'sigue'; });
+      av.forEach((p, i) => p.classList.toggle('on', i === n));
+      // La siguiente se pide antes de que haga falta.
+      pant[n + 1]?.querySelectorAll('img').forEach((im) => { im.loading = 'eager'; });
+    };
+    const obs = new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) ir(+e.target.dataset.paso); }), { rootMargin: '-50% 0px -50% 0px' });
+    pasos.forEach((p) => obs.observe(p));
+  })();
+</script>
