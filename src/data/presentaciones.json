@@ -6739,7 +6739,7 @@
             "texto": "Configura cada tablet o caja: cuál cobra, cuál solo toma pedidos, cuál imprime y dónde."
           }
         ],
-        "funciones_nota": "+ Una sola edición, con todas las funciones incluidas.",
+        "funciones_nota": "+ Usuarios y roles con PIN (administración, gerencia, caja, salón y cocina), promociones, cotizaciones, reportes para exportar a Excel y licencia gestionada por SuiteHub.",
         "hablemos": {
           "titulo": "Te lo montamos a la medida de tu restaurante.",
           "texto": "Cuéntanos cómo trabajas y armamos HUB Restaurant con tu menú, tus mesas y tu forma de cobrar. Y sin amarrarte a un contrato eterno."
@@ -6889,7 +6889,7 @@
         ],
         "funciones_eyebrow": "Everything it includes",
         "funciones_titulo": "HUB Restaurant features",
-        "funciones_nota": "+ One edition, with every feature included.",
+        "funciones_nota": "+ Users and roles with PIN (admin, manager, cashier, floor and kitchen), promotions, quotes, reports you can export to Excel and a license managed by SuiteHub.",
         "hablemos": {
           "titulo": "We set it up around the way your restaurant works.",
           "texto": "Tell us how you work and we'll set up HUB Restaurant with your menu, your tables and the way you take payment. No long contracts."
