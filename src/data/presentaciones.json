@@ -4765,58 +4765,73 @@
     "pro": {
       "slug": "pro",
       "nombre": "Hub Pro",
-      "publicado": false,
+      "publicado": true,
       "acento": "#7C3AED",
       "imagenes_base": "https://suitehub.net/images/products/pro/",
-      "version_imagenes": "",
+      "version_imagenes": "2026-12-30",
       "sitio": {
         "es": "https://suitehub.net/verticales/pro",
         "en": "https://suitehub.net/en/verticals/pro"
       },
-      "hero": null,
+      "hero": {
+        "imagen": "panel.webp",
+        "ancho": 2852,
+        "alto": 1436
+      },
       "es": {
         "titulo": "HUB Pro",
-        "tagline": "La edición de SuiteHub a la medida de tu negocio",
-        "intro": "El sistema con tu nombre, tus colores y tu logo. Programa lo que facturas cada mes, avisa por correo a quien te debe y conecta tu página web por API para recibir contactos y solicitudes.",
+        "tagline": "La edición de SuiteHub con tu marca, automatizaciones y API.",
+        "intro": "Cotizas, facturas, cobras y atiendes a tus clientes en un sistema que lleva tu nombre y tus colores. Lo que se repite cada mes queda programado, y tu página web se conecta por API.",
         "chips": [
           "🎨 Tu marca",
-          "🤖 Automatizaciones",
           "🧾 Facturas recurrentes",
+          "🤖 Avisos automáticos",
+          "🛠️ Servicio en campo",
           "🔌 API REST"
         ],
         "problema": "😩 ¿Tu operación creció y tu sistema actual se te quedó chico?",
-        "solucion": "😎 Hub Pro: el sistema se adapta a tu forma de trabajar",
-        "solucion_sub": "Tu marca en el sistema y en tus documentos, facturas recurrentes, avisos de cobro por correo, comisiones de tu equipo y una API con permisos por integración.",
+        "solucion": "😎 HUB Pro se adapta a tu forma de trabajar",
+        "solucion_sub": "Tu marca en el sistema y en tus documentos, facturas recurrentes, avisos de cobro, servicio en campo y una API con permisos por integración.",
         "funciones": [
           {
             "icono": "🎨",
             "titulo": "Tu propia marca",
-            "texto": "Tu nombre, tus colores y tu logo en el sistema, y tus facturas y cotizaciones con plantillas que puedes editar."
-          },
-          {
-            "icono": "🤖",
-            "titulo": "Automatizaciones por correo",
-            "texto": "Avisos de cobro a clientes con saldo vencido y resúmenes para gerencia. Cada envío se enciende o se apaga desde un solo tablero."
+            "texto": "Tu nombre, tus colores y tu logo en el sistema y en tus documentos"
           },
           {
             "icono": "🧾",
             "titulo": "Facturas recurrentes",
-            "texto": "Programas lo que cobras cada mes y la factura se crea sola, lista para que la revises y la emitas."
+            "texto": "La factura del mes se crea sola el día que toca"
+          },
+          {
+            "icono": "🤖",
+            "titulo": "Avisos automáticos",
+            "texto": "Cobros a clientes con saldo vencido y resúmenes para gerencia, por correo"
           },
           {
             "icono": "🔌",
             "titulo": "API REST",
-            "texto": "Registra contactos desde tu página web, importa clientes y abre solicitudes de soporte. Cada integración tiene su token y sus permisos."
+            "texto": "Prospectos, clientes y soporte, con un token y permisos por integración"
+          },
+          {
+            "icono": "🛠️",
+            "titulo": "Servicio en campo",
+            "texto": "Visitas, fotos, firma e informe, con un enlace para que el cliente siga su solicitud"
+          },
+          {
+            "icono": "📊",
+            "titulo": "Resultado y presupuesto",
+            "texto": "Si el mes cubrió sus gastos, y un tope para cada categoría"
           },
           {
             "icono": "👥",
             "titulo": "Personal y comisiones",
-            "texto": "Tu equipo, su asistencia y lo que gana cada quien por sus ventas."
+            "texto": "Asistencia, planilla y un fondo de comisiones por departamento"
           },
           {
-            "icono": "💬",
-            "titulo": "Envío por correo o WhatsApp",
-            "texto": "Manda facturas y cotizaciones por correo, o abre WhatsApp con el mensaje ya escrito."
+            "icono": "💵",
+            "titulo": "Cobros y factura electrónica DGI",
+            "texto": "Saldos por antigüedad, estados de cuenta y documento fiscal"
           }
         ],
         "beneficios": [
@@ -4827,54 +4842,342 @@
         ],
         "cierre": "Cotización por proyecto según tu negocio y los módulos que necesites.",
         "seo": {
-          "title": "HUB Pro: la edición de SuiteHub a la medida de tu negocio",
-          "description": "HUB Pro es la edición de SuiteHub con tu marca: facturas recurrentes, avisos de cobro por correo, comisiones de tu equipo y API REST con permisos por integración."
+          "title": "HUB Pro: el sistema de tu empresa, con tu marca",
+          "description": "Cotiza, factura, cobra y atiende con un sistema que lleva tu marca. Facturas recurrentes, avisos de cobro, servicio en campo, comisiones y API REST."
         },
-        "wa_text": "Hola, me interesa Hub Pro ⭐"
+        "wa_text": "Hola, me interesa Hub Pro ⭐",
+        "eyebrow": "La edición a la medida",
+        "titular": {
+          "antes": "El sistema de tu empresa, ",
+          "destacado": "con tu marca",
+          "despues": " y a tu manera"
+        },
+        "recorrido_titulo": "De la cotización al servicio terminado, pantalla por pantalla",
+        "funciones_eyebrow": "Lo que trae",
+        "funciones_titulo": "Lo que cambia cuando el sistema es tuyo",
+        "recorrido": [
+          {
+            "imagen": "panel.webp",
+            "tipo": "desktop",
+            "grupo": "Vender",
+            "ancho": 2852,
+            "alto": 1436,
+            "titulo": "Qué hago hoy",
+            "texto": "Al abrir ves cuánto facturaste, cuánto te deben y una lista de lo pendiente, con lo urgente arriba. Cada pendiente trae el botón para resolverlo.",
+            "puntos": [
+              "Lo facturado contra el mes anterior, con utilidad y margen",
+              "Facturas vencidas, solicitudes sin asignar y clientes que esperan respuesta",
+              "Un buscador que encuentra clientes, documentos y tareas"
+            ]
+          },
+          {
+            "imagen": "cotizacion.webp",
+            "tipo": "desktop",
+            "grupo": "Vender",
+            "ancho": 2852,
+            "alto": 1436,
+            "titulo": "La cotización, con su margen",
+            "texto": "Armas la cotización con tu catálogo y sabes cuánto ganas antes de enviarla. Cuando el cliente acepta, pasa a factura con un botón.",
+            "puntos": [
+              "El costo y el margen solo los ve administración, nunca el cliente",
+              "Se manda por correo, o se abre WhatsApp con el mensaje escrito",
+              "Puedes partir de una anterior y no empezar de cero"
+            ]
+          },
+          {
+            "imagen": "facturas.webp",
+            "tipo": "desktop",
+            "grupo": "Vender",
+            "ancho": 2852,
+            "alto": 1436,
+            "titulo": "Cada factura y en qué va",
+            "texto": "Cuáles se pagaron, cuáles tienen saldo y cuáles ya están autorizadas, en la misma lista.",
+            "puntos": [
+              "Estado de pago y estado fiscal, cada uno en su columna",
+              "Pagos parciales con el saldo que queda",
+              "PDF y envío desde la misma fila"
+            ]
+          },
+          {
+            "imagen": "recurrentes.webp",
+            "tipo": "desktop",
+            "grupo": "Vender",
+            "ancho": 2852,
+            "alto": 1436,
+            "titulo": "Lo que cobras cada mes, programado",
+            "texto": "Creas la plantilla una vez: cliente, líneas y día. Cuando toca, la factura se crea sola.",
+            "puntos": [
+              "Semanal, mensual, trimestral, semestral o anual",
+              "Si lleva factura electrónica, espera a que una persona la revise y la emita",
+              "Después sale por correo al contacto que recibe las facturas"
+            ]
+          },
+          {
+            "imagen": "cliente.webp",
+            "tipo": "desktop",
+            "grupo": "Vender",
+            "ancho": 2852,
+            "alto": 1436,
+            "titulo": "El cliente, completo",
+            "texto": "Cuánto le has facturado, cuánto te debe, qué tiene cotizado y con quién se habla de cada cosa.",
+            "puntos": [
+              "Un contacto para facturas, otro para cobros y otro para el servicio",
+              "Precios acordados con ese cliente",
+              "Grupos y sucursales para quienes tienen varias empresas"
+            ]
+          },
+          {
+            "imagen": "prospectos.webp",
+            "tipo": "desktop",
+            "grupo": "Vender",
+            "ancho": 2852,
+            "alto": 1436,
+            "titulo": "Los prospectos, sin perder ninguno",
+            "texto": "Quién preguntó, en qué etapa va y qué día toca volver a llamarlo.",
+            "puntos": [
+              "Valor en juego y seguimientos vencidos",
+              "De dónde llegó cada uno: web, referido o redes",
+              "Tu página web los puede registrar sola por la API"
+            ]
+          },
+          {
+            "imagen": "cobros.webp",
+            "tipo": "desktop",
+            "grupo": "Cobrar y controlar",
+            "ancho": 2852,
+            "alto": 1436,
+            "titulo": "Quién te debe y desde cuándo",
+            "texto": "El saldo de cada cliente, separado por lo que está al día y lo que ya venció.",
+            "puntos": [
+              "Vencido a 30, 60 o más días",
+              "Estado de cuenta en PDF, por correo o por WhatsApp",
+              "Un pago se reparte entre varias facturas, y los anticipos quedan a favor"
+            ]
+          },
+          {
+            "imagen": "resultado.webp",
+            "tipo": "desktop",
+            "grupo": "Cobrar y controlar",
+            "ancho": 2852,
+            "alto": 1436,
+            "titulo": "¿El mes ya cubrió sus gastos?",
+            "texto": "Lo que ganaste de lo facturado contra lo que gastaste, mes a mes.",
+            "puntos": [
+              "Cuánto falta para cubrir los gastos, o cuánto ya queda",
+              "Los meses que cubrieron y los que no, en la misma gráfica",
+              "Lo que va quedando en el año"
+            ]
+          },
+          {
+            "imagen": "presupuesto.webp",
+            "tipo": "desktop",
+            "grupo": "Cobrar y controlar",
+            "ancho": 2852,
+            "alto": 1436,
+            "titulo": "Un tope para cada gasto",
+            "texto": "Dices cuánto se puede gastar al mes en combustible, publicidad o herramientas, y ves cuánto queda.",
+            "puntos": [
+              "Avisa cuando una categoría se acerca a su tope",
+              "Los gastos que se repiten se registran solos",
+              "Tu equipo manda la foto de la factura desde el celular y la oficina la aprueba"
+            ]
+          },
+          {
+            "imagen": "comisiones.webp",
+            "tipo": "desktop",
+            "grupo": "Cobrar y controlar",
+            "ancho": 2852,
+            "alto": 1436,
+            "titulo": "Comisiones que salen de lo cobrado",
+            "texto": "A lo que cobraste en el mes se le restan los gastos fijos y un colchón. Del excedente, un porcentaje se reparte entre los departamentos.",
+            "puntos": [
+              "Tú defines el porcentaje, el colchón y la parte de cada departamento",
+              "El jefe reparte entre su gente",
+              "Queda anotado qué se pagó y a quién"
+            ]
+          },
+          {
+            "imagen": "tareas.webp",
+            "tipo": "desktop",
+            "grupo": "Atender y operar",
+            "ancho": 2852,
+            "alto": 1436,
+            "titulo": "El trabajo del día, ordenado",
+            "texto": "Lo que pidió un cliente y lo que se asignó en la oficina, en una sola lista: por aceptar, para hoy y para los próximos días.",
+            "puntos": [
+              "Responsable, hora de la visita y estado en cada fila",
+              "Aviso cuando un plazo está por vencerse",
+              "El día de cada técnico se manda por WhatsApp"
+            ]
+          },
+          {
+            "imagen": "tarea.webp",
+            "tipo": "desktop",
+            "grupo": "Atender y operar",
+            "ancho": 2852,
+            "alto": 1436,
+            "titulo": "Todo el servicio en una ficha",
+            "texto": "Qué se pidió, qué se encontró y qué se hizo, con la conversación con el cliente al lado.",
+            "puntos": [
+              "Notas internas separadas de lo que ve el cliente",
+              "Tiempo dedicado y servicios realizados",
+              "Informe del servicio en PDF"
+            ]
+          },
+          {
+            "imagen": "campo.webp",
+            "tipo": "movil",
+            "grupo": "Atender y operar",
+            "ancho": 488,
+            "alto": 718,
+            "titulo": "El técnico, desde su celular",
+            "texto": "Abre la tarea y tiene a mano lo del sitio: llamar, llegar, tomar fotos y cerrar.",
+            "puntos": [
+              "Dirección en Waze o en el mapa, y botón para avisar que llegó",
+              "Fotos y notas mientras trabaja",
+              "El cliente firma con el dedo al terminar"
+            ]
+          },
+          {
+            "imagen": "seguimiento.webp",
+            "tipo": "movil",
+            "grupo": "Atender y operar",
+            "ancho": 488,
+            "alto": 718,
+            "titulo": "El cliente ve en qué va",
+            "texto": "Con un enlace revisa su solicitud, sin crear cuenta ni llamar a la oficina.",
+            "puntos": [
+              "Estado, técnico y próximas visitas",
+              "Responde ahí mismo y su mensaje llega a la tarea",
+              "Al final descarga el informe y califica el servicio"
+            ]
+          },
+          {
+            "imagen": "inventario.webp",
+            "tipo": "desktop",
+            "grupo": "Atender y operar",
+            "ancho": 2852,
+            "alto": 1436,
+            "titulo": "Qué hay y qué se está acabando",
+            "texto": "Existencias, ubicación, costo y precio de cada producto.",
+            "puntos": [
+              "Aviso cuando algo baja del mínimo",
+              "Entradas, salidas y ajustes con su motivo",
+              "Compras a proveedores con su saldo pendiente"
+            ]
+          },
+          {
+            "imagen": "asistencia.webp",
+            "tipo": "desktop",
+            "grupo": "Atender y operar",
+            "ancho": 2852,
+            "alto": 1436,
+            "titulo": "Tu equipo, al día",
+            "texto": "La asistencia del mes en una sola vista, con permisos, vacaciones e incapacidades.",
+            "puntos": [
+              "Ficha de cada persona con sus documentos",
+              "Planilla por periodo",
+              "Constancias de trabajo desde una plantilla"
+            ]
+          },
+          {
+            "imagen": "marca.webp",
+            "tipo": "desktop",
+            "grupo": "A tu medida",
+            "ancho": 2852,
+            "alto": 1436,
+            "titulo": "El sistema con tu marca",
+            "texto": "Tu equipo entra y ve tu nombre, tu logo y tus colores. Te lo entregamos configurado.",
+            "puntos": [
+              "Tu logo en cotizaciones, facturas y estados de cuenta",
+              "Plantillas de documentos que puedes editar",
+              "Si manejas varias marcas, cada documento sale con la suya"
+            ]
+          },
+          {
+            "imagen": "automatizaciones.webp",
+            "tipo": "desktop",
+            "grupo": "A tu medida",
+            "ancho": 2852,
+            "alto": 1436,
+            "titulo": "Lo que sale solo",
+            "texto": "Avisos de cobro, facturas recurrentes y resúmenes para gerencia, en un solo tablero.",
+            "puntos": [
+              "Cada envío se enciende o se apaga por separado",
+              "Tú eliges qué clientes reciben avisos de cobro",
+              "Ves cuántos salieron, cuántos fallaron y cuándo toca el próximo"
+            ]
+          },
+          {
+            "imagen": "api.webp",
+            "tipo": "desktop",
+            "grupo": "A tu medida",
+            "ancho": 2852,
+            "alto": 1436,
+            "titulo": "Conectado con tu página web",
+            "texto": "Tu página o tus otros sistemas registran prospectos, importan clientes y abren solicitudes de soporte.",
+            "puntos": [
+              "Un token por integración, con sus propios permisos",
+              "Límite de llamadas por minuto",
+              "Lo revocas cuando quieras"
+            ]
+          }
+        ]
       },
       "en": {
         "titulo": "HUB Pro",
-        "tagline": "The SuiteHub edition that fits your business",
-        "intro": "The system with your name, your colors and your logo. Schedule what you bill every month, email customers who owe you, and connect your website through the API to receive leads and requests.",
+        "tagline": "The SuiteHub edition with your brand, automations and an API.",
+        "intro": "Quote, invoice, collect and serve your customers on a system that carries your name and your colors. What repeats every month is scheduled, and your website connects through the API.",
         "chips": [
           "🎨 Your brand",
-          "🤖 Automations",
           "🧾 Recurring invoices",
+          "🤖 Automatic reminders",
+          "🛠️ Field service",
           "🔌 REST API"
         ],
         "problema": "Has your business outgrown the system you're using?",
-        "solucion": "Hub Pro: the system adapts to the way you work",
-        "solucion_sub": "Your brand on the system and your documents, recurring invoices, payment reminders by email, team commissions and an API with permissions per integration.",
+        "solucion": "HUB Pro adapts to the way you work",
+        "solucion_sub": "Your brand on the system and your documents, recurring invoices, payment reminders, field service and an API with permissions per integration.",
         "funciones": [
           {
             "icono": "🎨",
             "titulo": "Your own brand",
-            "texto": "Your name, colors and logo on the system, and invoices and quotes with templates you can edit."
-          },
-          {
-            "icono": "🤖",
-            "titulo": "Email automations",
-            "texto": "Payment reminders for customers with overdue balances, and summaries for management. Turn each one on or off from a single dashboard."
+            "texto": "Your name, colors and logo on the system and on your documents"
           },
           {
             "icono": "🧾",
             "titulo": "Recurring invoices",
-            "texto": "Schedule what you bill every month and the invoice is created on its own, ready for you to review and issue."
+            "texto": "The monthly invoice creates itself on the day it is due"
+          },
+          {
+            "icono": "🤖",
+            "titulo": "Automatic reminders",
+            "texto": "Payment reminders for overdue customers and summaries for management, by email"
           },
           {
             "icono": "🔌",
             "titulo": "REST API",
-            "texto": "Register leads from your website, import customers and open support requests. Each integration has its own token and permissions."
+            "texto": "Leads, customers and support, with a token and permissions per integration"
+          },
+          {
+            "icono": "🛠️",
+            "titulo": "Field service",
+            "texto": "Visits, photos, signature and report, with a link so customers can follow their request"
+          },
+          {
+            "icono": "📊",
+            "titulo": "Results and budget",
+            "texto": "Whether the month covered its expenses, and a cap for each category"
           },
           {
             "icono": "👥",
             "titulo": "Staff and commissions",
-            "texto": "Your team, their attendance and what each person earns on their sales."
+            "texto": "Attendance, payroll and a commission pool by department"
           },
           {
-            "icono": "💬",
-            "titulo": "Send by email or WhatsApp",
-            "texto": "Email your invoices and quotes, or open WhatsApp with the message already written."
+            "icono": "💵",
+            "titulo": "Collections and invoicing with automatic sales tax",
+            "texto": "Balances by age, account statements and tax documents"
           }
         ],
         "beneficios": [
@@ -4885,10 +5188,287 @@
         ],
         "cierre": "Quoted per project based on your business and the modules you need.",
         "seo": {
-          "title": "HUB Pro: the SuiteHub edition that fits your business",
-          "description": "HUB Pro is the SuiteHub edition with your own brand: recurring invoices, payment reminders by email, team commissions and a REST API with permissions per integration."
+          "title": "HUB Pro: your company system, with your own brand",
+          "description": "Quote, invoice, collect and serve customers on a system with your brand. Recurring invoices, payment reminders, field service, commissions and a REST API."
         },
-        "wa_text": "Hi, I'm interested in Hub Pro ⭐"
+        "wa_text": "Hi, I'm interested in Hub Pro ⭐",
+        "eyebrow": "The edition set up your way",
+        "titular": {
+          "antes": "Your company system, ",
+          "destacado": "with your brand",
+          "despues": " and your way of working"
+        },
+        "recorrido_titulo": "From the quote to the finished job, screen by screen",
+        "funciones_eyebrow": "What's included",
+        "funciones_titulo": "What changes when the system is yours",
+        "recorrido": [
+          {
+            "imagen": "panel.webp",
+            "tipo": "desktop",
+            "grupo": "Sell",
+            "ancho": 2852,
+            "alto": 1436,
+            "titulo": "What to do today",
+            "texto": "When you open it you see how much you invoiced, how much you are owed and a list of what is pending, urgent items first. Each one has the button to solve it.",
+            "puntos": [
+              "Invoiced against last month, with profit and margin",
+              "Overdue invoices, unassigned requests and customers waiting for an answer",
+              "One search box that finds customers, documents and tasks"
+            ]
+          },
+          {
+            "imagen": "cotizacion.webp",
+            "tipo": "desktop",
+            "grupo": "Sell",
+            "ancho": 2852,
+            "alto": 1436,
+            "titulo": "The quote, with its margin",
+            "texto": "Build the quote from your catalog and know what you make before you send it. When the customer accepts, one button turns it into an invoice.",
+            "puntos": [
+              "Only management sees cost and margin, never the customer",
+              "Send it by email, or open WhatsApp with the message already written",
+              "Start from an earlier one instead of from scratch"
+            ]
+          },
+          {
+            "imagen": "facturas.webp",
+            "tipo": "desktop",
+            "grupo": "Sell",
+            "ancho": 2852,
+            "alto": 1436,
+            "titulo": "Every invoice and where it stands",
+            "texto": "Which ones are paid, which have a balance and which are already issued, all on the same list.",
+            "puntos": [
+              "Payment status and tax status, each in its own column",
+              "Partial payments with the remaining balance",
+              "PDF and sending from the same row"
+            ]
+          },
+          {
+            "imagen": "recurrentes.webp",
+            "tipo": "desktop",
+            "grupo": "Sell",
+            "ancho": 2852,
+            "alto": 1436,
+            "titulo": "What you bill every month, scheduled",
+            "texto": "Create the template once: customer, lines and day. When the day comes, the invoice creates itself.",
+            "puntos": [
+              "Weekly, monthly, quarterly, twice a year or yearly",
+              "You choose whether someone reviews and issues it before it goes out",
+              "Then it is emailed to the contact who receives invoices"
+            ]
+          },
+          {
+            "imagen": "cliente.webp",
+            "tipo": "desktop",
+            "grupo": "Sell",
+            "ancho": 2852,
+            "alto": 1436,
+            "titulo": "The whole customer",
+            "texto": "How much you have invoiced, how much they owe, what is quoted and who to talk to about each thing.",
+            "puntos": [
+              "One contact for invoices, another for collections and another for service",
+              "Prices agreed with that customer",
+              "Groups and branches for those with several companies"
+            ]
+          },
+          {
+            "imagen": "prospectos.webp",
+            "tipo": "desktop",
+            "grupo": "Sell",
+            "ancho": 2852,
+            "alto": 1436,
+            "titulo": "Leads, without losing any",
+            "texto": "Who asked, what stage they are in and when to call them again.",
+            "puntos": [
+              "Value at stake and overdue follow-ups",
+              "Where each one came from: web, referral or social media",
+              "Your website can register them on its own through the API"
+            ]
+          },
+          {
+            "imagen": "cobros.webp",
+            "tipo": "desktop",
+            "grupo": "Collect and control",
+            "ancho": 2852,
+            "alto": 1436,
+            "titulo": "Who owes you and since when",
+            "texto": "Each customer balance, split between what is current and what is overdue.",
+            "puntos": [
+              "Overdue by 30, 60 or more days",
+              "Account statement as a PDF, by email or by WhatsApp",
+              "One payment covers several invoices, and advances stay as credit"
+            ]
+          },
+          {
+            "imagen": "resultado.webp",
+            "tipo": "desktop",
+            "grupo": "Collect and control",
+            "ancho": 2852,
+            "alto": 1436,
+            "titulo": "Has the month covered its expenses?",
+            "texto": "What you made on what you invoiced against what you spent, month by month.",
+            "puntos": [
+              "How much is left to cover expenses, or how much you already keep",
+              "Months that covered them and months that did not, on one chart",
+              "What you are keeping so far this year"
+            ]
+          },
+          {
+            "imagen": "presupuesto.webp",
+            "tipo": "desktop",
+            "grupo": "Collect and control",
+            "ancho": 2852,
+            "alto": 1436,
+            "titulo": "A cap for every expense",
+            "texto": "Set how much can be spent each month on fuel, advertising or tools, and see how much is left.",
+            "puntos": [
+              "It warns you when a category gets close to its cap",
+              "Recurring expenses record themselves",
+              "Your team sends a photo of the receipt from their phone and the office approves it"
+            ]
+          },
+          {
+            "imagen": "comisiones.webp",
+            "tipo": "desktop",
+            "grupo": "Collect and control",
+            "ancho": 2852,
+            "alto": 1436,
+            "titulo": "Commissions based on what you collect",
+            "texto": "Fixed expenses and a cushion are taken off what you collected in the month. A percentage of the surplus is shared among departments.",
+            "puntos": [
+              "You set the percentage, the cushion and each department share",
+              "The head of each department shares it among the team",
+              "It keeps a record of what was paid and to whom"
+            ]
+          },
+          {
+            "imagen": "tareas.webp",
+            "tipo": "desktop",
+            "grupo": "Serve and operate",
+            "ancho": 2852,
+            "alto": 1436,
+            "titulo": "The day's work, in order",
+            "texto": "What a customer asked for and what the office assigned, on one list: to accept, for today and for the coming days.",
+            "puntos": [
+              "Owner, visit time and status on every row",
+              "A warning when a deadline is about to pass",
+              "Each technician gets their day by WhatsApp"
+            ]
+          },
+          {
+            "imagen": "tarea.webp",
+            "tipo": "desktop",
+            "grupo": "Serve and operate",
+            "ancho": 2852,
+            "alto": 1436,
+            "titulo": "The whole job on one page",
+            "texto": "What was asked, what was found and what was done, with the customer conversation next to it.",
+            "puntos": [
+              "Internal notes kept apart from what the customer sees",
+              "Time spent and services performed",
+              "Service report as a PDF"
+            ]
+          },
+          {
+            "imagen": "campo.webp",
+            "tipo": "movil",
+            "grupo": "Serve and operate",
+            "ancho": 488,
+            "alto": 718,
+            "titulo": "The technician, from their phone",
+            "texto": "They open the task and have what they need on site: call, get there, take photos and close.",
+            "puntos": [
+              "Address in Waze or on the map, and a button to say they arrived",
+              "Photos and notes while they work",
+              "The customer signs with a finger at the end"
+            ]
+          },
+          {
+            "imagen": "seguimiento.webp",
+            "tipo": "movil",
+            "grupo": "Serve and operate",
+            "ancho": 488,
+            "alto": 718,
+            "titulo": "The customer sees where it stands",
+            "texto": "With a link they check their request, with no account and no call to the office.",
+            "puntos": [
+              "Status, technician and upcoming visits",
+              "They reply right there and the message reaches the task",
+              "At the end they download the report and rate the service"
+            ]
+          },
+          {
+            "imagen": "inventario.webp",
+            "tipo": "desktop",
+            "grupo": "Serve and operate",
+            "ancho": 2852,
+            "alto": 1436,
+            "titulo": "What you have and what is running out",
+            "texto": "Stock, location, cost and price for every product.",
+            "puntos": [
+              "A warning when something drops below the minimum",
+              "Stock in, stock out and adjustments with their reason",
+              "Supplier purchases with their pending balance"
+            ]
+          },
+          {
+            "imagen": "asistencia.webp",
+            "tipo": "desktop",
+            "grupo": "Serve and operate",
+            "ancho": 2852,
+            "alto": 1436,
+            "titulo": "Your team, up to date",
+            "texto": "The month of attendance on one screen, with leave, vacation and sick days.",
+            "puntos": [
+              "A file for each person with their documents",
+              "Payroll by period",
+              "Employment letters from a template"
+            ]
+          },
+          {
+            "imagen": "marca.webp",
+            "tipo": "desktop",
+            "grupo": "Set up your way",
+            "ancho": 2852,
+            "alto": 1436,
+            "titulo": "The system with your brand",
+            "texto": "Your team logs in and sees your name, your logo and your colors. We hand it over already set up.",
+            "puntos": [
+              "Your logo on quotes, invoices and account statements",
+              "Document templates you can edit",
+              "If you run several brands, each document goes out with its own"
+            ]
+          },
+          {
+            "imagen": "automatizaciones.webp",
+            "tipo": "desktop",
+            "grupo": "Set up your way",
+            "ancho": 2852,
+            "alto": 1436,
+            "titulo": "What goes out on its own",
+            "texto": "Payment reminders, recurring invoices and summaries for management, on a single board.",
+            "puntos": [
+              "Each one turns on or off separately",
+              "You choose which customers get payment reminders",
+              "See how many went out, how many failed and when the next one is due"
+            ]
+          },
+          {
+            "imagen": "api.webp",
+            "tipo": "desktop",
+            "grupo": "Set up your way",
+            "ancho": 2852,
+            "alto": 1436,
+            "titulo": "Connected to your website",
+            "texto": "Your website or other systems register leads, import customers and open support requests.",
+            "puntos": [
+              "One token per integration, with its own permissions",
+              "A limit of calls per minute",
+              "Revoke it whenever you want"
+            ]
+          }
+        ]
       }
     },
     "restaurant": {
