@@ -1349,234 +1349,766 @@
     "core": {
       "slug": "core",
       "nombre": "Hub Core",
-      "publicado": false,
+      "publicado": true,
       "acento": "#1F4570",
       "imagenes_base": "https://suitehub.net/images/products/core/",
-      "version_imagenes": "",
+      "version_imagenes": "2026-12-30",
       "sitio": {
         "es": "https://suitehub.net/verticales/core",
         "en": "https://suitehub.net/en/verticals/core"
       },
       "hero": {
-        "imagen": "dashboard.svg",
-        "ancho": 1000,
-        "alto": 620
+        "imagen": "panel.webp",
+        "ancho": 2852,
+        "alto": 1436
       },
       "es": {
         "titulo": "HUB Core",
-        "tagline": "El sistema administrativo modular para tu empresa 🧩📈",
-        "intro": "Clientes, cotizaciones, factura electrónica con CUFE y QR, inventario, compras, cuentas por cobrar, caja rápida y reportes. Activas solo los módulos que necesitas y sumas otros cuando tu empresa los pida. Hecho para Panamá 🇵🇦",
+        "tagline": "La edición de SuiteHub para negocios de una sucursal",
+        "intro": "La cotización pasa a factura, la factura baja el inventario y lo que queda pendiente aparece en cuentas por cobrar. Lo escribes una vez y el resto del sistema ya lo sabe.",
         "chips": [
-          "🧩 Elige tus módulos",
           "🧾 Factura electrónica",
-          "📄 Cotizaciones a factura",
-          "💵 Caja rápida (POS)"
+          "📄 De cotización a factura",
+          "💰 Cuentas por cobrar",
+          "📦 Inventario y compras",
+          "📊 26 reportes"
         ],
-        "problema": "😩 ¿Cotizas en Excel, facturas a mano, el inventario está en otro lado y a fin de mes los números no cuadran con la factura electrónica?",
-        "solucion": "😎 Cotiza, factura, lleva el inventario y las compras, y mira cuánto estás ganando",
-        "solucion_sub": "Cotizaciones que pasan a factura electrónica con CUFE y QR, inventario que se mueve con cada venta y compra, cuentas por cobrar, caja rápida y reportes. Cada módulo se conecta con los demás y solo activas los que vas a usar. Hecho para Panamá 🇵🇦",
+        "problema": "😩 ¿Cotizas en Excel, facturas en otro lado y a fin de mes el inventario no cuadra?",
+        "solucion": "😎 HUB Core: ventas, cobros, compras e inventario en un solo sistema",
+        "solucion_sub": "Cotizaciones que pasan a factura electrónica, caja con arqueo, cuentas por cobrar y por pagar, varios almacenes, garantías por serial y los reportes que te pide tu contador.",
         "recorrido": [
           {
-            "imagen": "dashboard.svg",
+            "imagen": "panel.webp",
             "tipo": "desktop",
-            "ancho": 1000,
-            "alto": 620,
-            "titulo": "📈 Tu empresa de un vistazo: ventas, gastos, utilidad y módulos",
-            "texto": "",
-            "puntos": []
+            "grupo": "Cotizar y facturar",
+            "ancho": 2852,
+            "alto": 1436,
+            "titulo": "Todo el negocio en una pantalla",
+            "texto": "Al entrar ves lo que te deben, lo que debes, las cotizaciones abiertas y los productos que se están acabando.",
+            "puntos": [
+              "Cada tarjeta te lleva a su lista",
+              "Lo vencido sale marcado",
+              "Más abajo, las ventas y los gastos del mes"
+            ]
           },
           {
-            "imagen": "factura.svg",
+            "imagen": "cotizacion.webp",
             "tipo": "desktop",
-            "ancho": 1000,
-            "alto": 620,
-            "titulo": "🧾 Factura electrónica con CUFE y QR y QR, lista para imprimir o WhatsApp",
-            "texto": "",
-            "puntos": []
+            "grupo": "Cotizar y facturar",
+            "ancho": 2852,
+            "alto": 1436,
+            "titulo": "De cotización a factura con un botón",
+            "texto": "El cliente acepta y la cotización pasa a factura con los mismos productos, cantidades y precios.",
+            "puntos": [
+              "La mandas por WhatsApp o la imprimes",
+              "Productos y servicios en el mismo documento",
+              "Si otro cliente pide lo mismo, la duplicas"
+            ]
           },
           {
-            "imagen": "caja.svg",
+            "imagen": "factura-form.webp",
             "tipo": "desktop",
-            "ancho": 1000,
-            "alto": 620,
-            "titulo": "💵 Caja rápida: cobra, calcula el vuelto y factura en segundos",
-            "texto": "",
-            "puntos": []
+            "grupo": "Cotizar y facturar",
+            "ancho": 2852,
+            "alto": 1436,
+            "titulo": "Te avisa antes de vender lo que no hay",
+            "texto": "En cada línea escoges el almacén y la lista de precio. Si no alcanza, te dice cuántas unidades faltan.",
+            "puntos": [
+              "Dos listas de precio, por ejemplo para clientes y para instaladores",
+              "Descuento por línea, en monto o en porcentaje",
+              "También agregas líneas que no están en el catálogo"
+            ]
           },
           {
-            "imagen": "reportes.svg",
+            "imagen": "facturas.webp",
             "tipo": "desktop",
-            "ancho": 1000,
-            "alto": 620,
-            "titulo": "📊 Reportes en 3 niveles, incluido el ITBMS mensual para la DGI",
-            "texto": "",
-            "puntos": []
+            "grupo": "Cotizar y facturar",
+            "ancho": 2852,
+            "alto": 1436,
+            "titulo": "Cada factura con su estado",
+            "texto": "Lo vendido, lo que falta por cobrar y el estado de la factura electrónica, fila por fila.",
+            "puntos": [
+              "Buscas por número, por cliente o por fecha",
+              "La reenvías por WhatsApp desde la lista",
+              "Si te devuelven algo, marcas qué y cuánto"
+            ]
+          },
+          {
+            "imagen": "notas.webp",
+            "tipo": "desktop",
+            "grupo": "Cotizar y facturar",
+            "ancho": 2852,
+            "alto": 1436,
+            "titulo": "Entregas hoy y facturas después",
+            "texto": "La nota de entrega sale con la mercancía, y las unidades quedan apartadas en el inventario.",
+            "puntos": [
+              "Sabes cuáles entregas faltan por facturar",
+              "Lo apartado no se le ofrece a otro cliente",
+              "Se imprime para que el cliente firme"
+            ]
+          },
+          {
+            "imagen": "consolidar.webp",
+            "tipo": "desktop",
+            "grupo": "Cotizar y facturar",
+            "ancho": 2852,
+            "alto": 1436,
+            "titulo": "Varias entregas, una sola factura",
+            "texto": "Para el cliente que retira durante la semana: marcas sus notas y salen juntas en una factura.",
+            "puntos": [
+              "Suma los productos que se repiten",
+              "Ves el total antes de crearla",
+              "Queda en borrador para que la revises"
+            ]
+          },
+          {
+            "imagen": "caja.webp",
+            "tipo": "desktop",
+            "grupo": "Cobrar en la caja",
+            "ancho": 2852,
+            "alto": 1436,
+            "titulo": "Cobras y te dice el vuelto",
+            "texto": "El vendedor arma la cotización y la caja la cobra. Tocas los billetes que te dieron y el vuelto sale solo.",
+            "puntos": [
+              "Efectivo, Yappy, tarjeta, transferencia o cheque",
+              "También puedes dejarla a crédito",
+              "Buscas por número, por cliente o por RUC"
+            ]
+          },
+          {
+            "imagen": "caja-movil.webp",
+            "tipo": "movil",
+            "grupo": "Cobrar en la caja",
+            "ancho": 488,
+            "alto": 718,
+            "titulo": "También desde el celular",
+            "texto": "La misma caja se ajusta a la pantalla del teléfono, con los botones grandes.",
+            "puntos": [
+              "Las mismas cotizaciones por cobrar",
+              "Las mismas formas de pago",
+              "Se abre en el navegador o la instalas como app"
+            ]
+          },
+          {
+            "imagen": "turno.webp",
+            "tipo": "desktop",
+            "grupo": "Cobrar en la caja",
+            "ancho": 2852,
+            "alto": 1436,
+            "titulo": "La caja cuadra, o se explica",
+            "texto": "Cada cajero abre con su fondo y cierra contando el efectivo. El sistema compara lo que hay con lo que debería haber.",
+            "puntos": [
+              "Si la diferencia pasa de lo permitido, pide una justificación",
+              "Las cifras del cierre ya no cambian",
+              "El arqueo se descarga en PDF"
+            ]
+          },
+          {
+            "imagen": "cxc.webp",
+            "tipo": "desktop",
+            "grupo": "Que te paguen",
+            "ancho": 2852,
+            "alto": 1436,
+            "titulo": "Quién te debe y desde cuándo",
+            "texto": "Los saldos por cliente, separados entre lo que está al día y lo que ya se venció.",
+            "puntos": [
+              "Vencido de 1 a 30, de 31 a 60 y de 61 días en adelante",
+              "Cuántas facturas tiene abiertas cada uno",
+              "Un botón para registrar el pago"
+            ]
+          },
+          {
+            "imagen": "cxc-cliente.webp",
+            "tipo": "desktop",
+            "grupo": "Que te paguen",
+            "ancho": 2852,
+            "alto": 1436,
+            "titulo": "El estado de cuenta, listo para mandar",
+            "texto": "Todo lo que un cliente tiene pendiente en una sola hoja, factura por factura.",
+            "puntos": [
+              "Se envía por correo o por WhatsApp",
+              "Lo vencido sale en rojo",
+              "Los recibos recientes al lado"
+            ]
+          },
+          {
+            "imagen": "recibo.webp",
+            "tipo": "desktop",
+            "grupo": "Que te paguen",
+            "ancho": 2852,
+            "alto": 1436,
+            "titulo": "Un solo pago para varias facturas",
+            "texto": "Te hacen una transferencia por varias facturas juntas. Las marcas y sale un solo recibo.",
+            "puntos": [
+              "Escribes el monto y busca las facturas que suman exacto",
+              "Anotas la retención de ITBMS",
+              "Si pagan de más, queda como saldo a favor"
+            ]
+          },
+          {
+            "imagen": "inventario.webp",
+            "tipo": "desktop",
+            "grupo": "Inventario y compras",
+            "ancho": 2852,
+            "alto": 1436,
+            "titulo": "Qué hay y dónde está",
+            "texto": "Cada producto con sus existencias, su ubicación en la tienda, su costo y sus dos precios.",
+            "puntos": [
+              "Varios almacenes, con transferencias entre ellos",
+              "Un aviso cuando baja del mínimo",
+              "Cargas tu lista desde un archivo CSV"
+            ]
+          },
+          {
+            "imagen": "compra.webp",
+            "tipo": "desktop",
+            "grupo": "Inventario y compras",
+            "ancho": 2852,
+            "alto": 1436,
+            "titulo": "La compra entra al inventario",
+            "texto": "Cuando recibes la mercancía, las existencias suben en el almacén que escogiste.",
+            "puntos": [
+              "Compras por rollo o por caja y entra en metros o en unidades",
+              "Queda el número de factura del proveedor",
+              "Si es a crédito, pasa a cuentas por pagar"
+            ]
+          },
+          {
+            "imagen": "cxp.webp",
+            "tipo": "desktop",
+            "grupo": "Inventario y compras",
+            "ancho": 2852,
+            "alto": 1436,
+            "titulo": "Lo que tú debes, también a la vista",
+            "texto": "Las compras a crédito y los gastos pendientes en una lista, con lo que falta por pagar de cada uno.",
+            "puntos": [
+              "De qué compra salió cada deuda",
+              "Registras el pago desde la misma fila",
+              "Cuánto has pagado en el mes"
+            ]
+          },
+          {
+            "imagen": "garantias.webp",
+            "tipo": "desktop",
+            "grupo": "Inventario y compras",
+            "ancho": 2852,
+            "alto": 1436,
+            "titulo": "La garantía, por número de serie",
+            "texto": "Buscas el serial y sabes a quién se le vendió, con cuál factura y cuánta garantía le queda.",
+            "puntos": [
+              "Reclamos abiertos en una sola lista",
+              "Registras el cambio por otra unidad",
+              "Las que vencen en 30 días, aparte"
+            ]
+          },
+          {
+            "imagen": "rendimiento.webp",
+            "tipo": "desktop",
+            "grupo": "Tus números y tu equipo",
+            "ancho": 2852,
+            "alto": 1436,
+            "titulo": "Cuánto vendiste y cuánto te quedó",
+            "texto": "Ventas, utilidad, compras y gastos del período que escojas, comparados con el anterior.",
+            "puntos": [
+              "Hoy, la semana, el mes, el año o tus fechas",
+              "Ventas por forma de pago",
+              "El margen a la vista, sin sacar cuentas"
+            ]
+          },
+          {
+            "imagen": "resultado.webp",
+            "tipo": "desktop",
+            "grupo": "Tus números y tu equipo",
+            "ancho": 2852,
+            "alto": 1436,
+            "titulo": "Si el mes dejó ganancia",
+            "texto": "El estado de resultados resta el costo de lo vendido y los gastos, y te dice cuánto quedó.",
+            "puntos": [
+              "Gastos separados por categoría",
+              "El costo queda como estaba el día de la venta",
+              "En PDF o en CSV para tu contador"
+            ]
+          },
+          {
+            "imagen": "itbms.webp",
+            "tipo": "desktop",
+            "grupo": "Tus números y tu equipo",
+            "ancho": 2852,
+            "alto": 1436,
+            "titulo": "El ITBMS del mes, ya sumado",
+            "texto": "Lo que cobraste y lo que pagaste de ITBMS, separado como lo pide el formulario 430.",
+            "puntos": [
+              "Ventas, compras y gastos por aparte",
+              "Escoges el mes y lo ejecutas",
+              "Lo descargas y se lo mandas a tu contador"
+            ]
+          },
+          {
+            "imagen": "reportes.webp",
+            "tipo": "desktop",
+            "grupo": "Tus números y tu equipo",
+            "ancho": 2852,
+            "alto": 1436,
+            "titulo": "26 reportes listos para usar",
+            "texto": "Ventas, cobros, inventario, garantías y gastos. Escoges uno, pones las fechas y sale.",
+            "puntos": [
+              "Se descargan en PDF o en CSV",
+              "El valor de tu inventario y lo que está por acabarse",
+              "Los descuentos que se han dado"
+            ]
+          },
+          {
+            "imagen": "usuario.webp",
+            "tipo": "desktop",
+            "grupo": "Tus números y tu equipo",
+            "ancho": 2852,
+            "alto": 1436,
+            "titulo": "Cada quien ve lo que le toca",
+            "texto": "A cada persona le marcas los módulos que puede abrir.",
+            "puntos": [
+              "El cajero: caja, clientes y cotizaciones",
+              "El de bodega: compras y garantías",
+              "Lo cambias cuando haga falta"
+            ]
           }
         ],
         "funciones": [
           {
-            "icono": "🧩",
-            "titulo": "Elige tus módulos",
-            "texto": "Empiezas con lo básico y activas módulos (compras, caja, CxC…) a medida que tu empresa crece."
-          },
-          {
             "icono": "🧾",
             "titulo": "Factura electrónica",
-            "texto": "Emite con CUFE y QR ante la DGI con tu PAC autorizado; imprime en carta u 80mm."
+            "texto": "Con CUFE y QR, para imprimir o mandar por WhatsApp"
           },
           {
             "icono": "📄",
-            "titulo": "Cotizaciones a factura",
-            "texto": "Arma la cotización con cálculo en vivo y conviértela en factura electrónica en un clic."
+            "titulo": "Cotizaciones y notas de entrega",
+            "texto": "La cotización pasa a factura, y varias entregas se facturan juntas"
           },
           {
             "icono": "💵",
-            "titulo": "Caja rápida (POS)",
-            "texto": "Cobro al mostrador con buscador, denominaciones y vuelto; emite factura electrónica y recibo 80mm al instante."
-          },
-          {
-            "icono": "📦",
-            "titulo": "Inventario y compras",
-            "texto": "Stock que baja al vender y sube al recibir compras; listas de precio (Lista 1 / Lista 2) y alertas de mínimos."
+            "titulo": "Caja con turnos",
+            "texto": "Cobro con vuelto, y un arqueo por cajero al cerrar"
           },
           {
             "icono": "💰",
             "titulo": "Cuentas por cobrar",
-            "texto": "Recibos que aplican a varias facturas, antigüedad de saldos y control de quién te debe."
+            "texto": "Un recibo para varias facturas, saldo a favor y estado de cuenta por correo"
+          },
+          {
+            "icono": "📦",
+            "titulo": "Inventario en varios almacenes",
+            "texto": "Mínimos, transferencias, empaques y dos listas de precio"
+          },
+          {
+            "icono": "🛒",
+            "titulo": "Compras y cuentas por pagar",
+            "texto": "Lo que recibes entra al inventario, y lo que debes queda anotado"
+          },
+          {
+            "icono": "🛡️",
+            "titulo": "Seriales y garantías",
+            "texto": "A quién se le vendió cada unidad y hasta cuándo la cubres"
           },
           {
             "icono": "📊",
-            "titulo": "Reportes en 3 niveles",
-            "texto": "Reportes listos con filtros, consultas SQL de solo lectura (con whitelist) y plantillas PDF editables. Exporta a Excel."
-          },
-          {
-            "icono": "🔒",
-            "titulo": "Roles, auditoría y PWA",
-            "texto": "Permisos por módulo, bitácora de cada acción, tema claro/oscuro y app instalable (PWA)."
+            "titulo": "Reportes para ti y tu contador",
+            "texto": "Estado de resultados, utilidad por factura e ITBMS del mes"
           }
         ],
         "beneficios": [
-          "Incluye factura electrónica DGI (CUFE y QR) con 3 PACs a elegir",
-          "Modular: activa solo lo que tu empresa necesita",
-          "Inventario, compras y cuentas por cobrar integrados",
-          "Reportes en 3 niveles + exportación a Excel/PDF",
-          "Roles, auditoría y app instalable (PWA)",
-          "Soporte local · cancela cuando quieras"
+          "Incluye factura electrónica DGI",
+          "Dejamos activos los módulos que tu negocio usa",
+          "Soporte técnico y todas las actualizaciones",
+          "Implementación gratis si pagas el año · cancela cuando quieras"
         ],
         "cierre": "Cotización por proyecto según tu negocio y los módulos que necesites.",
         "seo": {
-          "title": "HUB Core: el sistema administrativo modular para tu empresa 🧩📈",
-          "description": "Sistema administrativo por módulos: clientes, cotizaciones, factura electrónica con CUFE y QR, inventario, compras, cuentas por cobrar, caja rápida y reportes. Activas solo lo que necesitas. Hecho para Panamá 🇵🇦"
+          "title": "HUB Core: cotiza, factura y cobra en un solo sistema",
+          "description": "Cotizaciones, factura electrónica, caja con arqueo, cuentas por cobrar, compras, inventario en varios almacenes, garantías y 26 reportes para tu negocio."
         },
-        "wa_text": "Hola, me interesa Hub Core 🧩"
+        "wa_text": "Hola, me interesa HUB Core 🧾",
+        "eyebrow": "La edición para tu negocio",
+        "titular": {
+          "antes": "Cotiza, factura y cobra ",
+          "destacado": "en un solo sistema",
+          "despues": ", con el inventario al día"
+        },
+        "recorrido_titulo": "De la cotización al cierre del mes, pantalla por pantalla",
+        "funciones_eyebrow": "Lo que trae",
+        "funciones_titulo": "Lo que cambia cuando todo está conectado"
       },
       "en": {
         "titulo": "HUB Core",
-        "tagline": "The modular business management system for your company 🧩📈",
-        "intro": "Customers, quotes, invoicing with sales tax, inventory, purchasing, receivables, a quick-cash POS and reports. Turn on the modules you need now and add more as your business calls for them. Built for the US 🇺🇸",
+        "tagline": "The SuiteHub edition for businesses with one location",
+        "intro": "The quote becomes an invoice, the invoice lowers inventory and whatever is unpaid shows up in receivables. You type it once and the rest of the system already knows.",
         "chips": [
-          "🧩 Pick your modules",
           "🧾 Invoicing",
           "📄 Quote to invoice",
-          "💵 Quick-cash (POS)"
+          "💰 Accounts receivable",
+          "📦 Inventory and purchasing",
+          "📊 26 reports"
         ],
-        "problema": "😩 Quoting in Excel, invoicing by hand, inventory tracked somewhere else, and the numbers never match at month-end?",
-        "solucion": "😎 Quote, invoice, manage inventory and purchasing, and see what you're actually making",
-        "solucion_sub": "Quotes that turn into invoices with sales tax, stock that moves with every sale and purchase, receivables, a quick-cash POS and reports. The modules work together, and you only turn on the ones you'll use. Built for the US 🇺🇸",
+        "problema": "😩 Quoting in Excel, invoicing somewhere else, and inventory that never adds up at month-end?",
+        "solucion": "😎 HUB Core: sales, collections, purchasing and inventory in one system",
+        "solucion_sub": "Quotes that become invoices, a register with cash counts, receivables and payables, several warehouses, warranties by serial number and the reports your accountant asks for.",
         "recorrido": [
           {
-            "imagen": "dashboard.svg",
+            "imagen": "panel.webp",
             "tipo": "desktop",
-            "ancho": 1000,
-            "alto": 620,
-            "titulo": "📈 Your company at a glance: sales, expenses, profit and modules",
-            "texto": "",
-            "puntos": []
+            "grupo": "Quote and invoice",
+            "ancho": 2852,
+            "alto": 1436,
+            "titulo": "The whole business on one screen",
+            "texto": "As soon as you sign in you see what you are owed, what you owe, open quotes and products running low.",
+            "puntos": [
+              "Each card takes you to its list",
+              "Overdue amounts are flagged",
+              "Further down, the month’s sales and expenses"
+            ]
           },
           {
-            "imagen": "factura.svg",
+            "imagen": "cotizacion.webp",
             "tipo": "desktop",
-            "ancho": 1000,
-            "alto": 620,
-            "titulo": "🧾 Invoice with sales tax and QR, ready to print or WhatsApp",
-            "texto": "",
-            "puntos": []
+            "grupo": "Quote and invoice",
+            "ancho": 2852,
+            "alto": 1436,
+            "titulo": "From quote to invoice with one button",
+            "texto": "The customer accepts and the quote becomes an invoice with the same products, quantities and prices.",
+            "puntos": [
+              "Send it by WhatsApp or print it",
+              "Products and services on the same document",
+              "If another customer wants the same, duplicate it"
+            ]
           },
           {
-            "imagen": "caja.svg",
+            "imagen": "factura-form.webp",
             "tipo": "desktop",
-            "ancho": 1000,
-            "alto": 620,
-            "titulo": "💵 Quick-cash: charge, calculate change and invoice in seconds",
-            "texto": "",
-            "puntos": []
+            "grupo": "Quote and invoice",
+            "ancho": 2852,
+            "alto": 1436,
+            "titulo": "It warns you before you sell what you don’t have",
+            "texto": "On each line you pick the warehouse and the price list. If there isn’t enough, it tells you how many units are missing.",
+            "puntos": [
+              "Two price lists, for example one for customers and one for installers",
+              "Discount per line, as an amount or a percentage",
+              "You can also add lines that aren’t in the catalog"
+            ]
           },
           {
-            "imagen": "reportes.svg",
+            "imagen": "facturas.webp",
             "tipo": "desktop",
-            "ancho": 1000,
-            "alto": 620,
-            "titulo": "📊 3-level reports, including the monthly tax report",
-            "texto": "",
-            "puntos": []
+            "grupo": "Quote and invoice",
+            "ancho": 2852,
+            "alto": 1436,
+            "titulo": "Every invoice with its status",
+            "texto": "What you sold, what is left to collect and the status of each document, row by row.",
+            "puntos": [
+              "Search by number, customer or date",
+              "Resend it by WhatsApp from the list",
+              "If something is returned, mark what and how much"
+            ]
+          },
+          {
+            "imagen": "notas.webp",
+            "tipo": "desktop",
+            "grupo": "Quote and invoice",
+            "ancho": 2852,
+            "alto": 1436,
+            "titulo": "Deliver today, invoice later",
+            "texto": "The delivery note goes out with the goods, and those units are set aside in inventory.",
+            "puntos": [
+              "You know which deliveries still need an invoice",
+              "What is set aside isn’t offered to someone else",
+              "Print it for the customer to sign"
+            ]
+          },
+          {
+            "imagen": "consolidar.webp",
+            "tipo": "desktop",
+            "grupo": "Quote and invoice",
+            "ancho": 2852,
+            "alto": 1436,
+            "titulo": "Several deliveries, a single invoice",
+            "texto": "For the customer who picks up all week: tick their notes and they go out together on one invoice.",
+            "puntos": [
+              "Repeated products are added up",
+              "See the total before you create it",
+              "It stays as a draft so you can review it"
+            ]
+          },
+          {
+            "imagen": "caja.webp",
+            "tipo": "desktop",
+            "grupo": "Charge at the register",
+            "ancho": 2852,
+            "alto": 1436,
+            "titulo": "Charge and see the change",
+            "texto": "The salesperson builds the quote and the register charges it. Tap the bills you were given and the change comes up.",
+            "puntos": [
+              "Cash, card, transfer or check",
+              "You can also leave it on credit",
+              "Search by number, customer or tax ID"
+            ]
+          },
+          {
+            "imagen": "caja-movil.webp",
+            "tipo": "movil",
+            "grupo": "Charge at the register",
+            "ancho": 488,
+            "alto": 718,
+            "titulo": "On a phone too",
+            "texto": "The same register fits a phone screen, with large buttons.",
+            "puntos": [
+              "The same quotes waiting to be paid",
+              "The same payment methods",
+              "Open it in the browser or install it as an app"
+            ]
+          },
+          {
+            "imagen": "turno.webp",
+            "tipo": "desktop",
+            "grupo": "Charge at the register",
+            "ancho": 2852,
+            "alto": 1436,
+            "titulo": "The register balances, or someone explains",
+            "texto": "Each cashier opens with a starting float and closes by counting the cash. The system compares what is there with what should be.",
+            "puntos": [
+              "If the difference goes over the limit, it asks for a reason",
+              "The figures at closing don’t change afterwards",
+              "Download the cash count as a PDF"
+            ]
+          },
+          {
+            "imagen": "cxc.webp",
+            "tipo": "desktop",
+            "grupo": "Get paid",
+            "ancho": 2852,
+            "alto": 1436,
+            "titulo": "Who owes you and since when",
+            "texto": "Balances by customer, split between what is current and what is overdue.",
+            "puntos": [
+              "Overdue by 1 to 30, 31 to 60 and 61 days or more",
+              "How many open invoices each one has",
+              "One button to record the payment"
+            ]
+          },
+          {
+            "imagen": "cxc-cliente.webp",
+            "tipo": "desktop",
+            "grupo": "Get paid",
+            "ancho": 2852,
+            "alto": 1436,
+            "titulo": "The account statement, ready to send",
+            "texto": "Everything a customer has pending on one page, invoice by invoice.",
+            "puntos": [
+              "Send it by email or WhatsApp",
+              "Overdue invoices show in red",
+              "Recent receipts next to them"
+            ]
+          },
+          {
+            "imagen": "recibo.webp",
+            "tipo": "desktop",
+            "grupo": "Get paid",
+            "ancho": 2852,
+            "alto": 1436,
+            "titulo": "One payment for several invoices",
+            "texto": "You get one transfer for several invoices. Tick them and a single receipt comes out.",
+            "puntos": [
+              "Type the amount and it finds the invoices that add up exactly",
+              "Record any tax withheld",
+              "If they overpay, it stays as credit in their favor"
+            ]
+          },
+          {
+            "imagen": "inventario.webp",
+            "tipo": "desktop",
+            "grupo": "Inventory and purchasing",
+            "ancho": 2852,
+            "alto": 1436,
+            "titulo": "What you have and where it is",
+            "texto": "Each product with its stock, its place in the store, its cost and both prices.",
+            "puntos": [
+              "Several warehouses, with transfers between them",
+              "An alert when it drops below the minimum",
+              "Load your list from a CSV file"
+            ]
+          },
+          {
+            "imagen": "compra.webp",
+            "tipo": "desktop",
+            "grupo": "Inventory and purchasing",
+            "ancho": 2852,
+            "alto": 1436,
+            "titulo": "Purchases go into inventory",
+            "texto": "When you receive the goods, stock goes up in the warehouse you chose.",
+            "puntos": [
+              "Buy by the roll or the box and it comes in as meters or units",
+              "The supplier’s invoice number is kept",
+              "If it is on credit, it goes to accounts payable"
+            ]
+          },
+          {
+            "imagen": "cxp.webp",
+            "tipo": "desktop",
+            "grupo": "Inventory and purchasing",
+            "ancho": 2852,
+            "alto": 1436,
+            "titulo": "What you owe, in view too",
+            "texto": "Credit purchases and pending expenses on one list, with what is left to pay on each.",
+            "puntos": [
+              "Which purchase each debt came from",
+              "Record the payment from the same row",
+              "How much you have paid this month"
+            ]
+          },
+          {
+            "imagen": "garantias.webp",
+            "tipo": "desktop",
+            "grupo": "Inventory and purchasing",
+            "ancho": 2852,
+            "alto": 1436,
+            "titulo": "Warranty by serial number",
+            "texto": "Look up the serial and you know who bought it, on which invoice and how much warranty is left.",
+            "puntos": [
+              "Open claims on one list",
+              "Record a swap for another unit",
+              "The ones expiring in 30 days, listed separately"
+            ]
+          },
+          {
+            "imagen": "rendimiento.webp",
+            "tipo": "desktop",
+            "grupo": "Your numbers and your team",
+            "ancho": 2852,
+            "alto": 1436,
+            "titulo": "How much you sold and how much you kept",
+            "texto": "Sales, profit, purchases and expenses for the period you choose, compared with the one before.",
+            "puntos": [
+              "Today, the week, the month, the year or your own dates",
+              "Sales by payment method",
+              "Your margin in view, with no math to do"
+            ]
+          },
+          {
+            "imagen": "resultado.webp",
+            "tipo": "desktop",
+            "grupo": "Your numbers and your team",
+            "ancho": 2852,
+            "alto": 1436,
+            "titulo": "Whether the month made money",
+            "texto": "The income statement takes away the cost of goods sold and expenses, and tells you what is left.",
+            "puntos": [
+              "Expenses split by category",
+              "Cost stays as it was on the day of the sale",
+              "PDF or CSV for your accountant"
+            ]
+          },
+          {
+            "imagen": "itbms.webp",
+            "tipo": "desktop",
+            "grupo": "Your numbers and your team",
+            "ancho": 2852,
+            "alto": 1436,
+            "titulo": "The month’s sales tax, already added up",
+            "texto": "The tax you charged and the tax you paid, on one report.",
+            "puntos": [
+              "Sales, purchases and expenses kept apart",
+              "Pick the month and run it",
+              "Download it and send it to your accountant"
+            ]
+          },
+          {
+            "imagen": "reportes.webp",
+            "tipo": "desktop",
+            "grupo": "Your numbers and your team",
+            "ancho": 2852,
+            "alto": 1436,
+            "titulo": "26 reports ready to use",
+            "texto": "Sales, collections, inventory, warranties and expenses. Pick one, set the dates and it runs.",
+            "puntos": [
+              "Download them as PDF or CSV",
+              "The value of your inventory and what is running low",
+              "The discounts that have been given"
+            ]
+          },
+          {
+            "imagen": "usuario.webp",
+            "tipo": "desktop",
+            "grupo": "Your numbers and your team",
+            "ancho": 2852,
+            "alto": 1436,
+            "titulo": "Everyone sees only what they need",
+            "texto": "For each person, tick the modules they can open.",
+            "puntos": [
+              "The cashier: register, customers and quotes",
+              "The stockroom: purchasing and warranties",
+              "Change it whenever you need to"
+            ]
           }
         ],
         "funciones": [
           {
-            "icono": "🧩",
-            "titulo": "Pick your modules",
-            "texto": "Start with the basics and switch on modules (purchasing, register, receivables…) as your company grows."
-          },
-          {
             "icono": "🧾",
             "titulo": "Invoicing",
-            "texto": "Issue invoices with automatic sales tax and a receipt; print on letter or 80mm."
+            "texto": "With automatic sales tax, to print or send by WhatsApp"
           },
           {
             "icono": "📄",
-            "titulo": "Quote to invoice",
-            "texto": "Build the quote with live totals and turn it into an invoice in one click."
+            "titulo": "Quotes and delivery notes",
+            "texto": "Quotes become invoices, and several deliveries are invoiced together"
           },
           {
             "icono": "💵",
-            "titulo": "Quick-cash (POS)",
-            "texto": "Counter checkout with search, denominations and change. It issues the invoice and an 80mm receipt right away."
-          },
-          {
-            "icono": "📦",
-            "titulo": "Inventory & purchasing",
-            "texto": "Stock drops on sale and rises when you receive purchases; price lists and low-stock alerts."
+            "titulo": "Register with shifts",
+            "texto": "Checkout with change, and a cash count per cashier at closing"
           },
           {
             "icono": "💰",
             "titulo": "Accounts receivable",
-            "texto": "Apply one receipt to several invoices, see aging balances and know exactly who owes you."
+            "texto": "One receipt for several invoices, customer credit and statements by email"
+          },
+          {
+            "icono": "📦",
+            "titulo": "Inventory in several warehouses",
+            "texto": "Minimums, transfers, packaging and two price lists"
+          },
+          {
+            "icono": "🛒",
+            "titulo": "Purchasing and payables",
+            "texto": "What you receive goes into inventory, and what you owe is recorded"
+          },
+          {
+            "icono": "🛡️",
+            "titulo": "Serials and warranties",
+            "texto": "Who bought each unit and how long you cover it"
           },
           {
             "icono": "📊",
-            "titulo": "3-level reports",
-            "texto": "Ready-made reports with filters, read-only SQL queries (whitelisted) and editable PDF templates. Export to Excel."
-          },
-          {
-            "icono": "🔒",
-            "titulo": "Roles, audit & PWA",
-            "texto": "Per-module permissions, a log of every action, light/dark theme and an installable app (PWA)."
+            "titulo": "Reports for you and your accountant",
+            "texto": "Income statement, profit per invoice and the month’s sales tax"
           }
         ],
         "beneficios": [
           "Invoicing with automatic sales tax included",
-          "Modular: turn on only what your company needs",
-          "Inventory, purchasing and receivables integrated",
-          "3-level reports + Excel/PDF export",
-          "Roles, audit log and installable app (PWA)",
-          "Local support · cancel anytime"
+          "We turn on the modules your business uses",
+          "Technical support and all updates",
+          "Free implementation if you pay annually · cancel anytime"
         ],
         "cierre": "Quoted per project based on your business and the modules you need.",
         "seo": {
-          "title": "HUB Core: the modular business management system for your company 🧩📈",
-          "description": "Modular business management: customers, quotes, invoicing with sales tax, inventory, purchasing, receivables, a quick-cash POS and reports. Turn on only what you need. Built for the US 🇺🇸"
+          "title": "HUB Core: quote, invoice and collect in one system",
+          "description": "Quotes, invoicing, a register with cash counts, receivables, purchasing, inventory in several warehouses, warranties and 26 reports for your business."
         },
-        "wa_text": "Hi, I'm interested in Hub Core 🧩"
+        "wa_text": "Hi, I'm interested in HUB Core 🧾",
+        "eyebrow": "The edition for your business",
+        "titular": {
+          "antes": "Quote, invoice and collect ",
+          "destacado": "in one system",
+          "despues": ", with inventory up to date"
+        },
+        "recorrido_titulo": "From the quote to the end of the month, screen by screen",
+        "funciones_eyebrow": "What's included",
+        "funciones_titulo": "What changes when everything is connected"
       }
     },
     "enterprise": {
