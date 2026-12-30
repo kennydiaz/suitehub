@@ -238,6 +238,9 @@ export async function enlaceVertical(key: string, lang: Idioma): Promise<string>
   return (lang === 'en' ? '/en/verticals' : '/verticales') + '#' + key;
 }
 
+/** Las ediciones de SuiteHub: tienen presentación, pero no son un vertical. */
+export const EDICIONES = ['lite', 'core', 'pro', 'enterprise'];
+
 /** La pantalla que representa a cada vertical en /verticales, y la del teléfono si la tiene. */
 const PANTALLA: Record<string, { imagen: string; movil?: string; foco?: string }> = {
   taller:     { imagen: 'tablero.webp', movil: 'movil.webp', foco: '55% 70%' },

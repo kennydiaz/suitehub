@@ -1,6 +1,7 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import { getEdiciones } from '../../lib/catalog';
+import { getPresentaciones, ruta } from '../../lib/presentaciones';
 
 const editions = [
   {
@@ -68,7 +69,7 @@ const editions = [
       { icon: 'fa-robot',        name: 'Automations',             desc: 'Payment reminders and an end-of-day summary by email' },
       { icon: 'fa-code',         name: 'REST API',                desc: 'Leads, clients and support, with one token per integration' },
       { icon: 'fa-receipt',      name: 'Recurring invoices',      desc: 'What you bill every month stays scheduled' },
-      { icon: 'fa-users',        name: 'Staff and commissions',   desc: 'Your team and what each person earns on their sales' },
+      { icon: 'fa-users',        name: 'Staff and commissions',   desc: 'Attendance, payroll and a commission pool by department' },
       { icon: 'fa-chart-pie',    name: 'Level 3 reports (PDF)',   desc: 'Dynamic templates with editable placeholders' },
     ],
     extras: ['Priority support', 'Assisted onboarding (4h)', 'Initial training'],
@@ -100,6 +101,7 @@ const editions = [
 
 // Prices from the panel's canonical catalog (with local fallback).
 const _ed = await getEdiciones();
+const presentaciones = await getPresentaciones();
 for (const e of editions) {
   const c = _ed[e.key];
   if (!c) continue;
@@ -193,6 +195,9 @@ const colorMap = {
                 <svg class="ico text-xl" aria-hidden="true"><use href="#i-whatsapp"></use></svg>
                 Get a quote for {ed.name}
               </a>
+              {presentaciones[ed.key]?.publicado && (
+                <a href={ruta(ed.key, 'en')} class="btn-ghost w-full mt-3">See inside {ed.name} <i class="fa-solid fa-arrow-right text-xs"></i></a>
+              )}
             </div>
 
             <div class="lg:col-span-7">

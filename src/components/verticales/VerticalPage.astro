@@ -17,7 +17,7 @@
  * con `noindex` y fuera de los listados y del sitemap: existe para poder mandarla.
  */
 import BaseLayout from '../../layouts/BaseLayout.astro';
-import { EN_DESARROLLO, bloque, imagen, partes, ruta } from '../../lib/presentaciones';
+import { EDICIONES, EN_DESARROLLO, bloque, imagen, partes, ruta } from '../../lib/presentaciones';
 import type { Idioma, Producto } from '../../lib/presentaciones';
 import instalaciones from '../../data/instalaciones.json';
 
@@ -54,6 +54,13 @@ const UI = {
     mas: (n: number) => `See ${n} more ${n === 1 ? 'screen' : 'screens'}`, indice: 'Go to',
   },
 }[lang];
+
+// Una edición (Hub Pro…) no es un vertical: su página vuelve a Ediciones.
+if (EDICIONES.includes(p.slug)) {
+  Object.assign(UI, lang === 'en'
+    ? { todas: 'All editions', verticales: 'Editions', listado: '/en/products' }
+    : { todas: 'Todas las ediciones', verticales: 'Ediciones', listado: '/productos' });
+}
 
 const wa = (text: string) => `https://wa.me/50766326006?text=${encodeURIComponent(text)}`;
 const waInfo = wa(b.wa_text || `${UI.pregunta} ${b.titulo}`);
