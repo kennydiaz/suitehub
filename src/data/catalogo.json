@@ -430,9 +430,9 @@
       "features": [
         "Orden mixta",
         "Recepción de tenis",
-        "Fotos por zona",
-        "Ventanas con cupo",
-        "Ruta y entrega",
+        "Seguimiento por enlace",
+        "Recogida y entrega",
+        "Paquetes prepagados",
         "Caja y factura electrónica DGI"
       ]
     },

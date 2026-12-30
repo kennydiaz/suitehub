@@ -635,58 +635,73 @@
     "clean": {
       "slug": "clean",
       "nombre": "Hub Clean",
-      "publicado": false,
+      "publicado": true,
       "acento": "#06B6D4",
       "imagenes_base": "https://suitehub.net/images/products/clean/",
-      "version_imagenes": "",
+      "version_imagenes": "2026-12-30",
       "sitio": {
         "es": "https://suitehub.net/verticales/clean",
         "en": "https://suitehub.net/en/verticals/clean"
       },
-      "hero": null,
+      "hero": {
+        "imagen": "panel.webp",
+        "ancho": 2852,
+        "alto": 1436
+      },
       "es": {
         "titulo": "HUB Clean",
         "tagline": "Para lavanderías de ropa y lavado de tenis, con servicio a domicilio.",
-        "intro": "Una orden puede llevar libras de ropa, piezas sueltas y pares de tenis a la vez, y cada línea va a su ritmo: su servicio, su fecha prometida y su estado. Un solo ticket, una sola factura electrónica DGI.",
+        "intro": "Una orden puede llevar libras de ropa, piezas sueltas y pares de tenis a la vez, y cada línea va a su ritmo: su servicio, su fecha prometida y su estado. El cliente la sigue desde un enlace, y tú cobras y facturas una sola vez.",
         "chips": [
-          "✅ Una orden, varias líneas",
-          "✅ Ropa y tenis",
-          "✅ Recolección y entrega",
-          "✅ Notificación en tiempo real"
+          "🧺 Ropa por libra o por pieza",
+          "👟 Lavado de tenis",
+          "🚚 Recogida y entrega",
+          "🔎 Seguimiento por enlace",
+          "📦 Paquetes prepagados"
         ],
         "problema": "😩 ¿La ropa de un cliente ya está lista y sus tenis siguen en secado?",
         "solucion": "😎 Cada línea con su fecha y su estado, en un solo ticket",
         "solucion_sub": "La unidad del negocio es la línea, no la orden. Ves cuántas están en el taller, cuáles salen hoy en ruta y cuáles ya se entregaron, sin tener que abrir orden por orden.",
         "funciones": [
           {
-            "icono": "✅",
+            "icono": "🧾",
             "titulo": "Orden mixta",
-            "texto": "Libras, piezas y pares en un mismo ticket"
+            "texto": "Libras, piezas y pares en un mismo ticket, cada línea con su fecha y su estado"
           },
           {
-            "icono": "✅",
+            "icono": "👟",
             "titulo": "Recepción de tenis",
-            "texto": "Valor declarado y consentimiento firmado antes de recibir"
+            "texto": "Valor declarado, aceptación del cliente y fotos por zona antes de empezar"
           },
           {
-            "icono": "✅",
-            "titulo": "Fotos por zona",
-            "texto": "El estado con el que entró y con el que salió"
+            "icono": "🔎",
+            "titulo": "Seguimiento por enlace",
+            "texto": "El cliente ve en qué va cada cosa que dejó, sin aplicación ni cuenta"
           },
           {
-            "icono": "✅",
-            "titulo": "Ventanas con cupo",
-            "texto": "La agenda no acepta más recogidas de las que aguanta la ruta"
+            "icono": "🚚",
+            "titulo": "Recogida y entrega",
+            "texto": "Ventanas con cupo, ruta por zona y app del repartidor que funciona sin señal"
           },
           {
-            "icono": "✅",
-            "titulo": "Ruta y entrega",
-            "texto": "Recogidas y entregas del día, con el cobro en la puerta"
+            "icono": "📦",
+            "titulo": "Paquetes prepagados",
+            "texto": "Libras o lavadas por adelantado, con saldo y vencimiento"
           },
           {
-            "icono": "✅",
+            "icono": "💵",
             "titulo": "Caja y factura electrónica DGI",
-            "texto": "Cierre con arqueo y documento fiscal desde el mismo ticket"
+            "texto": "Cobro combinado, cierre con arqueo y documento fiscal desde la misma orden"
+          },
+          {
+            "icono": "⚠️",
+            "titulo": "Reclamos",
+            "texto": "Con responsable, fotos y cierre, incluida la nota de crédito"
+          },
+          {
+            "icono": "⏱️",
+            "titulo": "Asistencia",
+            "texto": "Tu equipo marca entrada y salida con PIN en una tablet"
           }
         ],
         "beneficios": [
@@ -697,54 +712,300 @@
         ],
         "cierre": "Cotización por proyecto según tu negocio y los módulos que necesites.",
         "seo": {
-          "title": "HUB Clean: para lavanderías de ropa y lavado de tenis",
-          "description": "Una orden con libras, piezas y pares, cada línea con su fecha prometida y su estado. Recolección y entrega a domicilio, fotos de recepción y cierre de caja."
+          "title": "HUB Clean: sistema para lavanderías y lavado de tenis",
+          "description": "Ropa por libra o por pieza y tenis por par en una sola orden, cada línea con su fecha. Seguimiento por enlace, recogida y entrega, paquetes, caja y factura."
         },
-        "wa_text": "Hola, me interesa Hub Clean 🧺"
+        "wa_text": "Hola, me interesa Hub Clean 🧺",
+        "eyebrow": "Lavanderías y lavado de tenis",
+        "titular": {
+          "antes": "La ropa y los tenis, ",
+          "destacado": "cada uno con su fecha",
+          "despues": " en un solo ticket"
+        },
+        "recorrido_titulo": "Un día en la lavandería, pantalla por pantalla",
+        "recorrido": [
+          {
+            "imagen": "panel.webp",
+            "tipo": "desktop",
+            "grupo": "En el mostrador",
+            "ancho": 2852,
+            "alto": 1436,
+            "titulo": "El día, apenas abres",
+            "texto": "Lo que cada quien necesita está en botones grandes: recibir, entregar y cobrar, cerrar caja. Debajo, cuántas líneas hay en cada etapa y cuáles vencen hoy.",
+            "puntos": [
+              "Cada perfil ve sus propios botones: mostrador, taller, reparto y dueño",
+              "Lo que vence hoy, con su hora y su cliente",
+              "Órdenes vencidas y reclamos abiertos, siempre a la vista"
+            ]
+          },
+          {
+            "imagen": "nueva-orden.webp",
+            "tipo": "desktop",
+            "grupo": "En el mostrador",
+            "ancho": 2852,
+            "alto": 1436,
+            "titulo": "Ropa y tenis en la misma orden",
+            "texto": "Agregas líneas por libra, por pieza o por par. Cada una toma su precio y su fecha prometida del servicio, y todas salen en un solo ticket.",
+            "puntos": [
+              "Peso en la báscula con la tara descontada, para cobrar la ropa y no la canasta",
+              "El par de tenis no entra sin su valor declarado y la aceptación del cliente",
+              "Las preferencias del cliente salen al recibir: sin suavizante, agua fría, no doblar"
+            ]
+          },
+          {
+            "imagen": "ordenes.webp",
+            "tipo": "desktop",
+            "grupo": "En el mostrador",
+            "ancho": 2852,
+            "alto": 1436,
+            "titulo": "Todas las órdenes, sin abrir ninguna",
+            "texto": "Cada tarjeta trae al cliente, lo que dejó, lo que falta por cobrar y en qué etapa va cada línea. Lo vencido se marca en rojo.",
+            "puntos": [
+              "Filtros por estado: en el taller, listas, en ruta, vencidas, a domicilio",
+              "Búsqueda por cliente, teléfono o número de orden",
+              "Vista de tablero o de lista"
+            ]
+          },
+          {
+            "imagen": "orden.webp",
+            "tipo": "desktop",
+            "grupo": "En el mostrador",
+            "ancho": 2852,
+            "alto": 1436,
+            "titulo": "Cada línea va a su ritmo",
+            "texto": "La ropa puede estar lista mañana y los tenis el lunes. La orden lo muestra línea por línea: servicio, cantidad, fecha prometida y estado.",
+            "puntos": [
+              "Complementos por par, como desamarillado de suela o limpieza de plantilla",
+              "Un botón abre WhatsApp con el mensaje y el enlace de la orden ya escritos",
+              "Recibo de entrada con QR para que el cliente la siga"
+            ]
+          },
+          {
+            "imagen": "seguimiento.webp",
+            "tipo": "movil",
+            "grupo": "En el mostrador",
+            "ancho": 488,
+            "alto": 718,
+            "titulo": "«¿Ya está lo mío?» se contesta solo",
+            "texto": "El cliente abre el enlace o el QR de su recibo y ve en qué va cada cosa que dejó. Sin aplicación y sin crear una cuenta.",
+            "puntos": [
+              "El avance de cada línea, con su fecha",
+              "Lo que le falta pagar",
+              "Si hay una restauración cotizada, la aprueba o la rechaza ahí mismo"
+            ]
+          },
+          {
+            "imagen": "clientes.webp",
+            "tipo": "desktop",
+            "grupo": "En el mostrador",
+            "ancho": 2852,
+            "alto": 1436,
+            "titulo": "El cliente, con sus manías",
+            "texto": "Su teléfono, sus direcciones, sus preferencias de lavado y cómo paga. Nadie tiene que volver a preguntarle.",
+            "puntos": [
+              "Preferencias a la vista en la lista y en cada orden nueva",
+              "Contado, quincenal o mensual, con límite de crédito",
+              "Orden nueva en un toque desde su nombre"
+            ]
+          },
+          {
+            "imagen": "tablero.webp",
+            "tipo": "desktop",
+            "grupo": "En el taller",
+            "ancho": 2852,
+            "alto": 1436,
+            "titulo": "Qué hay en cada etapa del taller",
+            "texto": "Una columna por etapa: recibido, clasificado, en proceso, secado y curado, listo y en ruta. Cada tarjeta es una línea, no una orden completa.",
+            "puntos": [
+              "Los tenis pasan por secado y curado; la ropa no",
+              "Donde el servicio pide fotos de recepción, la línea no avanza sin ellas",
+              "Una restauración no empieza hasta que el cliente apruebe el precio"
+            ]
+          },
+          {
+            "imagen": "sin-retirar.webp",
+            "tipo": "desktop",
+            "grupo": "En el taller",
+            "ancho": 2852,
+            "alto": 1436,
+            "titulo": "La ropa que nadie viene a buscar",
+            "texto": "Lo que lleva días listo en el estante, con su ubicación y el saldo que quedó sin cobrar.",
+            "puntos": [
+              "En qué estante está cada orden",
+              "Botón para recordarle por WhatsApp, y queda anotado",
+              "El plazo de retiro lo pones tú; lo vencido se resalta"
+            ]
+          },
+          {
+            "imagen": "reclamos.webp",
+            "tipo": "desktop",
+            "grupo": "En el taller",
+            "ancho": 2852,
+            "alto": 1436,
+            "titulo": "Un reclamo con dueño y con final",
+            "texto": "Se abre sobre la línea exacta que el cliente reclama, con motivo, responsable y los días que lleva abierto.",
+            "puntos": [
+              "Fotos y notas de seguimiento en el mismo reclamo",
+              "Se cierra repitiendo el trabajo, con nota de crédito, con compensación o rechazado con su motivo",
+              "En los tenis, el valor declarado queda a la vista al resolver"
+            ]
+          },
+          {
+            "imagen": "recogida-cliente.webp",
+            "tipo": "movil",
+            "grupo": "A domicilio",
+            "ancho": 488,
+            "alto": 718,
+            "titulo": "El cliente elige cuándo pasas",
+            "texto": "Con su enlace personal escoge el horario de la recogida. Solo ve las ventanas que todavía tienen espacio.",
+            "puntos": [
+              "Cada ventana tiene un cupo: la agenda no acepta más de lo que la ruta aguanta",
+              "Su dirección ya está puesta",
+              "Quien no es cliente también puede pedir recogida desde la página del local"
+            ]
+          },
+          {
+            "imagen": "domicilio.webp",
+            "tipo": "desktop",
+            "grupo": "A domicilio",
+            "ancho": 2852,
+            "alto": 1436,
+            "titulo": "Las rutas y las recogidas de hoy",
+            "texto": "Qué repartidor está en la calle, cuántas paradas lleva hechas, qué recogidas hay y qué órdenes están listas para salir.",
+            "puntos": [
+              "Zonas con su tarifa de domicilio",
+              "La recogida se convierte en orden con un clic",
+              "Al cerrar la ruta se compara lo que cobró con lo que entrega"
+            ]
+          },
+          {
+            "imagen": "app-repartidor.webp",
+            "tipo": "movil",
+            "grupo": "A domicilio",
+            "ancho": 488,
+            "alto": 718,
+            "titulo": "La ruta, en el teléfono del repartidor",
+            "texto": "Entra con su código, sin usuario ni contraseña. Ve sus paradas por zona, qué recoge, qué entrega y cuánto cobra en cada puerta.",
+            "puntos": [
+              "Sigue funcionando sin señal y sincroniza cuando vuelve",
+              "Anota quién recibió y cuánto cobró",
+              "Abre la dirección en Waze o Google Maps"
+            ]
+          },
+          {
+            "imagen": "cobrar.webp",
+            "tipo": "desktop",
+            "grupo": "Dinero y control",
+            "ancho": 2852,
+            "alto": 1436,
+            "titulo": "Entregar y cobrar en el mismo paso",
+            "texto": "Buscas la orden, ves el saldo y cobras. Al saldarla se emite la factura y se abre el comprobante.",
+            "puntos": [
+              "Efectivo, tarjeta, Yappy, transferencia o crédito, y se pueden combinar",
+              "El vuelto sale calculado",
+              "El abono que dejó al recibir ya está descontado"
+            ]
+          },
+          {
+            "imagen": "caja.webp",
+            "tipo": "desktop",
+            "grupo": "Dinero y control",
+            "ancho": 2852,
+            "alto": 1436,
+            "titulo": "La caja dice cuánto debería haber",
+            "texto": "Fondo inicial, cobros por método y devoluciones. Al cerrar cuentas el efectivo, y la diferencia queda registrada.",
+            "puntos": [
+              "Solo el efectivo cuenta para la gaveta; lo demás se concilia con el banco",
+              "Las devoluciones en efectivo se restan solas",
+              "Cada turno queda guardado con su cajero"
+            ]
+          },
+          {
+            "imagen": "paquetes.webp",
+            "tipo": "desktop",
+            "grupo": "Dinero y control",
+            "ancho": 2852,
+            "alto": 1436,
+            "titulo": "Libras y lavadas pagadas por adelantado",
+            "texto": "Vendes 40 libras al mes o cuatro limpiezas de tenis. El sistema descuenta lo que se usa y avisa qué queda y cuándo vence.",
+            "puntos": [
+              "Tú decides qué trae, cuánto dura y qué servicios cubre",
+              "El saldo del paquete sale al armar la orden",
+              "Se vende desde la ficha del cliente, con su cobro y su factura"
+            ]
+          },
+          {
+            "imagen": "reportes.webp",
+            "tipo": "desktop",
+            "grupo": "Dinero y control",
+            "ancho": 2852,
+            "alto": 1436,
+            "titulo": "Cuánto entró y cuánto falta por cobrar",
+            "texto": "Lo cobrado hoy, en la semana y en el mes; el saldo de las órdenes abiertas, y cómo se reparte el trabajo en el taller.",
+            "puntos": [
+              "Órdenes abiertas y vencidas en la misma pantalla",
+              "Reporte de puntualidad y de reclamos por período",
+              "Los pagos se exportan a CSV para el contador"
+            ]
+          }
+        ],
+        "funciones_eyebrow": "Lo que trae",
+        "funciones_titulo": "Del mostrador a la puerta del cliente"
       },
       "en": {
         "titulo": "HUB Clean",
         "tagline": "For laundries and sneaker cleaning, with pickup and delivery.",
-        "intro": "One order can carry pounds of laundry, single items and pairs of sneakers at once, and each line moves at its own pace: its service, its promised date and its status. One ticket, one invoicing with automatic sales tax.",
+        "intro": "One order can carry pounds of laundry, single items and pairs of sneakers at once, and each line moves at its own pace: its service, its promised date and its status. The customer follows it from a link, and you charge and invoice once.",
         "chips": [
-          "✅ One order, many lines",
-          "✅ Laundry and sneakers",
-          "✅ Pickup and delivery",
-          "✅ Real-time notification"
+          "🧺 Laundry by the pound or item",
+          "👟 Sneaker cleaning",
+          "🚚 Pickup and delivery",
+          "🔎 Tracking link",
+          "📦 Prepaid packages"
         ],
-        "problema": "😩 A customer's laundry is ready and their sneakers are still drying?",
+        "problema": "😩 A customer’s laundry is ready and their sneakers are still drying?",
         "solucion": "😎 Every line with its own date and status, on one ticket",
         "solucion_sub": "The unit of the business is the line, not the order. You see how many are in the shop, which ones go out on today's route and which ones were delivered, without opening order by order.",
         "funciones": [
           {
-            "icono": "✅",
+            "icono": "🧾",
             "titulo": "Mixed order",
-            "texto": "Pounds, items and pairs on the same ticket"
+            "texto": "Pounds, items and pairs on the same ticket, each line with its own date and status"
           },
           {
-            "icono": "✅",
+            "icono": "👟",
             "titulo": "Sneaker intake",
-            "texto": "Declared value and signed consent before taking them in"
+            "texto": "Declared value, customer acceptance and photos by area before the work starts"
           },
           {
-            "icono": "✅",
-            "titulo": "Photos by area",
-            "texto": "The condition it came in with, and the one it left with"
+            "icono": "🔎",
+            "titulo": "Tracking link",
+            "texto": "The customer sees how each thing they left is going, no app or account"
           },
           {
-            "icono": "✅",
-            "titulo": "Slots with capacity",
-            "texto": "The schedule stops taking more pickups than the route can hold"
+            "icono": "🚚",
+            "titulo": "Pickup and delivery",
+            "texto": "Windows with capacity, routes by zone and a driver app that works without signal"
           },
           {
-            "icono": "✅",
-            "titulo": "Route and delivery",
-            "texto": "The day's pickups and drop-offs, with payment at the door"
+            "icono": "📦",
+            "titulo": "Prepaid packages",
+            "texto": "Pounds or washes paid in advance, with balance and expiry"
           },
           {
-            "icono": "✅",
+            "icono": "💵",
             "titulo": "Register and invoicing with automatic sales tax",
-            "texto": "Close-out with cash count and a tax document from the ticket"
+            "texto": "Split payments, close-out with cash count and a tax document from the same order"
+          },
+          {
+            "icono": "⚠️",
+            "titulo": "Claims",
+            "texto": "With someone responsible, photos and a resolution, credit note included"
+          },
+          {
+            "icono": "⏱️",
+            "titulo": "Attendance",
+            "texto": "Your team clocks in and out with a PIN on a tablet"
           }
         ],
         "beneficios": [
@@ -755,10 +1016,245 @@
         ],
         "cierre": "Quoted per project, based on your business and the modules you need.",
         "seo": {
-          "title": "HUB Clean: for laundries and sneaker cleaning",
-          "description": "One order with pounds, items and pairs, each line with its promised date and status. Pickup and delivery, intake photos and register close-out."
+          "title": "HUB Clean: software for laundries and sneaker cleaning",
+          "description": "Laundry by the pound or item and sneakers by the pair on one order, each line with its own date. Tracking link, pickup and delivery, packages and register."
         },
-        "wa_text": "Hi, I'm interested in Hub Clean 🧺"
+        "wa_text": "Hi, I'm interested in Hub Clean 🧺",
+        "eyebrow": "Laundries and sneaker cleaning",
+        "titular": {
+          "antes": "Laundry and sneakers, ",
+          "destacado": "each with its own date",
+          "despues": " on a single ticket"
+        },
+        "recorrido_titulo": "A day at the laundry, screen by screen",
+        "recorrido": [
+          {
+            "imagen": "panel.webp",
+            "tipo": "desktop",
+            "grupo": "At the counter",
+            "ancho": 2852,
+            "alto": 1436,
+            "titulo": "The day, the moment you open",
+            "texto": "What each person needs is on big buttons: take in, hand over and charge, close the register. Below, how many lines sit in each stage and which ones are due today.",
+            "puntos": [
+              "Each role gets its own buttons: counter, shop, delivery and owner",
+              "What is due today, with its time and customer",
+              "Overdue orders and open claims, always in sight"
+            ]
+          },
+          {
+            "imagen": "nueva-orden.webp",
+            "tipo": "desktop",
+            "grupo": "At the counter",
+            "ancho": 2852,
+            "alto": 1436,
+            "titulo": "Laundry and sneakers on the same order",
+            "texto": "Add lines by the pound, by the item or by the pair. Each one takes its price and promised date from the service, and they all go on a single ticket.",
+            "puntos": [
+              "Scale weight with the tare taken off, so you charge for the laundry and not the basket",
+              "A pair of sneakers does not come in without its declared value and the customer’s acceptance",
+              "Customer preferences show up at intake: no softener, cold water, hang dry"
+            ]
+          },
+          {
+            "imagen": "ordenes.webp",
+            "tipo": "desktop",
+            "grupo": "At the counter",
+            "ancho": 2852,
+            "alto": 1436,
+            "titulo": "Every order, without opening one",
+            "texto": "Each card shows the customer, what they left, what is still owed and the stage of each line. Overdue ones are marked in red.",
+            "puntos": [
+              "Filters by status: in the shop, ready, on route, overdue, delivery",
+              "Search by customer, phone or order number",
+              "Board or list view"
+            ]
+          },
+          {
+            "imagen": "orden.webp",
+            "tipo": "desktop",
+            "grupo": "At the counter",
+            "ancho": 2852,
+            "alto": 1436,
+            "titulo": "Every line at its own pace",
+            "texto": "The laundry may be ready tomorrow and the sneakers on Monday. The order shows it line by line: service, quantity, promised date and status.",
+            "puntos": [
+              "Add-ons per pair, such as sole whitening or insole cleaning",
+              "One button opens WhatsApp with the message and the order link already written",
+              "Intake receipt with a QR code so the customer can follow it"
+            ]
+          },
+          {
+            "imagen": "seguimiento.webp",
+            "tipo": "movil",
+            "grupo": "At the counter",
+            "ancho": 488,
+            "alto": 718,
+            "titulo": "“Is mine ready?” answers itself",
+            "texto": "The customer opens the link or the QR on their receipt and sees how each thing they left is going. No app and no account.",
+            "puntos": [
+              "The progress of each line, with its date",
+              "What is left to pay",
+              "If a restoration was quoted, they approve or decline it right there"
+            ]
+          },
+          {
+            "imagen": "clientes.webp",
+            "tipo": "desktop",
+            "grupo": "At the counter",
+            "ancho": 2852,
+            "alto": 1436,
+            "titulo": "The customer, quirks included",
+            "texto": "Phone, addresses, washing preferences and how they pay. Nobody has to ask again.",
+            "puntos": [
+              "Preferences visible on the list and on every new order",
+              "Cash, biweekly or monthly terms, with a credit limit",
+              "A new order in one tap from their name"
+            ]
+          },
+          {
+            "imagen": "tablero.webp",
+            "tipo": "desktop",
+            "grupo": "In the shop",
+            "ancho": 2852,
+            "alto": 1436,
+            "titulo": "What sits in each stage of the shop",
+            "texto": "One column per stage: received, sorted, in progress, drying and curing, ready and on route. Each card is a line, not a whole order.",
+            "puntos": [
+              "Sneakers go through drying and curing; laundry does not",
+              "Where the service asks for intake photos, the line does not move without them",
+              "A restoration does not start until the customer approves the price"
+            ]
+          },
+          {
+            "imagen": "sin-retirar.webp",
+            "tipo": "desktop",
+            "grupo": "In the shop",
+            "ancho": 2852,
+            "alto": 1436,
+            "titulo": "The laundry nobody picks up",
+            "texto": "What has been sitting ready on the shelf for days, with its location and the balance still unpaid.",
+            "puntos": [
+              "Which shelf each order is on",
+              "A button to remind them on WhatsApp, and it gets logged",
+              "You set the pickup limit; anything past it stands out"
+            ]
+          },
+          {
+            "imagen": "reclamos.webp",
+            "tipo": "desktop",
+            "grupo": "In the shop",
+            "ancho": 2852,
+            "alto": 1436,
+            "titulo": "A claim with an owner and an ending",
+            "texto": "It opens on the exact line the customer is claiming, with a reason, someone responsible and the days it has been open.",
+            "puntos": [
+              "Photos and follow-up notes in the same claim",
+              "It closes with a redo, a credit note, compensation, or a rejection with its reason",
+              "For sneakers, the declared value is in view when you resolve it"
+            ]
+          },
+          {
+            "imagen": "recogida-cliente.webp",
+            "tipo": "movil",
+            "grupo": "Pickup and delivery",
+            "ancho": 488,
+            "alto": 718,
+            "titulo": "The customer picks the time",
+            "texto": "With their personal link they choose the pickup slot. They only see windows that still have room.",
+            "puntos": [
+              "Each window has a capacity: the schedule takes no more than the route can hold",
+              "Their address is already filled in",
+              "New customers can also request a pickup from the shop’s page"
+            ]
+          },
+          {
+            "imagen": "domicilio.webp",
+            "tipo": "desktop",
+            "grupo": "Pickup and delivery",
+            "ancho": 2852,
+            "alto": 1436,
+            "titulo": "Today’s routes and pickups",
+            "texto": "Which driver is out, how many stops are done, which pickups are booked and which orders are ready to leave.",
+            "puntos": [
+              "Zones with their own delivery fee",
+              "A pickup becomes an order in one click",
+              "Closing the route compares what was collected with what is handed in"
+            ]
+          },
+          {
+            "imagen": "app-repartidor.webp",
+            "tipo": "movil",
+            "grupo": "Pickup and delivery",
+            "ancho": 488,
+            "alto": 718,
+            "titulo": "The route, on the driver’s phone",
+            "texto": "They get in with a code, no username or password. They see stops by zone, what to pick up, what to deliver and how much to collect at each door.",
+            "puntos": [
+              "Keeps working without signal and syncs when it returns",
+              "Records who received it and how much was collected",
+              "Opens the address in Waze or Google Maps"
+            ]
+          },
+          {
+            "imagen": "cobrar.webp",
+            "tipo": "desktop",
+            "grupo": "Money and control",
+            "ancho": 2852,
+            "alto": 1436,
+            "titulo": "Hand over and charge in one step",
+            "texto": "Find the order, see the balance and charge. Once it is settled the invoice is issued and the receipt opens.",
+            "puntos": [
+              "Cash, card, bank transfer or store credit, and they can be combined",
+              "Change is worked out for you",
+              "The deposit left at intake is already taken off"
+            ]
+          },
+          {
+            "imagen": "caja.webp",
+            "tipo": "desktop",
+            "grupo": "Money and control",
+            "ancho": 2852,
+            "alto": 1436,
+            "titulo": "The register says how much should be there",
+            "texto": "Opening float, payments by method and refunds. At closing you count the cash, and the difference is recorded.",
+            "puntos": [
+              "Only cash counts toward the drawer; the rest is reconciled with the bank",
+              "Cash refunds are subtracted automatically",
+              "Every shift is saved with its cashier"
+            ]
+          },
+          {
+            "imagen": "paquetes.webp",
+            "tipo": "desktop",
+            "grupo": "Money and control",
+            "ancho": 2852,
+            "alto": 1436,
+            "titulo": "Pounds and washes paid in advance",
+            "texto": "Sell 40 pounds a month or four sneaker cleanings. The system deducts what is used and shows what is left and when it expires.",
+            "puntos": [
+              "You decide what it includes, how long it lasts and which services it covers",
+              "The package balance shows up while building the order",
+              "Sold from the customer’s profile, with its payment and invoice"
+            ]
+          },
+          {
+            "imagen": "reportes.webp",
+            "tipo": "desktop",
+            "grupo": "Money and control",
+            "ancho": 2852,
+            "alto": 1436,
+            "titulo": "What came in and what is still owed",
+            "texto": "What was collected today, this week and this month; the balance on open orders, and how work is spread across the shop.",
+            "puntos": [
+              "Open and overdue orders on the same screen",
+              "On-time and claims report by period",
+              "Payments export to CSV for your accountant"
+            ]
+          }
+        ],
+        "funciones_eyebrow": "What’s included",
+        "funciones_titulo": "From the counter to the customer’s door"
       }
     },
     "clinic": {
