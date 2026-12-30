@@ -7763,7 +7763,7 @@
       "publicado": true,
       "acento": "#0F766E",
       "imagenes_base": "https://suitehub.net/images/products/ship/",
-      "version_imagenes": "",
+      "version_imagenes": "2026-12-30",
       "sitio": {
         "es": "https://suitehub.net/verticales/ship",
         "en": "https://suitehub.net/en/verticals/ship"
@@ -7782,7 +7782,7 @@
           "despues": " de quién lo tuvo"
         },
         "tagline": "Para empresas que reparten paquetería desde un hub hasta el destinatario final.",
-        "intro": "Recibes la carga del contratante contra su manifiesto, escaneas la entrada, despachas por zona con repartidores propios y el repartidor registra la entrega desde su teléfono, con foto y nombre de quien recibió, aunque no tenga señal. Cada paquete lleva su cadena de custodia.",
+        "intro": "Recibes la carga contra el manifiesto, armas un lote por repartidor y cada entrega queda registrada con foto y nombre de quien recibió, aunque no haya señal.",
         "chips": [
           "📋 Manifiestos",
           "📦 Cadena de custodia",
@@ -7790,204 +7790,177 @@
           "📱 App del repartidor",
           "📸 Prueba de entrega"
         ],
-        "problema": "😩 ¿Se pierde un paquete y nadie sabe en qué punto de la cadena fue?",
-        "solucion": "😎 Controla la paquetería desde que entra al hub hasta que la firma el destinatario",
-        "solucion_sub": "Concilia la carga contra el manifiesto el mismo día, arma los lotes por zona, entrega con evidencia y responde cualquier reclamo con la hora, la foto y el nombre de quien recibió.",
+        "problema": "😩 ¿Se pierde un paquete y nadie sabe quién lo tuvo?",
+        "solucion": "😎 Sigue cada paquete desde que entra al hub hasta que lo reciben",
+        "solucion_sub": "Cuadras la carga el mismo día, despachas por zona y respondes un reclamo con la hora, la foto y el nombre de quien recibió.",
         "recorrido_titulo": "Un día en el hub, pantalla por pantalla",
         "recorrido": [
           {
             "imagen": "dashboard.webp",
             "tipo": "desktop",
+            "grupo": "Al llegar la carga",
             "ancho": 2852,
             "alto": 1436,
             "titulo": "El día del hub, de un vistazo",
-            "texto": "Lo que hay en el hub, lo que va en la calle, lo entregado y lo fallido de hoy. Cada cifra es un enlace a la pantalla donde se resuelve, no un número para mirar.",
+            "texto": "Ves cuántos paquetes esperan repartidor, cuántos van en la calle y cuántos ya se entregaron hoy. Tocas una cifra y llegas a esos paquetes.",
             "puntos": [
-              "Cuántos paquetes esperan repartidor y cuántos están con alguien",
-              "Los lotes despachados sin cerrar, con lo entregado y lo pendiente de cada uno",
-              "Lo atascado: lo que pasó el compromiso de entrega del contratante"
-            ]
-          },
-          {
-            "imagen": "dashboard-movil.webp",
-            "tipo": "movil",
-            "ancho": 488,
-            "alto": 718,
-            "titulo": "El mismo tablero en el teléfono",
-            "texto": "Se instala en el teléfono como aplicación y abre en la pantalla de inicio. El supervisor ve el día desde el hub, desde la casa o desde la calle, sin abrir la computadora.",
-            "puntos": [
-              "Las mismas cifras, ordenadas para una mano",
-              "Se instala desde el navegador, sin tienda de aplicaciones",
-              "Cada perfil ve solo lo suyo"
-            ]
-          },
-          {
-            "imagen": "recepcion.webp",
-            "tipo": "desktop",
-            "ancho": 2852,
-            "alto": 1436,
-            "titulo": "La carga que llega hoy",
-            "texto": "El manifiesto es la lista que manda el contratante. Se pega desde Excel o se sube el CSV, y con eso quedan creados los paquetes del día antes de abrir la puerta.",
-            "puntos": [
-              "Una línea por paquete: tracking, destinatario, teléfono, dirección, monto a cobrar",
-              "Los trackings repetidos se detectan al cargar, no después",
-              "La zona de reparto se adivina por la dirección y se corrige a mano"
+              "Quién está en la calle y cómo va su lote",
+              "Los atascados, que ya pasaron el plazo del contratante",
+              "Lo que entró y lo que salió en las últimas dos semanas"
             ]
           },
           {
             "imagen": "escanear.webp",
             "tipo": "desktop",
+            "grupo": "Al llegar la carga",
             "ancho": 2852,
             "alto": 1436,
-            "titulo": "Escanear la entrada",
-            "texto": "La pantalla de la pistola. Cada lectura contesta al instante y con color: verde recibido, ámbar algo que mirar, rojo no se pudo.",
+            "titulo": "Recibe la carga con la pistola",
+            "texto": "Escaneas cada paquete contra el manifiesto y la pantalla responde al momento: verde si entró, ámbar si hay algo que revisar, rojo si no se pudo.",
             "puntos": [
-              "Un código que ya estaba no se registra dos veces",
-              "Un código que no está en ninguna lista entra como sobrante, no se queda fuera",
-              "Un paquete que venía en otro manifiesto se recibe igual y lo avisa"
+              "Un código repetido no se registra dos veces",
+              "Lo que no venía en la lista entra como sobrante",
+              "Sin pistola, escribes el código"
             ]
           },
           {
             "imagen": "manifiesto.webp",
             "tipo": "desktop",
+            "grupo": "Al llegar la carga",
             "ancho": 2852,
             "alto": 1436,
-            "titulo": "Cerrar el manifiesto es cuadrar el día",
-            "texto": "Cerrar es decir «esto fue todo lo que llegó». Lo que quedó sin escanear es un faltante y se reporta ese mismo día, no cuando el contratante reclama tres semanas después.",
+            "titulo": "Los faltantes salen el mismo día",
+            "texto": "Cierras el manifiesto y queda claro qué venía, qué llegó y qué falta. Le avisas al contratante ese día, con el tracking de cada paquete.",
             "puntos": [
-              "Venían, recibidos, faltan y sobrantes, en cuatro cifras",
-              "Cada faltante con su tracking y su destinatario",
-              "Exportación a CSV para responderle al contratante en su formato"
+              "La lista se pega desde Excel o se sube en CSV",
+              "Filtro de faltantes y de sobrantes",
+              "Exportas el resultado en CSV"
             ]
           },
           {
             "imagen": "despacho.webp",
             "tipo": "desktop",
+            "grupo": "Al despachar",
             "ancho": 2852,
             "alto": 1436,
-            "titulo": "Despachar por zona",
-            "texto": "Lo que está en el hub, agrupado por zona, y los lotes del día. Un lote es lo que un repartidor se lleva en una salida.",
+            "titulo": "Un lote para cada repartidor",
+            "texto": "Escoges al repartidor y armas su lote con la pistola, o agregas de una vez todo lo de una zona. En la misma lista ves cómo van los demás.",
             "puntos": [
-              "Se arma escaneando, o se agrega una zona completa de un golpe",
-              "Un repartidor, un lote abierto: no hay dos listas para la misma persona",
-              "Al despachar, la custodia de esos paquetes pasa a él"
+              "Cuánto lleva, entregó y le falta a cada uno",
+              "Un solo lote abierto por repartidor",
+              "No deja despachar lo que no se ha recibido"
             ]
           },
           {
             "imagen": "lote.webp",
             "tipo": "desktop",
+            "grupo": "Al despachar",
             "ancho": 2852,
             "alto": 1436,
-            "titulo": "El lote, mientras está afuera",
-            "texto": "Todo lo que lleva el repartidor en esa salida, y cómo le va sin llamarlo por teléfono.",
+            "titulo": "Sabes cómo va la ruta sin llamar",
+            "texto": "Abres el lote y ves qué se entregó, qué falló y qué sigue en camino, según lo que el repartidor registra en su teléfono.",
             "puntos": [
-              "Cuántos lleva, cuánto cobra contra entrega y de qué zonas",
-              "Entregados, fallidos y pendientes en vivo",
-              "El cierre del lote cuadra lo que salió contra lo que volvió"
+              "El estado de cada paquete, con su zona",
+              "A qué hora salió y quién armó el lote",
+              "No se cierra mientras queden paquetes pendientes"
             ]
           },
           {
             "imagen": "hoja-ruta.webp",
             "tipo": "desktop",
+            "grupo": "Al despachar",
             "ancho": 2852,
             "alto": 1436,
-            "titulo": "La hoja de ruta que se firma",
-            "texto": "La hoja imprimible con casilla de resultado y dos firmas: la del repartidor que recibe y la del hub que entrega. Queda constancia en papel de lo que se llevó, tenga o no la app en el teléfono.",
+            "titulo": "La hoja de ruta, lista para imprimir",
+            "texto": "Cada parada sale con destinatario, teléfono, dirección y lo que hay que cobrar. Al final firman el repartidor y el hub.",
             "puntos": [
-              "Sale lista para imprimir, sin configurar nada",
-              "Queda constancia en papel de la entrega al repartidor",
-              "Una línea por paquete, con dirección y monto a cobrar"
+              "Casillas para marcar entregado o fallido",
+              "Paradas ordenadas por zona",
+              "Sirve de respaldo si el teléfono falla"
             ]
           },
           {
             "imagen": "ruta-dia.webp",
             "tipo": "movil",
+            "grupo": "En la calle",
             "ancho": 488,
             "alto": 718,
-            "titulo": "La ruta del día, en el teléfono del repartidor",
-            "texto": "El repartidor entra con el código o el QR de su ficha, sin usuario ni contraseña. Ve sus paradas agrupadas por zona, cuántas lleva, cuántas le faltan y lo que le toca cobrar.",
+            "titulo": "La ruta del día, en su teléfono",
+            "texto": "El repartidor entra con un código o un QR, sin contraseña. Ve sus paradas por zona, cuántas le faltan y cuánto le toca cobrar.",
             "puntos": [
               "Se instala desde el navegador, sin tienda de aplicaciones",
-              "Llamar, WhatsApp, Waze o Google Maps en un toque desde cada parada",
-              "Si renuevas su código desde la ficha, un teléfono perdido queda fuera en ese momento"
+              "Llama, escribe por WhatsApp o abre Waze desde la parada",
+              "Si pierde el teléfono, renuevas su código y queda fuera"
             ]
           },
           {
             "imagen": "ruta-escanear.webp",
             "tipo": "movil",
+            "grupo": "En la calle",
             "ancho": 488,
             "alto": 718,
-            "titulo": "Escanear en la puerta",
-            "texto": "La cámara del teléfono lee la etiqueta y deja la parada abajo, con los botones de resultado. No se cierra entre lecturas: sirve también cuando el contratante exige escanear en su propia app.",
+            "titulo": "Escanea y confirma que es el correcto",
+            "texto": "La cámara lee la etiqueta y muestra a quién va, dónde y cuánto se cobra. Si el paquete no es de su lote, se lo dice.",
             "puntos": [
-              "Confirma con vibración y color, sin diálogos que tocar",
-              "Un código que no es de su lote se lo dice claro",
-              "Si la etiqueta no se lee, se teclea el código"
+              "Los botones de entregado y no se pudo, ahí mismo",
+              "La cámara sigue abierta para el siguiente",
+              "Si la etiqueta no se lee, escribe el código"
             ]
           },
           {
             "imagen": "ruta-entregar.webp",
             "tipo": "movil",
+            "grupo": "En la calle",
             "ancho": 488,
             "alto": 718,
-            "titulo": "La entrega se registra donde pasa",
-            "texto": "Foto, nombre de quien recibió y lo que cobró, en la puerta. Con la hora real y la ubicación de ese momento, aunque no haya señal: el teléfono lo guarda y lo manda solo cuando vuelve.",
+            "titulo": "La entrega queda con foto",
+            "texto": "En la puerta toma la foto y anota quién recibió. Si no hay señal, el teléfono la guarda y la envía cuando vuelve la conexión.",
             "puntos": [
-              "Sin señal se registra igual, y llega una sola vez al hub",
-              "La ubicación se toma al entregar; al repartidor no se le rastrea",
-              "Si el hub movió el paquete mientras tanto, el repartidor ve por qué no se anotó"
+              "Hora real de la entrega, aunque se envíe después",
+              "La ubicación se toma solo al registrar",
+              "Tú decides si la foto es obligatoria"
             ]
           },
           {
             "imagen": "paquete.webp",
             "tipo": "desktop",
+            "grupo": "El control",
             "ancho": 2852,
             "alto": 1436,
-            "titulo": "La ficha del paquete",
-            "texto": "La cadena de custodia completa: cada cambio de estado, la hora, quién lo hizo y quién tenía el paquete en ese momento. Con la foto de la entrega y el nombre de quien recibió.",
+            "titulo": "Sabes quién tuvo cada paquete",
+            "texto": "Buscas el tracking y sale toda su historia: cada cambio, la hora, quién lo hizo y quién lo tenía. Con la foto y el nombre de quien recibió.",
             "puntos": [
-              "Una frase arriba dice dónde está y desde cuándo, sin leer la tabla",
-              "La entrega no se registra sin evidencia si la empresa lo exige",
-              "Nada de esta historia se edita ni se borra"
-            ]
-          },
-          {
-            "imagen": "paquete-movil.webp",
-            "tipo": "movil",
-            "ancho": 488,
-            "alto": 718,
-            "titulo": "La prueba de entrega, donde esté quien pregunta",
-            "texto": "Llama el contratante por un paquete y la respuesta está en el teléfono: la hora, el nombre de quien recibió y la foto. La discusión se cierra en el momento.",
-            "puntos": [
-              "La foto se sirve solo con sesión, nunca por un enlace público",
-              "La historia completa del paquete en una sola pantalla",
-              "Se guarda lo necesario y por el tiempo necesario (Ley 81)"
+              "Arriba dice dónde está ahora",
+              "El historial no se edita ni se borra",
+              "Buscas por tracking, destinatario o teléfono"
             ]
           },
           {
             "imagen": "retorno.webp",
             "tipo": "desktop",
+            "grupo": "El control",
             "ancho": 2852,
             "alto": 1436,
-            "titulo": "Lo que vuelve al hub",
-            "texto": "El repartidor regresa y se escanea lo que no pudo entregar. La custodia vuelve al hub en el mismo acto.",
+            "titulo": "Lo que no se entregó vuelve a tu control",
+            "texto": "El repartidor regresa y escaneas lo que trae. Queda de nuevo en el hub, listo para otro intento o para devolverlo.",
             "puntos": [
-              "Un intento fallido lleva motivo de una lista cerrada, no texto libre",
-              "Al agotar los intentos el paquete queda por devolver, no se pierde en el limbo",
-              "Quién tiene qué en la calle, en la misma pantalla"
+              "Cada intento fallido lleva su motivo",
+              "Al agotar los intentos pasa a por devolver",
+              "Ves cuántos paquetes tiene cada quien en la calle"
             ]
           },
           {
             "imagen": "reportes.webp",
             "tipo": "desktop",
+            "grupo": "El control",
             "ancho": 2852,
             "alto": 1436,
-            "titulo": "Los números que se le enseñan al dueño",
-            "texto": "El periodo completo: recibidos, entregados, fallidos y devueltos; el nivel de servicio contra el compromiso de cada contratante; y el detalle por repartidor y por contratante.",
+            "titulo": "Los números para hablar con tu contratante",
+            "texto": "Escoges las fechas y ves lo recibido, lo entregado y qué porcentaje llegó a tiempo. También cuánto se entregó a la primera.",
             "puntos": [
-              "Porcentaje entregado a tiempo y a la primera",
-              "Por repartidor: cuántos entregó, su efectividad y cuánto se le paga",
-              "Por contratante: cuánto se le factura, y por qué no se entrega lo que no se entrega"
+              "Detalle por contratante, con el monto a facturar",
+              "Detalle por repartidor, con el monto a pagar",
+              "Los motivos por los que no se entrega"
             ]
           }
         ],
@@ -7995,38 +7968,39 @@
         "funciones_titulo": "De la puerta del hub a la puerta del destinatario",
         "funciones": [
           {
-            "icono": "📋",
+            "icono": "fa-clipboard-list",
             "titulo": "Manifiestos",
-            "texto": "La lista del contratante pegada o por CSV, escaneada con pistola, con faltantes y sobrantes el mismo día"
+            "texto": "La lista del contratante, escaneada al llegar. Faltantes y sobrantes el mismo día."
           },
           {
-            "icono": "📱",
+            "icono": "fa-mobile-screen-button",
             "titulo": "App del repartidor",
-            "texto": "Paradas del día, escaneo y entrega con foto desde el teléfono, también sin señal"
+            "texto": "Sus paradas, el escáner y la entrega con foto en el teléfono, también sin señal."
           },
           {
-            "icono": "🚚",
+            "icono": "fa-motorcycle",
             "titulo": "Despacho por zona",
-            "texto": "Lotes por repartidor con hoja de ruta imprimible y firma"
+            "texto": "Un lote por repartidor, con hoja de ruta para imprimir."
           },
           {
-            "icono": "🔒",
+            "icono": "fa-lock",
             "titulo": "Cadena de custodia",
-            "texto": "Quién tuvo cada paquete y desde cuándo, sin poder editarse ni borrarse"
+            "texto": "Quién tuvo cada paquete y desde cuándo. No se edita ni se borra."
           },
           {
-            "icono": "📸",
+            "icono": "fa-camera",
             "titulo": "Prueba de entrega",
-            "texto": "Foto y nombre de quien recibió, con la hora real del hecho y la ubicación"
+            "texto": "Foto, nombre de quien recibió, hora y ubicación."
           },
           {
-            "icono": "📈",
+            "icono": "fa-chart-line",
             "titulo": "Nivel de servicio",
-            "texto": "Entregas a tiempo y a la primera, por contratante y por repartidor"
+            "texto": "Cuánto se entrega a tiempo y a la primera en el período que escojas."
           }
         ],
         "beneficios": [
-          "Incluye factura electrónica DGI",
+          "El repartidor lo usa desde su teléfono",
+          "Sigue registrando entregas sin señal",
           "Soporte técnico incluido",
           "Todas las actualizaciones",
           "Implementación gratis si pagas el año · cancela cuando quieras"
@@ -8036,223 +8010,196 @@
           "title": "HUB Ship: sistema para empresas de reparto de paquetería y última milla",
           "description": "Manifiestos con faltantes y sobrantes, despacho por zona, app del repartidor que funciona sin señal y entrega con foto de quien recibió."
         },
-        "wa_text": "Hola, me interesa Hub Ship 📦"
+        "wa_text": "Hola, me interesa HUB Ship 📦"
       },
       "en": {
         "titulo": "HUB Ship",
         "eyebrow": "Parcel delivery and last mile",
         "titular": {
-          "antes": "Every parcel, with the ",
-          "destacado": "name of whoever",
-          "despues": " held it"
+          "antes": "Know ",
+          "destacado": "who had",
+          "despues": " every parcel"
         },
         "tagline": "For companies delivering parcels from a hub to the final recipient.",
-        "intro": "Receive the client load against their manifest, scan it in, dispatch by zone with your own drivers, and the driver records the delivery from their phone with a photo and the name of whoever signed, even without signal. Every parcel carries its chain of custody.",
+        "intro": "Receive the load against the manifest, build a run for each driver, and every delivery is recorded with a photo and the name of whoever received it, even with no signal.",
         "chips": [
-          "✅ Manifests",
-          "✅ Chain of custody",
-          "✅ Dispatch by zone",
-          "✅ Driver app",
-          "✅ Proof of delivery"
+          "📋 Manifests",
+          "📦 Chain of custody",
+          "🚚 Dispatch by zone",
+          "📱 Driver app",
+          "📸 Proof of delivery"
         ],
-        "problema": "A parcel goes missing and nobody knows where in the chain it happened?",
-        "solucion": "Control every parcel from the moment it enters the hub until the recipient signs",
-        "solucion_sub": "Reconcile the load against the manifest the same day, build runs by zone, deliver with evidence and answer any claim with the time, the photo and the name of whoever received it.",
+        "problema": "😩 A parcel goes missing and nobody knows who had it?",
+        "solucion": "😎 Follow every parcel from the hub to the person who receives it",
+        "solucion_sub": "Reconcile the load the same day, dispatch by zone and answer a claim with the time, the photo and the name of whoever received it.",
         "recorrido_titulo": "A day at the hub, screen by screen",
         "recorrido": [
           {
             "imagen": "dashboard.webp",
             "tipo": "desktop",
+            "grupo": "When the load arrives",
             "ancho": 2852,
             "alto": 1436,
-            "titulo": "Today at the hub, at a glance",
-            "texto": "What is in the hub, what is on the street, what was delivered and what failed today. Every figure links to the screen where it gets solved, not a number to stare at.",
+            "titulo": "The day at your hub, at a glance",
+            "texto": "See how many parcels are waiting for a driver, how many are out and how many were delivered today. Tap a number to get to those parcels.",
             "puntos": [
-              "How many parcels are waiting for a driver and how many are with someone",
-              "Dispatched runs still open, with delivered and pending counts",
-              "Stuck parcels: the ones past the client's delivery commitment"
-            ]
-          },
-          {
-            "imagen": "dashboard-movil.webp",
-            "tipo": "movil",
-            "ancho": 488,
-            "alto": 718,
-            "titulo": "The same board on a phone",
-            "texto": "It installs on the phone as an app and opens from the home screen. The supervisor sees the day from the hub, from home or from the street, without opening a computer.",
-            "puntos": [
-              "The same figures, laid out for one hand",
-              "Installs from the browser, no app store",
-              "Each role sees only what it should"
-            ]
-          },
-          {
-            "imagen": "recepcion.webp",
-            "tipo": "desktop",
-            "ancho": 2852,
-            "alto": 1436,
-            "titulo": "The load arriving today",
-            "texto": "The manifest is the list the client sends. Paste it from Excel or upload the CSV, and the day's parcels exist before the door opens.",
-            "puntos": [
-              "One line per parcel: tracking, recipient, phone, address, amount to collect",
-              "Duplicate trackings are caught on load, not later",
-              "The delivery zone is guessed from the address and corrected by hand"
+              "Who is out and how their run is going",
+              "Stuck parcels that are past the client's deadline",
+              "What came in and went out over the last two weeks"
             ]
           },
           {
             "imagen": "escanear.webp",
             "tipo": "desktop",
+            "grupo": "When the load arrives",
             "ancho": 2852,
             "alto": 1436,
-            "titulo": "Scanning the load in",
-            "texto": "The scanner-gun screen. Every read answers instantly and in color: green received, amber something to look at, red could not.",
+            "titulo": "Scan the load in",
+            "texto": "Scan each parcel against the manifest and the screen answers right away: green if it is in, amber if something needs a look, red if it failed.",
             "puntos": [
-              "A code already scanned is not recorded twice",
-              "A code on no list comes in as an overage instead of being left out",
-              "A parcel from another manifest is received all the same, with a warning"
+              "A repeated code is never recorded twice",
+              "Anything not on the list comes in as an extra",
+              "No scanner? Type the code"
             ]
           },
           {
             "imagen": "manifiesto.webp",
             "tipo": "desktop",
+            "grupo": "When the load arrives",
             "ancho": 2852,
             "alto": 1436,
-            "titulo": "Closing the manifest is balancing the day",
-            "texto": "Closing means «that was everything that arrived». Whatever went unscanned is a shortage and gets reported the same day, not when the client complains three weeks later.",
+            "titulo": "Shortages show up the same day",
+            "texto": "Close the manifest and it is clear what was listed, what arrived and what is missing. Tell the client that day, with every tracking number.",
             "puntos": [
-              "Expected, received, missing and overages, in four figures",
-              "Every shortage with its tracking and its recipient",
-              "CSV export to answer the client in their own format"
+              "Paste the list from Excel or upload a CSV",
+              "Filter by missing and extra parcels",
+              "Export the result as CSV"
             ]
           },
           {
             "imagen": "despacho.webp",
             "tipo": "desktop",
+            "grupo": "At dispatch",
             "ancho": 2852,
             "alto": 1436,
-            "titulo": "Dispatching by zone",
-            "texto": "What is in the hub, grouped by zone, and the day's runs. A run is what one driver takes out on one trip.",
+            "titulo": "One run for each driver",
+            "texto": "Pick the driver and build the run with the scanner, or add a whole zone at once. The same list shows how everyone else is doing.",
             "puntos": [
-              "Build it by scanning, or add a whole zone at once",
-              "One driver, one open run: never two lists for the same person",
-              "On dispatch, custody of those parcels passes to the driver"
+              "What each driver took, delivered and has left",
+              "Only one open run per driver",
+              "Parcels that were never received cannot go out"
             ]
           },
           {
             "imagen": "lote.webp",
             "tipo": "desktop",
+            "grupo": "At dispatch",
             "ancho": 2852,
             "alto": 1436,
-            "titulo": "The run, while it is out",
-            "texto": "Everything the driver took on that trip, and how it is going without calling them.",
+            "titulo": "Know how the route is going without calling",
+            "texto": "Open the run and see what was delivered, what failed and what is still on the way, as the driver records it on their phone.",
             "puntos": [
-              "How many they carry, how much they collect on delivery and from which zones",
-              "Delivered, failed and pending, live",
-              "Closing the run balances what left against what came back"
+              "The status of every parcel, with its zone",
+              "When it left and who put it together",
+              "It cannot be closed while parcels are pending"
             ]
           },
           {
             "imagen": "hoja-ruta.webp",
             "tipo": "desktop",
+            "grupo": "At dispatch",
             "ancho": 2852,
             "alto": 1436,
-            "titulo": "A route sheet that gets signed",
-            "texto": "The printable sheet with a result box and two signatures: the driver receiving and the hub handing over. A paper record of what they took, with or without the app on their phone.",
+            "titulo": "The route sheet, ready to print",
+            "texto": "Every stop comes with the recipient, phone, address and amount to collect. The driver and the hub both sign at the bottom.",
             "puntos": [
-              "Prints as is, nothing to configure",
-              "A paper record of the handover to the driver",
-              "One line per parcel, with address and amount to collect"
+              "Boxes to mark delivered or failed",
+              "Stops sorted by zone",
+              "A backup if the phone fails"
             ]
           },
           {
             "imagen": "ruta-dia.webp",
             "tipo": "movil",
+            "grupo": "On the road",
             "ancho": 488,
             "alto": 718,
-            "titulo": "The day's route, on the driver's phone",
-            "texto": "The driver signs in with the code or QR from their profile, no username or password. They see their stops grouped by zone, how many are done, how many are left and what they have to collect.",
+            "titulo": "The day's route, on their phone",
+            "texto": "Drivers sign in with a code or a QR, no password. They see their stops by zone, how many are left and how much to collect.",
             "puntos": [
               "Installs from the browser, no app store",
-              "Call, WhatsApp, Waze or Google Maps in one tap from each stop",
-              "Renew their code from the profile and a lost phone is locked out at once"
+              "Call, send a WhatsApp or open Waze from the stop",
+              "Lost phone? Renew the code and it is locked out"
             ]
           },
           {
             "imagen": "ruta-escanear.webp",
             "tipo": "movil",
+            "grupo": "On the road",
             "ancho": 488,
             "alto": 718,
-            "titulo": "Scanning at the door",
-            "texto": "The phone camera reads the label and shows the stop below, with the result buttons. It stays open between reads, so it also works when the client requires scanning in their own app.",
+            "titulo": "Scan and make sure it is the right one",
+            "texto": "The camera reads the label and shows who it is for, where it goes and how much to collect. If the parcel is not on their run, it says so.",
             "puntos": [
-              "Confirms with a vibration and a color, no dialogs to tap",
-              "A code that is not in their run says so clearly",
-              "If the label will not read, the code can be typed"
+              "Delivered and failed buttons right there",
+              "The camera stays open for the next one",
+              "If the label will not read, type the code"
             ]
           },
           {
             "imagen": "ruta-entregar.webp",
             "tipo": "movil",
+            "grupo": "On the road",
             "ancho": 488,
             "alto": 718,
-            "titulo": "Delivery recorded where it happens",
-            "texto": "Photo, the name of whoever received it and what was collected, at the door. With the real time and the location of that moment, even without signal: the phone keeps it and sends it when the signal comes back.",
+            "titulo": "Every delivery has a photo",
+            "texto": "At the door they take the photo and note who received it. With no signal, the phone saves it and sends it when the connection is back.",
             "puntos": [
-              "Works offline and reaches the hub exactly once",
-              "Location is taken at delivery; the driver is never tracked",
-              "If the hub moved the parcel meanwhile, the driver sees why it was not recorded"
+              "The real delivery time, even if it is sent later",
+              "Location is taken only when they record it",
+              "You decide whether the photo is required"
             ]
           },
           {
             "imagen": "paquete.webp",
             "tipo": "desktop",
+            "grupo": "Staying in control",
             "ancho": 2852,
             "alto": 1436,
-            "titulo": "The parcel record",
-            "texto": "The full chain of custody: every state change, the time, who did it and who held the parcel at that moment. With the delivery photo and the name of whoever received it.",
+            "titulo": "Know who had every parcel",
+            "texto": "Look up the tracking number and its whole history comes up: every change, the time, who made it and who had it. With the photo and the name of whoever received it.",
             "puntos": [
-              "A line at the top says where it is and since when, without reading the table",
-              "Delivery is not recorded without evidence if the company requires it",
-              "None of this history can be edited or deleted"
-            ]
-          },
-          {
-            "imagen": "paquete-movil.webp",
-            "tipo": "movil",
-            "ancho": 488,
-            "alto": 718,
-            "titulo": "Proof of delivery, wherever the question comes from",
-            "texto": "The client calls about a parcel and the answer is on the phone: the time, the name of whoever received it and the photo. The argument ends right there.",
-            "puntos": [
-              "The photo is served only with a session, never from a public link",
-              "The parcel's whole history on one screen",
-              "Only what is needed is kept, for only as long as it is needed"
+              "The top line says where it is now",
+              "The history cannot be edited or deleted",
+              "Search by tracking, recipient or phone"
             ]
           },
           {
             "imagen": "retorno.webp",
             "tipo": "desktop",
+            "grupo": "Staying in control",
             "ancho": 2852,
             "alto": 1436,
-            "titulo": "What comes back to the hub",
-            "texto": "The driver returns and whatever could not be delivered is scanned back in. Custody returns to the hub in the same act.",
+            "titulo": "Undelivered parcels come back under control",
+            "texto": "The driver returns and you scan what they bring. It is back at the hub, ready for another attempt or to be sent back.",
             "puntos": [
-              "A failed attempt carries a reason from a closed list, not free text",
-              "Once attempts run out the parcel is marked for return, not lost in limbo",
-              "Who holds what on the street, on the same screen"
+              "Every failed attempt has a reason",
+              "Once attempts run out, it moves to be returned",
+              "See how many parcels each driver still has"
             ]
           },
           {
             "imagen": "reportes.webp",
             "tipo": "desktop",
+            "grupo": "Staying in control",
             "ancho": 2852,
             "alto": 1436,
-            "titulo": "The numbers you show the owner",
-            "texto": "The whole period: received, delivered, failed and returned; service level against each client's commitment; and the breakdown by driver and by client.",
+            "titulo": "The numbers to bring to your client",
+            "texto": "Pick the dates and see what was received, what was delivered and what share arrived on time. Also how much was delivered on the first attempt.",
             "puntos": [
-              "On-time and first-attempt delivery rates",
-              "Per driver: how many delivered, their hit rate and what they get paid",
-              "Per client: what gets invoiced, and why what is not delivered is not delivered"
+              "Breakdown by client, with the amount to bill",
+              "Breakdown by driver, with the amount to pay",
+              "The reasons deliveries fail"
             ]
           }
         ],
@@ -8260,38 +8207,39 @@
         "funciones_titulo": "From the hub door to the recipient's door",
         "funciones": [
           {
-            "icono": "📋",
+            "icono": "fa-clipboard-list",
             "titulo": "Manifests",
-            "texto": "The client list pasted or by CSV, scanned in with a gun, with shortages and overages the same day"
+            "texto": "The client's list, scanned on arrival. Missing and extra parcels the same day."
           },
           {
-            "icono": "📱",
+            "icono": "fa-mobile-screen-button",
             "titulo": "Driver app",
-            "texto": "The day's stops, scanning and photo delivery from the phone, even without signal"
+            "texto": "Stops, scanner and photo delivery on the phone, even with no signal."
           },
           {
-            "icono": "🚚",
+            "icono": "fa-motorcycle",
             "titulo": "Dispatch by zone",
-            "texto": "Runs per driver with a printable, signable route sheet"
+            "texto": "One run per driver, with a route sheet to print."
           },
           {
-            "icono": "🔒",
+            "icono": "fa-lock",
             "titulo": "Chain of custody",
-            "texto": "Who held each parcel and since when, with no way to edit or delete it"
+            "texto": "Who had each parcel and since when. It cannot be edited or deleted."
           },
           {
-            "icono": "📸",
+            "icono": "fa-camera",
             "titulo": "Proof of delivery",
-            "texto": "Photo and the name of whoever received it, with the real timestamp and location"
+            "texto": "Photo, name of whoever received it, time and location."
           },
           {
-            "icono": "📈",
+            "icono": "fa-chart-line",
             "titulo": "Service level",
-            "texto": "On-time and first-attempt rates, per client and per driver"
+            "texto": "How much is delivered on time and on the first attempt, for the period you pick."
           }
         ],
         "beneficios": [
-          "Invoicing included",
+          "Drivers use it on their own phone",
+          "Keeps recording deliveries with no signal",
           "Technical support included",
           "All updates included",
           "Free implementation if you pay annually · cancel anytime"
@@ -8299,9 +8247,9 @@
         "cierre": "Quoted per project based on your business and the modules you need.",
         "seo": {
           "title": "HUB Ship: software for parcel delivery and last-mile companies",
-          "description": "Manifests with shortages and overages, dispatch by zone, a driver app that works offline, and delivery with a photo of whoever signed."
+          "description": "Manifests with missing and extra parcels, dispatch by zone, a driver app that works with no signal, and delivery with a photo and the name of whoever received it."
         },
-        "wa_text": "Hi, I'm interested in Hub Ship 📦"
+        "wa_text": "Hi, I'm interested in HUB Ship 📦"
       }
     },
     "supply": {
