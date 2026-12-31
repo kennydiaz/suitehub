@@ -423,11 +423,11 @@
       "precio_pro_mes": null,
       "precio_pro_anio": null,
       "features": [
-        "Rack de reservaciones",
-        "Habitaciones en vivo",
-        "Check-in / check-out",
-        "Folios con cargo a la habitación",
-        "POS integrado",
+        "Reservas",
+        "Habitaciones",
+        "Huéspedes",
+        "Folios",
+        "Restaurante y bar",
         "Factura electrónica"
       ]
     },

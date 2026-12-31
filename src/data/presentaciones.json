@@ -3463,257 +3463,513 @@
       "publicado": true,
       "acento": "#CA8A04",
       "imagenes_base": "https://suitehub.net/images/products/hotel/",
-      "version_imagenes": "2026-12-30",
+      "version_imagenes": "2026-12-30.2",
       "sitio": {
         "es": "https://suitehub.net/verticales/hotel",
         "en": "https://suitehub.net/en/verticals/hotel"
       },
       "hero": {
-        "imagen": "web-1200.webp",
-        "ancho": 1200,
-        "alto": 864
+        "imagen": "dashboard.webp",
+        "ancho": 2852,
+        "alto": 1436
       },
       "es": {
         "titulo": "HUB Hotel",
-        "tagline": "El sistema para manejar tu hotel u hostal 🏨🛎️",
-        "intro": "Rack visual de reservas, estado de las habitaciones en vivo, folios con cargos a la habitación, POS, caja y factura electrónica con CUFE y QR, conectados entre sí. Hecho para Panamá 🇵🇦",
+        "eyebrow": "Para hoteles y hostales",
+        "titular": {
+          "antes": "Tu hotel ",
+          "destacado": "de la reserva a la factura",
+          "despues": ", en un solo sistema"
+        },
+        "tagline": "El sistema para manejar tu hotel u hostal",
+        "intro": "Reservas, habitaciones, restaurante, caja y factura electrónica conectados entre sí. Lo que el huésped consume llega solo a su cuenta.",
         "chips": [
-          "🗓️ Rack de reservaciones",
-          "🛏️ Habitaciones en vivo",
-          "🛎️ Check-in / check-out",
-          "🧾 Folios con cargo a la habitación"
+          "🗓️ Calendario de reservas",
+          "🛏️ Estado de habitaciones",
+          "🍽️ Consumos a la habitación",
+          "🧾 Factura electrónica"
         ],
-        "problema": "😩 ¿Llevas el rack de reservas en una pizarra, los consumos en papelitos y al check-out nadie cuadra la cuenta?",
-        "solucion": "😎 Maneja reservas, recepción, consumos y facturación de tu hotel en un solo sistema",
-        "solucion_sub": "Lo que el huésped consume en el restaurante o la lavandería va a su folio. Al check-out se cobra todo junto y se emite la factura electrónica con CUFE y QR. El rack, las habitaciones, el POS y la caja trabajan juntos. Hecho para Panamá 🇵🇦",
+        "problema": "😩 ¿Reservas en un cuaderno, consumos en papelitos y una cuenta que no cuadra a la salida?",
+        "solucion": "😎 HUB Hotel: recepción, consumos y facturación en un solo lugar",
+        "solucion_sub": "Del restaurante al minibar, todo se suma a la cuenta del huésped. Al salir cobras una sola vez y emites la factura electrónica con CUFE y QR.",
+        "recorrido_titulo": "De la reserva al cierre del día, pantalla por pantalla",
         "recorrido": [
           {
-            "imagen": "habitaciones.webp",
+            "grupo": "Tu día",
+            "imagen": "dashboard.webp",
             "tipo": "desktop",
-            "ancho": 2000,
-            "alto": 1250,
-            "titulo": "Tablero de habitaciones: estado en vivo, tipos y tarifas por temporada",
-            "texto": "",
-            "puntos": []
-          },
-          {
-            "imagen": "reservaciones.webp",
-            "tipo": "desktop",
-            "ancho": 2000,
-            "alto": 1250,
-            "titulo": "Rack visual de 28 días con arrastrar y soltar, y los KPIs del día",
-            "texto": "",
-            "puntos": []
-          },
-          {
-            "imagen": "pos.webp",
-            "tipo": "desktop",
-            "ancho": 2000,
-            "alto": 1250,
-            "titulo": "POS integrado: cobra directo o carga el consumo al folio del huésped",
-            "texto": "",
-            "puntos": []
-          },
-          {
-            "imagen": "estadias.webp",
-            "tipo": "desktop",
-            "ancho": 2000,
-            "alto": 1250,
-            "titulo": "La cuenta de cada huésped, abierta",
-            "texto": "Cada estadía tiene su folio: lo que consumió, lo que ya pagó y lo que debe, al día. El consumo del restaurante y del bar cae aquí solo, así que al hacer el check-out no hay que ir a buscar nada.",
+            "ancho": 2852,
+            "alto": 1436,
+            "titulo": "Llegas y sabes cómo está el hotel",
+            "texto": "Quién llega, quién sale, qué falta por limpiar y cuántas habitaciones se venden esta noche. Todo en la primera pantalla.",
             "puntos": [
-              "Cargos y pagos en la misma línea, con el saldo al final",
-              "Se filtra por folio, huésped o habitación",
-              "El folio se cierra en la factura, sin volver a teclear los consumos"
+              "Llegadas y salidas del día",
+              "Ocupación, tarifa promedio e ingreso por habitación",
+              "Lo que está por cobrar en folios y facturas"
             ]
           },
           {
+            "grupo": "Recepción",
+            "imagen": "rack.webp",
+            "tipo": "desktop",
+            "ancho": 2852,
+            "alto": 1436,
+            "titulo": "Todas tus reservas en un calendario",
+            "texto": "Cada habitación es una fila y cada reserva es un bloque. Para mover una, la arrastras. Si choca con otra, el sistema no te deja.",
+            "puntos": [
+              "De 7 a 28 días a la vista",
+              "Tocas un espacio libre y creas la reserva",
+              "Cada día muestra su tarifa"
+            ]
+          },
+          {
+            "grupo": "Recepción",
+            "imagen": "reserva.webp",
+            "tipo": "desktop",
+            "ancho": 2852,
+            "alto": 1436,
+            "titulo": "La reserva con su depósito y su saldo",
+            "texto": "Ves las fechas, la habitación y el total con ITBMS. Si el huésped deja un depósito, queda anotado y pasa solo a su cuenta cuando llega.",
+            "puntos": [
+              "Tarifa fija o según la temporada",
+              "Varios depósitos en una misma reserva",
+              "Avisa si la habitación no está lista al llegar"
+            ]
+          },
+          {
+            "grupo": "Recepción",
+            "imagen": "voucher.webp",
+            "tipo": "desktop",
+            "ancho": 2852,
+            "alto": 1436,
+            "titulo": "Tu huésped recibe su confirmación",
+            "texto": "Un documento con el nombre de tu hotel, las fechas, la hora de entrada, el total y lo que falta por pagar. Lo imprimes o lo guardas en PDF.",
+            "puntos": [
+              "Muestra los depósitos recibidos",
+              "Con la hora de entrada y la de salida",
+              "Sale de la reserva, sin escribirlo aparte"
+            ]
+          },
+          {
+            "grupo": "Recepción",
+            "imagen": "habitaciones.webp",
+            "tipo": "desktop",
+            "ancho": 2852,
+            "alto": 1436,
+            "titulo": "Qué habitación está lista y cuál no",
+            "texto": "El color te lo dice: lista, ocupada, por limpiar o en limpieza. Con un toque cambias el estado y recepción lo ve.",
+            "puntos": [
+              "Filtros por piso, tipo y estado",
+              "Habitaciones en mantenimiento o bloqueadas",
+              "Tarifas por tipo y por temporada"
+            ]
+          },
+          {
+            "grupo": "La cuenta del huésped",
+            "imagen": "folio.webp",
+            "tipo": "desktop",
+            "ancho": 2852,
+            "alto": 1436,
+            "titulo": "Todo lo que debe, en una sola cuenta",
+            "texto": "Las noches, el restaurante, el minibar y la lavandería se van sumando al folio. Al salir, cobras el saldo y listo.",
+            "puntos": [
+              "Cargos y pagos con su fecha",
+              "El saldo siempre a la vista",
+              "No cierra si queda algo por pagar"
+            ]
+          },
+          {
+            "grupo": "La cuenta del huésped",
+            "imagen": "cuenta.webp",
+            "tipo": "desktop",
+            "ancho": 2852,
+            "alto": 1436,
+            "titulo": "Cobras en la mesa o lo cargas a la habitación",
+            "texto": "En el restaurante o el bar abres la cuenta de la mesa. Al terminar, el huésped paga ahí mismo o lo mandas a su habitación.",
+            "puntos": [
+              "Mesas y venta rápida en el mostrador",
+              "Aparece en el folio del huésped",
+              "Agregas algo fuera de carta como línea libre"
+            ]
+          },
+          {
+            "grupo": "La cuenta del huésped",
             "imagen": "factura.webp",
             "tipo": "desktop",
-            "ancho": 2000,
-            "alto": 1880,
-            "titulo": "Factura electrónica con CUFE y QR, lista para el huésped",
-            "texto": "",
-            "puntos": []
+            "ancho": 2852,
+            "alto": 1436,
+            "titulo": "Factura electrónica con CUFE y QR",
+            "texto": "Haces la salida y pasas directo a la factura con los consumos del folio. La imprimes o se la mandas al huésped.",
+            "puntos": [
+              "A nombre del huésped o de su empresa",
+              "Queda enlazada con su folio",
+              "También para ventas sueltas del restaurante"
+            ]
+          },
+          {
+            "grupo": "Cierre",
+            "imagen": "auditoria.webp",
+            "tipo": "desktop",
+            "ancho": 2852,
+            "alto": 1436,
+            "titulo": "Cierras el día sin sorpresas",
+            "texto": "La auditoría nocturna revisa lo pendiente, cobra la noche a cada huésped y guarda las cifras del día.",
+            "puntos": [
+              "Avisa si hay cajas abiertas o llegadas sin entrar",
+              "Marca a los que no llegaron",
+              "Los días cerrados ya no se cambian"
+            ]
+          },
+          {
+            "grupo": "Control",
+            "imagen": "rep-ocupacion.webp",
+            "tipo": "desktop",
+            "ancho": 2852,
+            "alto": 1436,
+            "titulo": "Cuánto vendiste cada noche",
+            "texto": "Ocupación, tarifa promedio e ingreso por habitación, día por día. Con lo que dejaron el hospedaje, el restaurante y lo demás.",
+            "puntos": [
+              "Por semana, por mes o las fechas que quieras",
+              "Lo exportas a Excel en CSV",
+              "Un total de 12 reportes del hotel"
+            ]
+          },
+          {
+            "grupo": "Control",
+            "imagen": "rep-pronostico.webp",
+            "tipo": "desktop",
+            "ancho": 2852,
+            "alto": 1436,
+            "titulo": "Sabes qué noches vienen flojas",
+            "texto": "El pronóstico toma lo que ya está reservado y te muestra la ocupación y el ingreso que esperas en las próximas semanas.",
+            "puntos": [
+              "A 30, 60 o 90 noches",
+              "Separa lo confirmado de lo tentativo",
+              "Marca las noches con poca reserva"
+            ]
+          },
+          {
+            "grupo": "En el celular",
+            "imagen": "movil-habitaciones.webp",
+            "tipo": "movil",
+            "ancho": 488,
+            "alto": 718,
+            "titulo": "El estado de las habitaciones, desde el pasillo",
+            "texto": "Quien limpia marca la habitación como lista desde su celular y recepción lo ve en su pantalla. Sin llamadas ni papelitos.",
+            "puntos": [
+              "Se instala como app, sin tienda de aplicaciones",
+              "Funciona en celular, tableta y PC",
+              "Los mismos datos en todos lados"
+            ]
           }
         ],
+        "funciones_eyebrow": "Lo que trae",
+        "funciones_titulo": "Lo que tienes desde el primer día",
         "funciones": [
           {
             "icono": "🗓️",
-            "titulo": "Rack de reservaciones",
-            "texto": "Calendario visual de 28 días: arrastra una reserva para moverla, valida choques al instante y cobra la estadía."
+            "titulo": "Reservas",
+            "texto": "Calendario para arrastrar y soltar, con depósitos y confirmación."
           },
           {
             "icono": "🛏️",
-            "titulo": "Habitaciones en vivo",
-            "texto": "Tablero con el estado de cada habitación: disponible, ocupada, en limpieza o mantenimiento. Tarifas por temporada."
+            "titulo": "Habitaciones",
+            "texto": "Estado, limpieza, tipos y tarifas por temporada."
           },
           {
-            "icono": "🛎️",
-            "titulo": "Check-in / check-out",
-            "texto": "Llegadas, salidas y huéspedes in-house del día en un clic, con walk-in y registro de huésped exprés."
+            "icono": "👥",
+            "titulo": "Huéspedes",
+            "texto": "Con sus documentos, su país y sus estadías anteriores."
           },
           {
             "icono": "🧾",
-            "titulo": "Folios con cargo a la habitación",
-            "texto": "Cada consumo (POS, lavandería, restaurante) se carga al folio del huésped y se salda al check-out."
+            "titulo": "Folios",
+            "texto": "Noches, consumos y pagos en la cuenta de cada huésped."
           },
           {
             "icono": "🍽️",
-            "titulo": "POS integrado",
-            "texto": "Punto de venta retail + mesas: cobra directo o carga al folio. Comparte caja, inventario y factura electrónica."
+            "titulo": "Restaurante y bar",
+            "texto": "Mesas y venta rápida, con cargo a la habitación."
           },
           {
-            "icono": "🧾",
+            "icono": "📄",
             "titulo": "Factura electrónica",
-            "texto": "Emite con CUFE y QR ante la DGI; cuenta del huésped o consumo suelto, lista para imprimir o PDF."
+            "texto": "Con CUFE y QR, desde el folio o por venta suelta."
           },
           {
             "icono": "💵",
             "titulo": "Caja con arqueo",
-            "texto": "Apertura con fondo, cobros por efectivo, tarjeta o Yappy y cierre que detecta faltantes."
+            "texto": "Abres con un fondo y al cerrar ves si falta o sobra."
           },
           {
             "icono": "📊",
-            "titulo": "Reportes de ocupación",
-            "texto": "Ocupación por noche, ingresos por habitación y reportes operativos exportables a Excel."
+            "titulo": "Reportes",
+            "texto": "Ocupación, ingresos, cobros y saldos, para exportar."
           }
         ],
+        "funciones_nota": "+ Auditoría nocturna, inventario, servicios al huésped, importador desde CSV y manual dentro del sistema.",
         "beneficios": [
-          "Rack de reservas con arrastrar y soltar",
-          "Folios con cargo a la habitación y check-out en un clic",
-          "POS y caja integrados al hotel",
-          "Incluye factura electrónica DGI (CUFE y QR)",
-          "Reportes de ocupación e ingresos",
-          "Soporte local · cancela cuando quieras"
+          "Incluye factura electrónica DGI",
+          "Funciona en el celular, la tableta y la PC",
+          "Traes tus habitaciones y huéspedes desde un archivo",
+          "Soporte y actualizaciones incluidos"
         ],
         "cierre": "Cotización por proyecto según tu negocio y los módulos que necesites.",
         "seo": {
-          "title": "HUB Hotel: el sistema para manejar tu hotel u hostal 🏨🛎️",
-          "description": "Rack visual de reservas, habitaciones en vivo, folios con cargos a la habitación, POS, caja y factura electrónica con CUFE y QR. Hecho para Panamá 🇵🇦"
+          "title": "HUB Hotel: el sistema para manejar tu hotel u hostal",
+          "description": "Calendario de reservas, estado de habitaciones, folios con consumos, restaurante, caja, auditoría nocturna y factura electrónica en un solo sistema."
         },
-        "wa_text": "Hola, me interesa Hub Hotel 🏨"
+        "wa_text": "Hola, me interesa HUB Hotel 🏨",
+        "wa_demo": "Hola, quiero ver una demo de HUB Hotel 🏨"
       },
       "en": {
         "titulo": "HUB Hotel",
-        "tagline": "One system to run your hotel or B&B 🏨🛎️",
-        "intro": "Visual booking rack, live room status, folios with room charges, POS, cash register and invoicing with automatic sales tax, all connected. Built for the US 🇺🇸",
+        "eyebrow": "For hotels and hostels",
+        "titular": {
+          "antes": "Your hotel, ",
+          "destacado": "from booking to invoice",
+          "despues": ", in one system"
+        },
+        "tagline": "The system to run your hotel or hostel",
+        "intro": "Bookings, rooms, restaurant, cash register and invoicing, all connected. Whatever the guest orders goes straight to their bill.",
         "chips": [
-          "🗓️ Booking rack",
-          "🛏️ Live room board",
-          "🛎️ Check-in / check-out",
-          "🧾 Folios with room charges"
+          "🗓️ Booking calendar",
+          "🛏️ Room status",
+          "🍽️ Room charges",
+          "🧾 Invoicing"
         ],
-        "problema": "😩 Booking rack on a whiteboard, guest charges on scraps of paper, and a bill that never adds up at check-out?",
-        "solucion": "😎 Run bookings, front desk, guest charges and invoicing for your hotel in one system",
-        "solucion_sub": "Whatever a guest orders at the restaurant or sends to the laundry goes on their folio. At check-out it's all paid together and the invoice goes out with sales tax. The rack, rooms, POS and register all work together. Built for the US 🇺🇸",
+        "problema": "😩 Bookings in a notebook, charges on slips of paper and a bill that never adds up at check-out?",
+        "solucion": "😎 HUB Hotel: front desk, charges and invoicing in one place",
+        "solucion_sub": "From the restaurant to the minibar, everything adds up on the guest bill. At check-out you collect once and issue the invoice.",
+        "recorrido_titulo": "From the booking to closing the day, screen by screen",
         "recorrido": [
           {
-            "imagen": "habitaciones.webp",
+            "grupo": "Your day",
+            "imagen": "dashboard.webp",
             "tipo": "desktop",
-            "ancho": 2000,
-            "alto": 1250,
-            "titulo": "Room board: live status, types and seasonal rates",
-            "texto": "",
-            "puntos": []
-          },
-          {
-            "imagen": "reservaciones.webp",
-            "tipo": "desktop",
-            "ancho": 2000,
-            "alto": 1250,
-            "titulo": "28-day visual rack with drag-and-drop and daily KPIs",
-            "texto": "",
-            "puntos": []
-          },
-          {
-            "imagen": "pos.webp",
-            "tipo": "desktop",
-            "ancho": 2000,
-            "alto": 1250,
-            "titulo": "Built-in POS: charge directly or post the charge to the guest folio",
-            "texto": "",
-            "puntos": []
-          },
-          {
-            "imagen": "estadias.webp",
-            "tipo": "desktop",
-            "ancho": 2000,
-            "alto": 1250,
-            "titulo": "Every guest's bill, open",
-            "texto": "Each stay has its folio: what they consumed, what they already paid and what they owe, up to date. Restaurant and bar charges land here on their own, so at check-out there is nothing to go looking for.",
+            "ancho": 2852,
+            "alto": 1436,
+            "titulo": "Walk in and know how the hotel is doing",
+            "texto": "Who arrives, who leaves, what still needs cleaning and how many rooms are sold tonight. All on the first screen.",
             "puntos": [
-              "Charges and payments on the same row, with the balance at the end",
-              "Filter by folio, guest or room",
-              "The folio closes into the invoice without retyping the charges"
+              "Arrivals and departures of the day",
+              "Occupancy, average rate and revenue per room",
+              "What is still to be collected in folios and invoices"
             ]
           },
           {
+            "grupo": "Front desk",
+            "imagen": "rack.webp",
+            "tipo": "desktop",
+            "ancho": 2852,
+            "alto": 1436,
+            "titulo": "All your bookings on one calendar",
+            "texto": "Each room is a row and each booking is a block. To move one, drag it. If it overlaps another, the system will not let you.",
+            "puntos": [
+              "From 7 to 28 days in view",
+              "Tap an open space to create a booking",
+              "Each day shows its rate"
+            ]
+          },
+          {
+            "grupo": "Front desk",
+            "imagen": "reserva.webp",
+            "tipo": "desktop",
+            "ancho": 2852,
+            "alto": 1436,
+            "titulo": "The booking with its deposit and balance",
+            "texto": "See the dates, the room and the total with tax. If the guest leaves a deposit, it is recorded and moves to their bill on arrival.",
+            "puntos": [
+              "Fixed rate or by season",
+              "Several deposits on the same booking",
+              "Warns you if the room is not ready on arrival"
+            ]
+          },
+          {
+            "grupo": "Front desk",
+            "imagen": "voucher.webp",
+            "tipo": "desktop",
+            "ancho": 2852,
+            "alto": 1436,
+            "titulo": "Your guest gets a confirmation",
+            "texto": "A document with your hotel name, the dates, the check-in time, the total and what is left to pay. Print it or save it as a PDF.",
+            "puntos": [
+              "Shows the deposits received",
+              "With check-in and check-out times",
+              "Comes from the booking, nothing to retype"
+            ]
+          },
+          {
+            "grupo": "Front desk",
+            "imagen": "habitaciones.webp",
+            "tipo": "desktop",
+            "ancho": 2852,
+            "alto": 1436,
+            "titulo": "Which room is ready and which is not",
+            "texto": "The color tells you: ready, occupied, to be cleaned or being cleaned. One tap changes the status and the front desk sees it.",
+            "puntos": [
+              "Filters by floor, type and status",
+              "Rooms under maintenance or blocked",
+              "Rates by room type and by season"
+            ]
+          },
+          {
+            "grupo": "The guest bill",
+            "imagen": "folio.webp",
+            "tipo": "desktop",
+            "ancho": 2852,
+            "alto": 1436,
+            "titulo": "Everything they owe, on a single bill",
+            "texto": "Nights, restaurant, minibar and laundry add up on the folio. At check-out you collect the balance and you are done.",
+            "puntos": [
+              "Charges and payments with their date",
+              "The balance is always in view",
+              "It does not close while something is unpaid"
+            ]
+          },
+          {
+            "grupo": "The guest bill",
+            "imagen": "cuenta.webp",
+            "tipo": "desktop",
+            "ancho": 2852,
+            "alto": 1436,
+            "titulo": "Charge at the table or post it to the room",
+            "texto": "At the restaurant or the bar, open a bill for the table. When they finish, the guest pays right there or you send it to their room.",
+            "puntos": [
+              "Tables and quick counter sales",
+              "It shows up on the guest folio",
+              "Add anything off the menu as a free line"
+            ]
+          },
+          {
+            "grupo": "The guest bill",
             "imagen": "factura.webp",
             "tipo": "desktop",
-            "ancho": 2000,
-            "alto": 1880,
-            "titulo": "Invoice with sales tax, ready for the guest",
-            "texto": "",
-            "puntos": []
+            "ancho": 2852,
+            "alto": 1436,
+            "titulo": "From check-out to the invoice",
+            "texto": "Check the guest out and go straight to the invoice with everything on the folio. Print it or send it to the guest.",
+            "puntos": [
+              "In the name of the guest or their company",
+              "It stays linked to its folio",
+              "Also for single sales at the restaurant"
+            ]
+          },
+          {
+            "grupo": "Closing",
+            "imagen": "auditoria.webp",
+            "tipo": "desktop",
+            "ancho": 2852,
+            "alto": 1436,
+            "titulo": "Close the day with no surprises",
+            "texto": "The night audit checks what is pending, charges the night to each guest and saves the figures of the day.",
+            "puntos": [
+              "Warns you about open registers or missing arrivals",
+              "Marks the guests who did not show up",
+              "Closed days can no longer be changed"
+            ]
+          },
+          {
+            "grupo": "Control",
+            "imagen": "rep-ocupacion.webp",
+            "tipo": "desktop",
+            "ancho": 2852,
+            "alto": 1436,
+            "titulo": "How much you sold each night",
+            "texto": "Occupancy, average rate and revenue per room, day by day. With what lodging, the restaurant and everything else brought in.",
+            "puntos": [
+              "By week, by month or the dates you want",
+              "Export it to Excel as CSV",
+              "A total of 12 hotel reports"
+            ]
+          },
+          {
+            "grupo": "Control",
+            "imagen": "rep-pronostico.webp",
+            "tipo": "desktop",
+            "ancho": 2852,
+            "alto": 1436,
+            "titulo": "Know which nights look slow",
+            "texto": "The forecast takes what is already booked and shows the occupancy and revenue you can expect in the coming weeks.",
+            "puntos": [
+              "For 30, 60 or 90 nights",
+              "Separates confirmed from tentative",
+              "Flags the nights with few bookings"
+            ]
+          },
+          {
+            "grupo": "On your phone",
+            "imagen": "movil-habitaciones.webp",
+            "tipo": "movil",
+            "ancho": 488,
+            "alto": 718,
+            "titulo": "Room status, right from the hallway",
+            "texto": "Whoever cleans marks the room as ready from their phone and the front desk sees it on screen. No calls, no slips of paper.",
+            "puntos": [
+              "Installs as an app, no app store needed",
+              "Works on phone, tablet and PC",
+              "The same data everywhere"
+            ]
           }
         ],
+        "funciones_eyebrow": "What it includes",
+        "funciones_titulo": "What you have from day one",
         "funciones": [
           {
             "icono": "🗓️",
-            "titulo": "Booking rack",
-            "texto": "A 28-day visual calendar: drag a reservation to move it, catch overlaps right away and charge the stay."
+            "titulo": "Bookings",
+            "texto": "A drag and drop calendar, with deposits and confirmation."
           },
           {
             "icono": "🛏️",
-            "titulo": "Live room board",
-            "texto": "See every room at a glance: available, occupied, cleaning or maintenance. Seasonal rates."
+            "titulo": "Rooms",
+            "texto": "Status, cleaning, room types and seasonal rates."
           },
           {
-            "icono": "🛎️",
-            "titulo": "Check-in / check-out",
-            "texto": "The day's arrivals, departures and in-house guests in one click, with walk-in and express guest registration."
+            "icono": "👥",
+            "titulo": "Guests",
+            "texto": "With their documents, country and previous stays."
           },
           {
             "icono": "🧾",
-            "titulo": "Folios with room charges",
-            "texto": "Every charge (POS, laundry, restaurant) posts to the guest folio and settles at check-out."
+            "titulo": "Folios",
+            "texto": "Nights, charges and payments on each guest bill."
           },
           {
             "icono": "🍽️",
-            "titulo": "Built-in POS",
-            "texto": "Retail + tables point of sale: charge directly or post to the folio. Shared register, inventory and invoices."
+            "titulo": "Restaurant and bar",
+            "texto": "Tables and quick sales, with room charges."
           },
           {
-            "icono": "🧾",
+            "icono": "📄",
             "titulo": "Invoicing",
-            "texto": "Issue invoices with automatic sales tax and a receipt; guest bill or single sale, ready to print or PDF."
+            "texto": "From the folio or for a single sale."
           },
           {
             "icono": "💵",
-            "titulo": "Cash with reconciliation",
-            "texto": "Open with a float, take cash, card or Apple Pay and close with a count that flags shortages."
+            "titulo": "Cash register",
+            "texto": "Open with a float and see any difference when you close."
           },
           {
             "icono": "📊",
-            "titulo": "Occupancy reports",
-            "texto": "Occupancy per night, revenue per room and operational reports exportable to Excel."
+            "titulo": "Reports",
+            "texto": "Occupancy, revenue, payments and balances, ready to export."
           }
         ],
+        "funciones_nota": "+ Night audit, inventory, guest services, CSV importer and a manual inside the system.",
         "beneficios": [
-          "Drag-and-drop booking rack",
-          "Folios with room charges and one-click check-out",
-          "Built-in POS and cash register",
-          "Invoicing with automatic sales tax included",
-          "Occupancy and revenue reports",
-          "Local support · cancel anytime"
+          "Works on your phone, tablet and PC",
+          "Installs as an app, no app store needed",
+          "Bring your rooms and guests from a file",
+          "Support and updates included"
         ],
         "cierre": "Quoted per project based on your business and the modules you need.",
         "seo": {
-          "title": "HUB Hotel: one system to run your hotel or B&B 🏨🛎️",
-          "description": "Visual booking rack, live room board, folios with room charges, POS, cash register and invoicing with sales tax, all connected."
+          "title": "HUB Hotel: the system to run your hotel or hostel",
+          "description": "Booking calendar, room status, guest folios, restaurant, cash register, night audit and invoicing in one system."
         },
-        "wa_text": "Hi, I'm interested in Hub Hotel 🏨"
+        "wa_text": "Hi, I'm interested in HUB Hotel 🏨",
+        "wa_demo": "Hi, I'd like a demo of HUB Hotel 🏨"
       }
     },
     "inmobiliaria": {
